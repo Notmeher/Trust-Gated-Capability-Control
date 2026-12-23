@@ -26,7 +26,7 @@ WINDOWS = (4, 8, 12, 16, 24)
 MARGIN = 0.2
 WINDOW = 16          # used only where no pilot is available to select from
 DELTA = 0.10
-STOCHASTIC = ("composite", "epistemic", "trust")
+STOCHASTIC = ("composite", "epistemic", "trust", "accuracy")
 
 
 def gate(name: str = NAME, **overrides) -> Gate:

@@ -43,6 +43,10 @@ class BatchedHFEngine:
         if self.tok.pad_token is None:
             self.tok.pad_token = self.tok.eos_token
         kw = dict(device_map="auto" if torch.cuda.is_available() else None)
+        if os.getenv("TGCC_HF_4BIT") == "1":     # large models (e.g. Phi-4 14B) on two T4s
+            from transformers import BitsAndBytesConfig
+            kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                                                           bnb_4bit_compute_dtype=torch.float16)
         try:
             self.model = AutoModelForCausalLM.from_pretrained(model_id, dtype=dtype, **kw)
         except TypeError:  # transformers < 4.56 only knows torch_dtype

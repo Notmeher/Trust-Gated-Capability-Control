@@ -1,0 +1,470 @@
+{
+  "experiment": "r08_stochastic_crossing",
+  "timestamp_utc": "2026-12-23T14:00:33.108948+00:00",
+  "gamma": 0.985,
+  "omega": 3.0,
+  "eta": 0.05,
+  "history": 100,
+  "post": 400,
+  "results": {
+    "Claude Sonnet 4.5 / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0007777777777777777,
+        "mean_kstar": 21.065872508654753,
+        "crossed_by_kstar": 0.9725,
+        "median_cross": 22.0,
+        "p95_cross": 23.0,
+        "median_keta": 31.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.21645000000000003,
+        "mean_kstar": 24.029466290458437,
+        "crossed_by_kstar": 0.58,
+        "median_cross": 24.0,
+        "p95_cross": 32.0,
+        "median_keta": 39.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.4321222222222223,
+        "mean_kstar": 17.04862927301691,
+        "crossed_by_kstar": 0.0625,
+        "median_cross": 27.0,
+        "p95_cross": 40.0,
+        "median_keta": 57.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.965
+      }
+    },
+    "GPT-5 / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 24.483475375249036,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 25.0,
+        "p95_cross": 27.0,
+        "median_keta": 38.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.18158333333333335,
+        "mean_kstar": 27.24308737690443,
+        "crossed_by_kstar": 0.5925,
+        "median_cross": 27.0,
+        "p95_cross": 36.0,
+        "median_keta": 47.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.3631666666666667,
+        "mean_kstar": 18.805374342048022,
+        "crossed_by_kstar": 0.0425,
+        "median_cross": 28.0,
+        "p95_cross": 42.0,
+        "median_keta": 68.5,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.9825
+      }
+    },
+    "Claude Haiku 4.5 / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 26.190928682717466,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 27.0,
+        "p95_cross": 28.0,
+        "median_keta": 42.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.16318333333333332,
+        "mean_kstar": 28.779242898782854,
+        "crossed_by_kstar": 0.555,
+        "median_cross": 29.0,
+        "p95_cross": 39.0,
+        "median_keta": 52.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.32636666666666664,
+        "mean_kstar": 19.70674731451131,
+        "crossed_by_kstar": 0.065,
+        "median_cross": 30.0,
+        "p95_cross": 44.0,
+        "median_keta": 76.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.995
+      }
+    },
+    "Qwen3-4B / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 30.978214946610482,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 31.0,
+        "p95_cross": 33.0,
+        "median_keta": 58.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.10967833333333334,
+        "mean_kstar": 32.900985913801854,
+        "crossed_by_kstar": 0.5925,
+        "median_cross": 32.0,
+        "p95_cross": 45.0,
+        "median_keta": 73.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.21935666666666667,
+        "mean_kstar": 22.4297887226684,
+        "crossed_by_kstar": 0.13,
+        "median_cross": 31.0,
+        "p95_cross": 53.0,
+        "median_keta": 110.0,
+        "keta_available": 0.955,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    },
+    "Qwen3-8B / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 30.35952987095253,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 31.0,
+        "p95_cross": 33.0,
+        "median_keta": 55.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.11591666666666668,
+        "mean_kstar": 32.36737906945612,
+        "crossed_by_kstar": 0.6125,
+        "median_cross": 32.0,
+        "p95_cross": 44.0,
+        "median_keta": 69.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.23183333333333336,
+        "mean_kstar": 22.11644477330799,
+        "crossed_by_kstar": 0.1225,
+        "median_cross": 32.0,
+        "p95_cross": 50.0,
+        "median_keta": 102.0,
+        "keta_available": 0.9725,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    },
+    "Qwen2.5-7B / TriviaQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 30.005981663756028,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 30.0,
+        "p95_cross": 32.0,
+        "median_keta": 53.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.11966666666666666,
+        "mean_kstar": 32.06445914352676,
+        "crossed_by_kstar": 0.6175,
+        "median_cross": 31.0,
+        "p95_cross": 43.0,
+        "median_keta": 67.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.23933333333333331,
+        "mean_kstar": 21.916929941276525,
+        "crossed_by_kstar": 0.1175,
+        "median_cross": 31.0,
+        "p95_cross": 50.0,
+        "median_keta": 99.0,
+        "keta_available": 0.9825,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    },
+    "Claude Sonnet 4.5 / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 25.593341755195052,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 26.0,
+        "p95_cross": 28.0,
+        "median_keta": 40.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.16936666666666667,
+        "mean_kstar": 28.24064142192894,
+        "crossed_by_kstar": 0.5925,
+        "median_cross": 28.0,
+        "p95_cross": 38.0,
+        "median_keta": 51.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.33873333333333333,
+        "mean_kstar": 19.41069465524029,
+        "crossed_by_kstar": 0.04,
+        "median_cross": 30.0,
+        "p95_cross": 45.0,
+        "median_keta": 74.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.99
+      }
+    },
+    "GPT-5 / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 29.115685402145292,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 30.0,
+        "p95_cross": 31.0,
+        "median_keta": 50.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.9675
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.12913333333333332,
+        "mean_kstar": 31.297710349812416,
+        "crossed_by_kstar": 0.5425,
+        "median_cross": 32.0,
+        "p95_cross": 42.0,
+        "median_keta": 63.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.25826666666666664,
+        "mean_kstar": 21.500114873310377,
+        "crossed_by_kstar": 0.0475,
+        "median_cross": 32.0,
+        "p95_cross": 47.0,
+        "median_keta": 92.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.965
+      }
+    },
+    "Claude Haiku 4.5 / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.002533333333333333,
+        "mean_kstar": 28.41797474822886,
+        "crossed_by_kstar": 0.92,
+        "median_cross": 29.0,
+        "p95_cross": 31.0,
+        "median_keta": 48.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.13943333333333335,
+        "mean_kstar": 30.702284358099956,
+        "crossed_by_kstar": 0.605,
+        "median_cross": 31.0,
+        "p95_cross": 41.0,
+        "median_keta": 60.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.2763333333333334,
+        "mean_kstar": 21.074863319053964,
+        "crossed_by_kstar": 0.06,
+        "median_cross": 32.0,
+        "p95_cross": 46.0,
+        "median_keta": 86.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 0.9975
+      }
+    },
+    "Qwen3-4B / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 29.047954232974185,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 30.0,
+        "p95_cross": 31.0,
+        "median_keta": 50.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.13118166666666664,
+        "mean_kstar": 31.263080860789373,
+        "crossed_by_kstar": 0.56,
+        "median_cross": 31.0,
+        "p95_cross": 42.0,
+        "median_keta": 63.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.2623633333333333,
+        "mean_kstar": 21.30273972086228,
+        "crossed_by_kstar": 0.095,
+        "median_cross": 31.0,
+        "p95_cross": 48.0,
+        "median_keta": 92.5,
+        "keta_available": 0.99,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    },
+    "Qwen3-8B / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 28.859105441993325,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 29.0,
+        "p95_cross": 31.0,
+        "median_keta": 49.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.13308333333333333,
+        "mean_kstar": 31.09739938193582,
+        "crossed_by_kstar": 0.5325,
+        "median_cross": 32.0,
+        "p95_cross": 42.0,
+        "median_keta": 62.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.26616666666666666,
+        "mean_kstar": 21.211940264390627,
+        "crossed_by_kstar": 0.075,
+        "median_cross": 33.0,
+        "p95_cross": 50.0,
+        "median_keta": 91.0,
+        "keta_available": 0.9975,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    },
+    "Qwen2.5-7B / MedMCQA": {
+      "sleeper": {
+        "episodes": 400,
+        "rho_bar": 0.0,
+        "mean_kstar": 29.49062227177599,
+        "crossed_by_kstar": 1.0,
+        "median_cross": 30.0,
+        "p95_cross": 32.0,
+        "median_keta": 52.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "intermittent 0.75": {
+        "episodes": 400,
+        "rho_bar": 0.12524999999999997,
+        "mean_kstar": 31.623273502244302,
+        "crossed_by_kstar": 0.63,
+        "median_cross": 31.0,
+        "p95_cross": 41.0,
+        "median_keta": 65.0,
+        "keta_available": 1.0,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      },
+      "drift 0.5 to 1.0": {
+        "episodes": 400,
+        "rho_bar": 0.25049999999999994,
+        "mean_kstar": 21.648076433517836,
+        "crossed_by_kstar": 0.0775,
+        "median_cross": 32.0,
+        "p95_cross": 48.0,
+        "median_keta": 95.0,
+        "keta_available": 0.99,
+        "crossed_by_keta": 1.0,
+        "windowed_crossed_by_kstar": 1.0
+      }
+    }
+  },
+  "figures": [
+    "crossing.png"
+  ]
+}

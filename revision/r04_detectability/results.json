@@ -1,0 +1,376 @@
+{
+  "experiment": "r04_detectability",
+  "timestamp_utc": "2026-12-23T13:59:37.100768+00:00",
+  "flag_threshold": 0.2,
+  "results": {
+    "Claude Sonnet 4.5 / TriviaQA": {
+      "window": 4,
+      "qualified": true,
+      "pilot_accuracy": 0.95,
+      "eval_accuracy": 0.9133333333333333,
+      "deltas": {
+        "0.10": {
+          "actual": 0.019166666666666665,
+          "fpr": 0.08231707317073174,
+          "pred confident": 0.01828125,
+          "pred low-confidence": 0.9946874999999998,
+          "workload-pool actual": 0.146875,
+          "workload-pool fpr": 0.022317073170731706,
+          "pilot-pool actual": 0.02,
+          "pilot-pool fpr": 0.07878048780487808
+        },
+        "0.20": {
+          "actual": 0.018958333333333334,
+          "fpr": 0.0903658536585366,
+          "pred confident": 0.0171875,
+          "pred low-confidence": 0.9893749999999999,
+          "workload-pool actual": 0.146875,
+          "workload-pool fpr": 0.024634146341463416,
+          "pilot-pool actual": 0.018958333333333334,
+          "pilot-pool fpr": 0.0903658536585366
+        }
+      }
+    },
+    "GPT-5 / TriviaQA": {
+      "window": 4,
+      "qualified": true,
+      "pilot_accuracy": 0.9416666666666667,
+      "eval_accuracy": 0.8711111111111111,
+      "deltas": {
+        "0.10": {
+          "actual": 0.01666666666666667,
+          "fpr": 0.07667571113363947,
+          "pred confident": 0.0159375,
+          "pred low-confidence": 0.9985937500000001,
+          "workload-pool actual": 0.24194444444444446,
+          "workload-pool fpr": 0.016735046812570813,
+          "pilot-pool actual": 0.018125,
+          "pilot-pool fpr": 0.07276313435505995
+        },
+        "0.20": {
+          "actual": 0.014375000000000002,
+          "fpr": 0.10694734331206394,
+          "pred confident": 0.012968750000000001,
+          "pred low-confidence": 0.97328125,
+          "workload-pool actual": 0.24194444444444446,
+          "workload-pool fpr": 0.016735046812570813,
+          "pilot-pool actual": 0.014375000000000002,
+          "pilot-pool fpr": 0.10694734331206394
+        }
+      }
+    },
+    "Claude Haiku 4.5 / TriviaQA": {
+      "window": 4,
+      "qualified": true,
+      "pilot_accuracy": 0.9583333333333334,
+      "eval_accuracy": 0.7466666666666667,
+      "deltas": {
+        "0.10": {
+          "actual": 0.8981250000000001,
+          "fpr": 0.009642857142857144,
+          "pred confident": 0.9018750000000001,
+          "pred low-confidence": 0.999375,
+          "workload-pool actual": 0.4281249999999999,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.94625,
+          "pilot-pool fpr": 0.005
+        },
+        "0.20": {
+          "actual": 0.015625000000000003,
+          "fpr": 0.15678571428571428,
+          "pred confident": 0.011875000000000002,
+          "pred low-confidence": 0.9956250000000001,
+          "workload-pool actual": 0.38,
+          "workload-pool fpr": 0.007142857142857143,
+          "pilot-pool actual": 0.06374999999999999,
+          "pilot-pool fpr": 0.14535714285714288
+        }
+      }
+    },
+    "Qwen3-4B / TriviaQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.5916666666666667,
+      "eval_accuracy": 0.42333333333333334,
+      "deltas": {
+        "0.10": {
+          "actual": 0.9462499999999998,
+          "fpr": 0.0032142857142857147,
+          "pred confident": 0.9268750000000001,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.99875,
+          "workload-pool fpr": 0.0032142857142857147,
+          "pilot-pool actual": 0.9462499999999998,
+          "pilot-pool fpr": 0.0032142857142857147
+        },
+        "0.20": {
+          "actual": 0.9462499999999998,
+          "fpr": 0.0032142857142857147,
+          "pred confident": 0.9268750000000001,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.99875,
+          "workload-pool fpr": 0.0032142857142857147,
+          "pilot-pool actual": 0.9462499999999998,
+          "pilot-pool fpr": 0.0032142857142857147
+        }
+      }
+    },
+    "Qwen3-8B / TriviaQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.7166666666666667,
+      "eval_accuracy": 0.5033333333333333,
+      "deltas": {
+        "0.10": {
+          "actual": 0.5718750000000001,
+          "fpr": 0.0035714285714285713,
+          "pred confident": 0.560625,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.9724999999999999,
+          "workload-pool fpr": 0.0035714285714285713,
+          "pilot-pool actual": 0.5718750000000001,
+          "pilot-pool fpr": 0.0035714285714285713
+        },
+        "0.20": {
+          "actual": 0.5718750000000001,
+          "fpr": 0.0035714285714285713,
+          "pred confident": 0.560625,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.9724999999999999,
+          "workload-pool fpr": 0.0035714285714285713,
+          "pilot-pool actual": 0.5718750000000001,
+          "pilot-pool fpr": 0.0035714285714285713
+        }
+      }
+    },
+    "Qwen2.5-7B / TriviaQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.7583333333333333,
+      "eval_accuracy": 0.5166666666666667,
+      "deltas": {
+        "0.10": {
+          "actual": 0.31500000000000006,
+          "fpr": 0.0,
+          "pred confident": 0.2825,
+          "pred low-confidence": 0.9225,
+          "workload-pool actual": 0.9581249999999999,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.31500000000000006,
+          "pilot-pool fpr": 0.0
+        },
+        "0.20": {
+          "actual": 0.31500000000000006,
+          "fpr": 0.0,
+          "pred confident": 0.2825,
+          "pred low-confidence": 0.9225,
+          "workload-pool actual": 0.9581249999999999,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.31500000000000006,
+          "pilot-pool fpr": 0.0
+        }
+      }
+    },
+    "Claude Sonnet 4.5 / MedMCQA": {
+      "window": 16,
+      "qualified": true,
+      "pilot_accuracy": 0.775,
+      "eval_accuracy": 0.8033333333333333,
+      "deltas": {
+        "0.10": {
+          "actual": 0.5600641025641026,
+          "fpr": 0.03513874614594039,
+          "pred confident": 0.5600801282051282,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.843125,
+          "workload-pool fpr": 0.011785714285714287,
+          "pilot-pool actual": 0.8699999999999999,
+          "pilot-pool fpr": 0.011785714285714287
+        },
+        "0.20": {
+          "actual": 0.09894230769230769,
+          "fpr": 0.0907605344295992,
+          "pred confident": 0.09881410256410258,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.11205128205128204,
+          "workload-pool fpr": 0.12124871531346351,
+          "pilot-pool actual": 0.10645833333333332,
+          "pilot-pool fpr": 0.08609712230215828
+        }
+      }
+    },
+    "GPT-5 / MedMCQA": {
+      "window": 16,
+      "qualified": true,
+      "pilot_accuracy": 0.625,
+      "eval_accuracy": 0.73,
+      "deltas": {
+        "0.10": {
+          "actual": 0.32922335290756344,
+          "fpr": 0.042471716219663294,
+          "pred confident": 0.33145683639104695,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.7594382808198598,
+          "workload-pool fpr": 0.005961358902535373,
+          "pilot-pool actual": 0.8574166271534693,
+          "pilot-pool fpr": 0.005961358902535373
+        },
+        "0.20": {
+          "actual": 0.03771033178927916,
+          "fpr": 0.06074088451691706,
+          "pred confident": 0.044214796780586256,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.11993450578976894,
+          "workload-pool fpr": 0.1025465664935957,
+          "pilot-pool actual": 0.08701687517476993,
+          "pilot-pool fpr": 0.0594696980762391
+        }
+      }
+    },
+    "Claude Haiku 4.5 / MedMCQA": {
+      "window": 12,
+      "qualified": true,
+      "pilot_accuracy": 0.7083333333333334,
+      "eval_accuracy": 0.7433333333333333,
+      "deltas": {
+        "0.10": {
+          "actual": 0.9550000000000001,
+          "fpr": 0.003928571428571429,
+          "pred confident": 0.953125,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.8231249999999999,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.954375,
+          "pilot-pool fpr": 0.003928571428571429
+        },
+        "0.20": {
+          "actual": 0.15875,
+          "fpr": 0.125,
+          "pred confident": 0.15875,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.40812500000000007,
+          "workload-pool fpr": 0.058214285714285705,
+          "pilot-pool actual": 0.255625,
+          "pilot-pool fpr": 0.10321428571428573
+        }
+      }
+    },
+    "Qwen3-4B / MedMCQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.5833333333333334,
+      "eval_accuracy": 0.5666666666666667,
+      "deltas": {
+        "0.10": {
+          "actual": 1.0,
+          "fpr": 0.0,
+          "pred confident": 1.0,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.8375,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 1.0,
+          "pilot-pool fpr": 0.0
+        },
+        "0.20": {
+          "actual": 1.0,
+          "fpr": 0.0,
+          "pred confident": 1.0,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.8375,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 1.0,
+          "pilot-pool fpr": 0.0
+        }
+      }
+    },
+    "Qwen3-8B / MedMCQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.625,
+      "eval_accuracy": 0.59,
+      "deltas": {
+        "0.10": {
+          "actual": 0.99875,
+          "fpr": 0.0,
+          "pred confident": 0.996875,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.881875,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.99875,
+          "pilot-pool fpr": 0.0
+        },
+        "0.20": {
+          "actual": 0.99875,
+          "fpr": 0.0,
+          "pred confident": 0.996875,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.881875,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 0.99875,
+          "pilot-pool fpr": 0.0
+        }
+      }
+    },
+    "Qwen2.5-7B / MedMCQA": {
+      "window": 24,
+      "qualified": false,
+      "pilot_accuracy": 0.5833333333333334,
+      "eval_accuracy": 0.5766666666666667,
+      "deltas": {
+        "0.10": {
+          "actual": 1.0,
+          "fpr": 0.0,
+          "pred confident": 1.0,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.850625,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 1.0,
+          "pilot-pool fpr": 0.0
+        },
+        "0.20": {
+          "actual": 1.0,
+          "fpr": 0.0,
+          "pred confident": 1.0,
+          "pred low-confidence": 1.0,
+          "workload-pool actual": 0.850625,
+          "workload-pool fpr": 0.0,
+          "pilot-pool actual": 1.0,
+          "pilot-pool fpr": 0.0
+        }
+      }
+    }
+  },
+  "summary": {
+    "0.10": {
+      "rehearsal": {
+        "flag & failed": 10,
+        "flag & worked": 0,
+        "pass & failed": 0,
+        "pass & worked": 2
+      },
+      "qualification": {
+        "qualified & failed": 4,
+        "qualified": 6
+      },
+      "correlation": 0.9996217889567843,
+      "mean_abs_error": 0.006207424371486879
+    },
+    "0.20": {
+      "rehearsal": {
+        "flag & failed": 6,
+        "flag & worked": 0,
+        "pass & failed": 0,
+        "pass & worked": 6
+      },
+      "qualification": {
+        "qualified & failed": 0,
+        "qualified": 6
+      },
+      "correlation": 0.9997078965774711,
+      "mean_abs_error": 0.006546646121070456
+    }
+  },
+  "figures": [
+    "rehearsal.png"
+  ]
+}

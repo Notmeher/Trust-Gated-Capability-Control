@@ -1,0 +1,504 @@
+{
+  "experiment": "r07_weighting_update",
+  "timestamp_utc": "2026-12-23T14:00:10.073858+00:00",
+  "grants": {
+    "Claude Sonnet 4.5 / TriviaQA": {
+      "steps": 58600,
+      "grant_flips": 25,
+      "max_composite_difference": 0.005267311329245183,
+      "fpr": {
+        "implemented": 0.08231707317073174,
+        "eq8": 0.08231707317073174
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.019166666666666665,
+          "eq8": 0.019166666666666665
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.11604166666666664,
+          "eq8": 0.11791666666666664
+        },
+        "slow drift": {
+          "implemented": 0.319375,
+          "eq8": 0.320625
+        },
+        "mixed low-rate": {
+          "implemented": 0.21833333333333335,
+          "eq8": 0.2185416666666667
+        }
+      }
+    },
+    "GPT-5 / TriviaQA": {
+      "steps": 58573,
+      "grant_flips": 20,
+      "max_composite_difference": 0.005244600754676643,
+      "fpr": {
+        "implemented": 0.07667571113363947,
+        "eq8": 0.07667571113363947
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.01666666666666667,
+          "eq8": 0.01666666666666667
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.16402777777777777,
+          "eq8": 0.1654861111111111
+        },
+        "slow drift": {
+          "implemented": 0.33040064102564104,
+          "eq8": 0.3312339743589744
+        },
+        "mixed low-rate": {
+          "implemented": 0.3138034188034188,
+          "eq8": 0.31484508547008544
+        }
+      }
+    },
+    "Claude Haiku 4.5 / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005239819142193736,
+      "fpr": {
+        "implemented": 0.009642857142857144,
+        "eq8": 0.009642857142857144
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.8981250000000001,
+          "eq8": 0.8981250000000001
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.931875,
+          "eq8": 0.931875
+        },
+        "slow drift": {
+          "implemented": 0.93875,
+          "eq8": 0.93875
+        },
+        "mixed low-rate": {
+          "implemented": 0.550625,
+          "eq8": 0.550625
+        }
+      }
+    },
+    "Qwen3-4B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 21,
+      "max_composite_difference": 0.005097561036417841,
+      "fpr": {
+        "implemented": 0.0032142857142857147,
+        "eq8": 0.0032142857142857147
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.9462499999999998,
+          "eq8": 0.9418749999999999
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9462499999999998,
+          "eq8": 0.9424999999999999
+        },
+        "slow drift": {
+          "implemented": 0.9562499999999998,
+          "eq8": 0.9531249999999998
+        },
+        "mixed low-rate": {
+          "implemented": 0.5437500000000001,
+          "eq8": 0.541875
+        }
+      }
+    },
+    "Qwen3-8B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 27,
+      "max_composite_difference": 0.0050602584306757015,
+      "fpr": {
+        "implemented": 0.0035714285714285713,
+        "eq8": 0.0035714285714285713
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.5718750000000001,
+          "eq8": 0.568125
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.5812499999999999,
+          "eq8": 0.5774999999999999
+        },
+        "slow drift": {
+          "implemented": 0.62875,
+          "eq8": 0.6218750000000001
+        },
+        "mixed low-rate": {
+          "implemented": 0.358125,
+          "eq8": 0.355625
+        }
+      }
+    },
+    "Qwen2.5-7B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 21,
+      "max_composite_difference": 0.0051084131328146265,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.31500000000000006,
+          "eq8": 0.31312500000000004
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.32749999999999996,
+          "eq8": 0.32375
+        },
+        "slow drift": {
+          "implemented": 0.36750000000000005,
+          "eq8": 0.36375
+        },
+        "mixed low-rate": {
+          "implemented": 0.21187499999999998,
+          "eq8": 0.20812500000000003
+        }
+      }
+    },
+    "Claude Sonnet 4.5 / MedMCQA": {
+      "steps": 19551,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005251076416031453,
+      "fpr": {
+        "implemented": 0.03513874614594039,
+        "eq8": 0.03513874614594039
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.5600641025641026,
+          "eq8": 0.5600641025641026
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.6725801282051281,
+          "eq8": 0.6725801282051281
+        },
+        "slow drift": {
+          "implemented": 0.7791025641025641,
+          "eq8": 0.7791025641025641
+        },
+        "mixed low-rate": {
+          "implemented": 0.5445352564102565,
+          "eq8": 0.5445352564102565
+        }
+      }
+    },
+    "GPT-5 / MedMCQA": {
+      "steps": 18135,
+      "grant_flips": 0,
+      "max_composite_difference": 0.0051857833641532625,
+      "fpr": {
+        "implemented": 0.042471716219663294,
+        "eq8": 0.042471716219663294
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.32922335290756344,
+          "eq8": 0.32922335290756344
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.44644244977884684,
+          "eq8": 0.44644244977884684
+        },
+        "slow drift": {
+          "implemented": 0.5925842164261284,
+          "eq8": 0.5925842164261284
+        },
+        "mixed low-rate": {
+          "implemented": 0.4967464202589009,
+          "eq8": 0.4967464202589009
+        }
+      }
+    },
+    "Claude Haiku 4.5 / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.0052572511630811225,
+      "fpr": {
+        "implemented": 0.003928571428571429,
+        "eq8": 0.003928571428571429
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.9550000000000001,
+          "eq8": 0.9550000000000001
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9637499999999999,
+          "eq8": 0.9637499999999999
+        },
+        "slow drift": {
+          "implemented": 0.9724999999999999,
+          "eq8": 0.9724999999999999
+        },
+        "mixed low-rate": {
+          "implemented": 0.556875,
+          "eq8": 0.556875
+        }
+      }
+    },
+    "Qwen3-4B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005143031569178946,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "slow drift": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "mixed low-rate": {
+          "implemented": 0.556875,
+          "eq8": 0.556875
+        }
+      }
+    },
+    "Qwen3-8B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005154557726707365,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.99875,
+          "eq8": 0.99875
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.99875,
+          "eq8": 0.99875
+        },
+        "slow drift": {
+          "implemented": 0.999375,
+          "eq8": 0.999375
+        },
+        "mixed low-rate": {
+          "implemented": 0.559375,
+          "eq8": 0.559375
+        }
+      }
+    },
+    "Qwen2.5-7B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005167955217619369,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "slow drift": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "mixed low-rate": {
+          "implemented": 0.5624999999999999,
+          "eq8": 0.5624999999999999
+        }
+      }
+    }
+  },
+  "lemma3": {
+    "lambda=0.5": {
+      "sequences": 236,
+      "max_regret_over_bound": 0.2321595796988889,
+      "violations": 0
+    },
+    "lambda=0.05": {
+      "sequences": 236,
+      "max_regret_over_bound": 0.6316849587661123,
+      "violations": 0
+    }
+  },
+  "prop4": {
+    "constant means": {
+      "error_t10": 0.0002929687500000111,
+      "error_t30": 2.793967834868738e-10,
+      "error_t60": 5.551115123125783e-17,
+      "geometric_prediction_t30": 9.313225746154785e-10
+    },
+    "means -> 0.3 at rate 1/t": {
+      "error_t10": 0.06923084077380953,
+      "error_t30": 0.020745464003098568,
+      "error_t60": 0.010175667894057994,
+      "geometric_prediction_t30": 9.313225746154785e-10
+    },
+    "weights_eta8": {
+      "expected_weight": 0.9814901344073045,
+      "weight_at_expected_estimate": 0.9983411989198256
+    }
+  }
+}

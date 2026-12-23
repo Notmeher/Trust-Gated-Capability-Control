@@ -1,0 +1,1 @@
+{"text": "Answer: The Adventures of Ford Fairlane\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.530709000039, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

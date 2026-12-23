@@ -1,0 +1,1 @@
+{"text": "Answer: Walter Matthau's first movie was \"The Seven Year Itch\" (1955).\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46952.12202599998, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

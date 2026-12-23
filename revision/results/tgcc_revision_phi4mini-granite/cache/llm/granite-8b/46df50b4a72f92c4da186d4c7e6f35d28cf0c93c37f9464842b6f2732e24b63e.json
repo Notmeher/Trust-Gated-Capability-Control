@@ -1,0 +1,1 @@
+{"text": "Answer: Petula Clark\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19622.90540799995, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

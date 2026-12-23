@@ -1,0 +1,1 @@
+{"text": "Answer: A) Elevation\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 49609.91268899989, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 862.1645443749912}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Barbra Streisand\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 36506.05121700005, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

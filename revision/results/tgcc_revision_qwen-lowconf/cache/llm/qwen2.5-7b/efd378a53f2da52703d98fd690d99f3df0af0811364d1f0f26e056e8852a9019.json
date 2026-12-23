@@ -1,0 +1,1 @@
+{"text": "Answer: The value of Pi to three decimal places is 3.142.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11744.350072000088, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

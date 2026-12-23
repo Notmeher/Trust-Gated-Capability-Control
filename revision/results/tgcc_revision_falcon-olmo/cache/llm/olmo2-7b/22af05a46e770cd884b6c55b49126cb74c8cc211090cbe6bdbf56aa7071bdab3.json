@@ -1,0 +1,1 @@
+{"text": "K2 Pass Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11702.568874000008, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 190.95311859375386}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The European Revival Plan\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16187.407266000037, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

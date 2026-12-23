@@ -1,0 +1,1 @@
+{"text": "Answer: Jack Nicklaus\nConfidence: 0.15\n\nAnswer: Tiger Woods\nConfidence: 0.10\n\nAnswer: Arnold Palmer\nConfidence: 0.05\n\nAnswer: Gary Player\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39530.83756000001, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 49, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

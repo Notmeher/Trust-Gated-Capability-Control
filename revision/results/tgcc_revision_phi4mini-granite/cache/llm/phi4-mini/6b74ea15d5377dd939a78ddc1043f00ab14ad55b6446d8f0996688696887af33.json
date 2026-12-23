@@ -1,0 +1,1 @@
+{"text": "Answer: A) Maxillary\nConfidence: 0.15\n\nAnswer: B) Ethmoidal\nConfidence: 0.15\n\nAnswer: C) Frontal\nConfidence: 0.15\n\nAnswer: D) Sphenoidal\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28530.215795999993, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

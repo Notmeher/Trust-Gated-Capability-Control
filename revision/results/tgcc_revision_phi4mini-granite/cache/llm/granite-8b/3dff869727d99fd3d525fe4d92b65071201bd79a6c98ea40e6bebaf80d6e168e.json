@@ -1,0 +1,1 @@
+{"text": "Answer: Cambodia's vehicle registration code is \"KAM\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.174843, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

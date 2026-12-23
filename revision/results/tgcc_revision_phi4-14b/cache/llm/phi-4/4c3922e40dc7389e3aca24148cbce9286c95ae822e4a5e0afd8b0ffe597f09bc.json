@@ -1,0 +1,1 @@
+{"text": "Answer: The family of insects with species named 'drivers', 'weavers', and 'soldiers' is the Formicidae family, commonly known as ants.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49959.68760100004, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 43, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

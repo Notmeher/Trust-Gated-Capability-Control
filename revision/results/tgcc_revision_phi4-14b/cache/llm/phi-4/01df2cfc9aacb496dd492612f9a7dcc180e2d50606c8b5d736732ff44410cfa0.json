@@ -1,0 +1,1 @@
+{"text": "Answer: C) Next generation sequencing\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 45301.02536999993, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 818.2288849999964}}

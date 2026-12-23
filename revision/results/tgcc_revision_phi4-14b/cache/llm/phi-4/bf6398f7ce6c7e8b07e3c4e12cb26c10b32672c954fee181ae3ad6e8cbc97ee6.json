@@ -1,0 +1,1 @@
+{"text": "Answer: C) Elevated homocysteine levels\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43302.98360500001, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 605.2969626250047}}

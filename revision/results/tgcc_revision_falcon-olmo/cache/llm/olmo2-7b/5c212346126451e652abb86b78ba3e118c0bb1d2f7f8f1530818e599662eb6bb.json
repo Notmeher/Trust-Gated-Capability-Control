@@ -1,0 +1,1 @@
+{"text": "Answer: D) Somnolence\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19573.183132000166, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

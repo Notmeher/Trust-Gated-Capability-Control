@@ -1,0 +1,1 @@
+{"text": "Answer: A lupine relates to a wolf, as \"lupine\" is derived from \"lupus,\" the Latin word for wolf.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36890.26028199999, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

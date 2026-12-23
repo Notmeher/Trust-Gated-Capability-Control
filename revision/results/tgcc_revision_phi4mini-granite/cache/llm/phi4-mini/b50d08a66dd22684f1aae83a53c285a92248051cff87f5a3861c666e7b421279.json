@@ -1,0 +1,1 @@
+{"text": "Answer: B) Mylohyoid, anterior belly of digastric, and tensor tympani\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12251.169050000044, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 217.99043446875288}}

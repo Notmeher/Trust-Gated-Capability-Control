@@ -1,0 +1,1 @@
+{"text": "Answer: The Khyber Pass  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15563.125008000043, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 230.00470081250057}}

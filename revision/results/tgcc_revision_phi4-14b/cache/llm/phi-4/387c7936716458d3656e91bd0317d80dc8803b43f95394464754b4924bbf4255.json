@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cells disintegrate to release their contents\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 50004.735607999915, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 744.3283380625019}}

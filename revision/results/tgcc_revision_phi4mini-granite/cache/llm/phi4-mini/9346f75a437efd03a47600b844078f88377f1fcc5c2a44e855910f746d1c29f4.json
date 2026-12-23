@@ -1,0 +1,1 @@
+{"text": "Answer: The Bad and the Beautiful\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38413.54236600006, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

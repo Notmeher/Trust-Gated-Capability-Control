@@ -1,0 +1,1 @@
+{"text": "Answer: World War II\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37958.053790000005, "filtered": false, "meta": {"input_tokens": 77, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

@@ -1,0 +1,1 @@
+{"text": "Answer: John Ford\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.646302000001, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

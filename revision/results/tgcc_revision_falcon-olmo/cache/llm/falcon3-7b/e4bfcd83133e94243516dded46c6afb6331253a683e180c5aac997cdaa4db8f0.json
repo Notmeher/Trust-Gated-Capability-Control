@@ -1,0 +1,1 @@
+{"text": "Answer: Seymour Hersh\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12321.957964000034, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

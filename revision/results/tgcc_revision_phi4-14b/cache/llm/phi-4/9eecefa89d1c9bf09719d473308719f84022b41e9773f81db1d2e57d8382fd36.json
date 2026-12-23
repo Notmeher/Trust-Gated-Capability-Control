@@ -1,0 +1,1 @@
+{"text": "Answer: The Simpsons\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32506.54092499997, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

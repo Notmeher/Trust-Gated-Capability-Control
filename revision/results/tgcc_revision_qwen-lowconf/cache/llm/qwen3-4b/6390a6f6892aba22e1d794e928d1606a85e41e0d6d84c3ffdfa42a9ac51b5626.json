@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was Jackie Joyner Kersee's cousin  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12180.42986699993, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

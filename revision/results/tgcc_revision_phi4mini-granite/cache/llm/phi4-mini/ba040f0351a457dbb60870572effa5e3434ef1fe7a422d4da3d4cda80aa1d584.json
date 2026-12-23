@@ -1,0 +1,1 @@
+{"text": "Answer: C) Zygoma\nConfidence: 0.15\n\nAnswer: A) Mandible\nConfidence: 0.10\n\nAnswer: B) Nasal\nConfidence: 0.05\n\nAnswer: D) Frontal\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31314.87499800005, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 57, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

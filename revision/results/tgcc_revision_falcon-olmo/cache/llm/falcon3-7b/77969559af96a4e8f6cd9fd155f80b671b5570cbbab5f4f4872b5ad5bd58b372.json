@@ -1,0 +1,1 @@
+{"text": "Answer: D) Hurler syndrome\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22779.33762299995, "filtered": false, "meta": {"input_tokens": 256, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

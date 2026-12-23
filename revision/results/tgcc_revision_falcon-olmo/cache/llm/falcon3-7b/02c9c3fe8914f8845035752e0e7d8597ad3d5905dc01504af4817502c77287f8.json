@@ -1,0 +1,1 @@
+{"text": "Answer: Helium\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18733.08285400003, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

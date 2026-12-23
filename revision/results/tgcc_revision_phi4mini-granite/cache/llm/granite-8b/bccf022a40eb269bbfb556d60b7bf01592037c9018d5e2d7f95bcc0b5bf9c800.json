@@ -1,0 +1,1 @@
+{"text": "Answer: The Transandine Railway runs between Argentina and Chile.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12193.072722000124, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

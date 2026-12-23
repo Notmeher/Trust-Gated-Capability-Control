@@ -1,0 +1,1 @@
+{"text": "Answer: Benina international airport is in Benin.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15675.76260699991, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

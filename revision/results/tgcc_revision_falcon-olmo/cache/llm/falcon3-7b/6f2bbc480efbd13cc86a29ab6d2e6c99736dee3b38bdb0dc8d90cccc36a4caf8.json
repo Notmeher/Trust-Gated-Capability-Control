@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ghon's complex\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18180.157961000077, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

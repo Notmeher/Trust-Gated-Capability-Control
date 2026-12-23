@@ -1,0 +1,1 @@
+{"text": "Answer: B) Egg yolk\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21825.985591000062, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 349.31584056249676}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Emma Stone\nConfidence: 0.15\n\nAnswer: Scarlett Johansson\nConfidence: 0.10\n\nAnswer: Zendaya\nConfidence: 0.05\n\nAnswer: Emma Stone\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.50408799991, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 48, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

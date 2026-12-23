@@ -1,0 +1,1 @@
+{"text": "Cellulose Answer: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13160.49222200013, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 215.12377546874717}}

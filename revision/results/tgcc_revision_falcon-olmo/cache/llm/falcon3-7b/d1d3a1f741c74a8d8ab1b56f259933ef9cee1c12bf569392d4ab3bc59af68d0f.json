@@ -1,0 +1,1 @@
+{"text": "Answer: B) 20-30 mm Hg\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.21761000003, "filtered": false, "meta": {"input_tokens": 250, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

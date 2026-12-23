@@ -1,0 +1,1 @@
+{"text": "Answer: A) Confirmed extra-pulmonary tuberculosis patient with cough of 2 weeks or more  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22255.503791000025, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

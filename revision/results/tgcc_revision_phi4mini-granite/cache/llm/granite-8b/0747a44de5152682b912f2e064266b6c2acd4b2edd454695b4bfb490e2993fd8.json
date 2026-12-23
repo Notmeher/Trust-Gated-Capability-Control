@@ -1,0 +1,1 @@
+{"text": "Answer: Joshua, as per the book of Joshua in the Old Testament.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.72752399997, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

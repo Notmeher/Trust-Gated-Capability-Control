@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained to be a professional ballet dancer. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.491380999956, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Tom Conran\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38038.283934999985, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 593.7330083125012}}

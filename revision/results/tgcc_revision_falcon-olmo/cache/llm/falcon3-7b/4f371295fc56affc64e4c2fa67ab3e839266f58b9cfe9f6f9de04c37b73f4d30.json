@@ -1,0 +1,1 @@
+{"text": "Answer: D) DHEA\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21198.620929999946, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Atropine\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19764.058341999997, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 321.144542281246}}

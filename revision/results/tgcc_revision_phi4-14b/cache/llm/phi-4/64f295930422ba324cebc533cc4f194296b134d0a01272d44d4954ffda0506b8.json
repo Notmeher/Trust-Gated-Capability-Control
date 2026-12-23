@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was Adolf Hitler.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.155772999984, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Texas\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12167.302996999979, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

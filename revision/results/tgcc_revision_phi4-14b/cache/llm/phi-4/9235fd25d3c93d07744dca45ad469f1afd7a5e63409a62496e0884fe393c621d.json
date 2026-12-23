@@ -1,0 +1,1 @@
+{"text": "Answer: Approximately 22 months.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 32507.99305499993, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

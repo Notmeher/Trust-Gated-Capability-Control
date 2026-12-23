@@ -1,0 +1,1 @@
+{"text": "Answer: Man v Food\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.48332099985, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Phantom Detective operated in Gotham City.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39230.71428800017, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 593.8006267499958}}

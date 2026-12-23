@@ -1,0 +1,1 @@
+{"text": "Answer: B) Atropine\nConfidence: 0.15\n\nAnswer: B) Atropine\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22089.872643000035, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 502.60933037499456}}

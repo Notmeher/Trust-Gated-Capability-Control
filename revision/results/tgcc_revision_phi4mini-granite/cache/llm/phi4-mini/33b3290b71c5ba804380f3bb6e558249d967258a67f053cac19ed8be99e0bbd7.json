@@ -1,0 +1,1 @@
+{"text": "Answer: D) Factor XIII\nConfidence: 0.15\n\nAnswer: A) Plasmin\nConfidence: 0.05\n\nAnswer: B) Thrombin\nConfidence: 0.10\n\nAnswer: C) HMWK\nConfidence: 0.08", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26390.65536499993, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 348.7262112187537}}

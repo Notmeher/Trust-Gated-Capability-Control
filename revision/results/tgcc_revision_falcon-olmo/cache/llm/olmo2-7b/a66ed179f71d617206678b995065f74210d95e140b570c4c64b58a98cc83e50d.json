@@ -1,0 +1,1 @@
+{"text": "Answer: A) Onset of prodromal stage until 7th day of rash\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20035.86876700001, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

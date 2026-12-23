@@ -1,0 +1,1 @@
+{"text": "Answer: Throughout the 80s and 90s, Phil Collins recorded on the Atlantic Records label.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.795902000045, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

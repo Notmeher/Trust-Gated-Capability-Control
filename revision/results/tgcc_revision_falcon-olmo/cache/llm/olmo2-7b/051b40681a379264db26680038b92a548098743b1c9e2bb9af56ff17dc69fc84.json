@@ -1,0 +1,1 @@
+{"text": "Answer: Warner Music Group\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.553253999973, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

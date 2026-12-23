@@ -1,0 +1,1 @@
+{"text": "Answer: C) Little finger\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17262.964775, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 270.5654819687524}}

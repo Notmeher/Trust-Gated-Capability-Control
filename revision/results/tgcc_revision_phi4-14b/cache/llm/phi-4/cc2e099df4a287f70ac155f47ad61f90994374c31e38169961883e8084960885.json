@@ -1,0 +1,1 @@
+{"text": "Answer: A) Optic disk\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48891.315631, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 694.3109377500036}}

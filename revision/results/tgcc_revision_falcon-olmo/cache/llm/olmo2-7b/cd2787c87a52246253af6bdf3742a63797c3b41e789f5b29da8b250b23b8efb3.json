@@ -1,0 +1,1 @@
+{"text": "Answer: Alvin Seinfield was the man behind The Chipmunks. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.021958000056, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a type of candy bar.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11745.140617000061, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

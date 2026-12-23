@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his business partner, Mr. Smith.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41343.09791999999, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

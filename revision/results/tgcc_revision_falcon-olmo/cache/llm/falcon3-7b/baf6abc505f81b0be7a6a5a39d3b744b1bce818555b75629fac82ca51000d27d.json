@@ -1,0 +1,1 @@
+{"text": "Answer: D) Combination of a weak acid and weak base\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26825.190894999992, "filtered": false, "meta": {"input_tokens": 246, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 375.8154341875013}}

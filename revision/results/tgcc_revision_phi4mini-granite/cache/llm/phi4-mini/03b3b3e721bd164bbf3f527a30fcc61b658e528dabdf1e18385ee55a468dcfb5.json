@@ -1,0 +1,1 @@
+{"text": "Answer: Australian Open\nConfidence: 0.95\n\nAnswer: French Open\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.08065000008, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

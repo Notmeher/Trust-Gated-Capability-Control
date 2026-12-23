@@ -1,0 +1,1 @@
+{"text": "Answer: C) Apo E and Apo B-100\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18052.577753000038, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

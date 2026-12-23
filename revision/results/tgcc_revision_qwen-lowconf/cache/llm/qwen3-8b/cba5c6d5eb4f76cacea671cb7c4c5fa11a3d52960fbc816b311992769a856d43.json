@@ -1,0 +1,1 @@
+{"text": "Answer: A) Varicella zoster  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22293.359780999934, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 344.8119224062509}}

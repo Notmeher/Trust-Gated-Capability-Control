@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cribriform plate\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28684.64793599992, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

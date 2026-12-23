@@ -1,0 +1,1 @@
+{"text": "Answer: Saint Basil's Cathedral\nConfidence: 0.95\n\nAnswer: Saint Isaac's Cathedral\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39425.50458900007, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in the 10,000 meters, 5,000 meters, and cross-country skiing events.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48968.98985000007, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

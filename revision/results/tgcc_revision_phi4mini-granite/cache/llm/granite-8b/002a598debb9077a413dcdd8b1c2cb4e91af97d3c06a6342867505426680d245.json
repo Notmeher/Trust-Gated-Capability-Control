@@ -1,0 +1,1 @@
+{"text": "Answer: Cindy Crawford named her first son after the rock star Eric Clapton.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.209136999896, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

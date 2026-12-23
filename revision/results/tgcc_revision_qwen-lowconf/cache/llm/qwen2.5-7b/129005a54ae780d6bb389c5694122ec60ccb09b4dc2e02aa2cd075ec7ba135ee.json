@@ -1,0 +1,1 @@
+{"text": "Answer: Lee Harvey Oswald\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13563.576326999964, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

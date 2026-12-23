@@ -1,0 +1,1 @@
+{"text": "Answer: The song features a collaboration with Jay-Z and Kanye West.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.205959999974, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

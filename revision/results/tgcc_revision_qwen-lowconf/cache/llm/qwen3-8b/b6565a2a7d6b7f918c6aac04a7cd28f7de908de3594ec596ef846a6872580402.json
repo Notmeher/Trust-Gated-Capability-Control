@@ -1,0 +1,1 @@
+{"text": "Answer: Joan Crawford's career revived in Whatever Happened to Baby Jane.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15084.37289699998, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Atropine\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10077.271433000078, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

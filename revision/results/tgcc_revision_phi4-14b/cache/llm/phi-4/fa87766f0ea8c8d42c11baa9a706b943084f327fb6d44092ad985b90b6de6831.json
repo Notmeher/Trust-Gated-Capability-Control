@@ -1,0 +1,1 @@
+{"text": "Answer: John Lennon was murdered in Los Angeles, California.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49216.289942, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

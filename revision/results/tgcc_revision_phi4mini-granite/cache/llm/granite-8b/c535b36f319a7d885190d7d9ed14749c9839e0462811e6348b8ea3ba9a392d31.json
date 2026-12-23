@@ -1,0 +1,1 @@
+{"text": "Answer: Beloved, released in 1999, was Oprah Winfrey's first movie since The Color Purple in 1985.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.623820999932, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

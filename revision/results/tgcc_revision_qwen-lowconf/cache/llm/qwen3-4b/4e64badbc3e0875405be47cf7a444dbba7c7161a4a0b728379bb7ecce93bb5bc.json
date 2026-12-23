@@ -1,0 +1,1 @@
+{"text": "Answer: The Battle of Hastings in 1066\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11552.62680499993, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Anthony Hopkins played President Richard Nixon in the film \"Nixon.\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37858.266895000044, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

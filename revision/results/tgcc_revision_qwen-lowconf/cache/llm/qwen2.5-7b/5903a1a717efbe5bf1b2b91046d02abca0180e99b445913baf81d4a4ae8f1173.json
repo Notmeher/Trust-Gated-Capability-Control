@@ -1,0 +1,1 @@
+{"text": "Answer: B) Causes a bulge in neck\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22151.051397000174, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

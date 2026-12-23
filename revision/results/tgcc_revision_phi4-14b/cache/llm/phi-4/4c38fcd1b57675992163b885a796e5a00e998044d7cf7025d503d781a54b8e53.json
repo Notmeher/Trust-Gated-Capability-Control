@@ -1,0 +1,1 @@
+{"text": "Answer: Fiddler on the Roof\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36337.152247000064, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

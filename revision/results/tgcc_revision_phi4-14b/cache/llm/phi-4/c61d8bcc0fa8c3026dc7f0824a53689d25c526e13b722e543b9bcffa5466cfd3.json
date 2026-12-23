@@ -1,0 +1,1 @@
+{"text": "Answer: The tomb of King John is located in Worcester Cathedral.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36890.6629280001, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

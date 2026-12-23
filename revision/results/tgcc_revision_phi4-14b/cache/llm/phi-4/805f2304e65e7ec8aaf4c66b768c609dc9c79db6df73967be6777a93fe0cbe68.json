@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in the sport of figure skating.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39943.68288400005, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

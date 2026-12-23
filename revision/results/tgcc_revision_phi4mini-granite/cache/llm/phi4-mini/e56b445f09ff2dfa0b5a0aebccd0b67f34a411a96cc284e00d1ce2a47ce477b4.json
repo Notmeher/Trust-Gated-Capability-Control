@@ -1,0 +1,1 @@
+{"text": "Answer: The Red Sea\nConfidence: 1.0\n\nThe Suez Canal connects the Mediterranean Sea to the Red Sea.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37957.370631000005, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

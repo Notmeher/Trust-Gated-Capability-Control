@@ -1,0 +1,1 @@
+{"text": "Answer: A) Pandemic\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22341.895876000082, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 361.6576151562505}}

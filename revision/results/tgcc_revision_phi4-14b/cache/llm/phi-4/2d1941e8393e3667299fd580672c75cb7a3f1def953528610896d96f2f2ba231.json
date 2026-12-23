@@ -1,0 +1,1 @@
+{"text": "Answer: The Madness of King Henry VIII\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41288.98884199998, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

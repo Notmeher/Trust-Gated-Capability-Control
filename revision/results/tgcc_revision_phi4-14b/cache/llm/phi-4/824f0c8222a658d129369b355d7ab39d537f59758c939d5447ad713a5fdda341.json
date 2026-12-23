@@ -1,0 +1,1 @@
+{"text": "Answer: The Khyber Pass is the mountain pass that lies between Pakistan and Afghanistan.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46811.45720599989, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

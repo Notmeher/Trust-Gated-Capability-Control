@@ -1,0 +1,1 @@
+{"text": "Answer: \"Greta Garbo\" is most famously associated with the line \"I want to be alone,\" which she utters in the 1932 film \"Grand Hotel.\"\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.245730000006, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 49, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

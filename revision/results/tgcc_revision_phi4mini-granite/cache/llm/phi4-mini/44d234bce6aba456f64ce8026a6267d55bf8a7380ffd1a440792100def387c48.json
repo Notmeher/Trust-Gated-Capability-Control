@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aconitase\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14865.699965999966, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

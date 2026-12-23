@@ -1,0 +1,1 @@
+{"text": "Answer: Serena Williams\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14445.845107000081, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

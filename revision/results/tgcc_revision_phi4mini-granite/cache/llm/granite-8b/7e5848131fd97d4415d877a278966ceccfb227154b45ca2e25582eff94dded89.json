@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a fictional brown bear portrayed by an actor in a bear suit.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.373227000026, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The eye\nConfidence: 1.0\n\nThe medical condition aphakia affects the eye, specifically the lens, which is absent or not functioning properly.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37668.963003999976, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

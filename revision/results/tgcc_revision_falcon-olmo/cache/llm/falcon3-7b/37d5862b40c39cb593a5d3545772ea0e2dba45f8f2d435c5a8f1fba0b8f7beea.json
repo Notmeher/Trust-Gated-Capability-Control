@@ -1,0 +1,1 @@
+{"text": "Answer: Baloo is a bear.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7030.9139209999785, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

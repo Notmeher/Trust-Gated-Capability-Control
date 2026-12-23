@@ -1,0 +1,1 @@
+{"text": "Answer: B) Sagittal suture\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22318.97380399994, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

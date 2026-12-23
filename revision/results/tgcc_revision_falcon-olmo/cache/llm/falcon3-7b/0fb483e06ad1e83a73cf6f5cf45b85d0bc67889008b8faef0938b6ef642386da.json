@@ -1,0 +1,1 @@
+{"text": "Answer: Steven Spielberg\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14444.577573999937, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

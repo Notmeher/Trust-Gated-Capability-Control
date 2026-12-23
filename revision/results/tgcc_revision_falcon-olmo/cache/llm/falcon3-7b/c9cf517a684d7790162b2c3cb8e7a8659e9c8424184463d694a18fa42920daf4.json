@@ -1,0 +1,1 @@
+{"text": "Answer: Atlanta\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.575222000101, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The primary raw materials used for making glass are silica (sand), soda ash, and limestone.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43061.59418599998, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

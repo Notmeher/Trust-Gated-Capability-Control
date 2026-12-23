@@ -1,0 +1,1 @@
+{"text": "Answer: The next British Prime Minister after Arthur Balfour was Winston Churchill.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50787.651027000036, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

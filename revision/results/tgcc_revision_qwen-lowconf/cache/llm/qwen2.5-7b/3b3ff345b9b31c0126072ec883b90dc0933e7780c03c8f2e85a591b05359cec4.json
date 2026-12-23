@@ -1,0 +1,1 @@
+{"text": "Answer: C) CO is less absorbed in water\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19797.750527000062, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

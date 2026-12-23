@@ -1,0 +1,1 @@
+{"text": "Answer: It was an advertisement for a new line of sports equipment targeting young males.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11743.84578099989, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Luteinizing hormone (LH) helps control ovulation.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41880.419476999916, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 609.1213031875}}

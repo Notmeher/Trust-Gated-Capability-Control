@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained to be a teacher, although he didn't qualify.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.501153000005, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

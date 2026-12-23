@@ -1,0 +1,1 @@
+{"text": "Answer: Manchester United was the first British football team to win the European Cup in 1968.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44356.868705999885, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

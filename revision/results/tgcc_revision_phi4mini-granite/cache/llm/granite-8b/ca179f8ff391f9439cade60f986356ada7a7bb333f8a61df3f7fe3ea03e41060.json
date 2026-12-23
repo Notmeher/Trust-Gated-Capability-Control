@@ -1,0 +1,1 @@
+{"text": "Answer: D) Western blot\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42365.02287899998, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 952.5233020625024}}

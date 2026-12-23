@@ -1,0 +1,1 @@
+{"text": "Answer: B) Abdominal mass\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13742.179932999989, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 275.63027412499963}}

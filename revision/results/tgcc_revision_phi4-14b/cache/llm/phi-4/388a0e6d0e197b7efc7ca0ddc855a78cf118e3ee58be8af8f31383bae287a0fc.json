@@ -1,0 +1,1 @@
+{"text": "Answer: The study of birds is called ornithology.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42003.908977000036, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

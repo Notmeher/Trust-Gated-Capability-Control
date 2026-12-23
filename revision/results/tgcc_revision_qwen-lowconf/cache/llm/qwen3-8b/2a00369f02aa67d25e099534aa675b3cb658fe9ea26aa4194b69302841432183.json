@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a famous 19th-century inventor known for creating the first electric lightbulb.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.381038999949, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

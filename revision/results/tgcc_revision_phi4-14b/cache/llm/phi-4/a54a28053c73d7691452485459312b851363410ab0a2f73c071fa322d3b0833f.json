@@ -1,0 +1,1 @@
+{"text": "Answer: A) Universal system\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51821.86326299984, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

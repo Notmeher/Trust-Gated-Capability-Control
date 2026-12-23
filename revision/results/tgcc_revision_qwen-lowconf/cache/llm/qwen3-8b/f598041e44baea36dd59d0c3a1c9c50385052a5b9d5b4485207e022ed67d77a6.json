@@ -1,0 +1,1 @@
+{"text": "Answer: B) Egg yolk  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22255.435497000006, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Beatles had a 70s No 1 hit with \"Kiss You All Over.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48269.83801699999, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

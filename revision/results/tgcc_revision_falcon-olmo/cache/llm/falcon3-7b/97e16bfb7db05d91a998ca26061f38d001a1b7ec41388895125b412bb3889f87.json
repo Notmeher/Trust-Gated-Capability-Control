@@ -1,0 +1,1 @@
+{"text": "Answer: B) Increase contrast\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 23187.049449999904, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 372.42137568750167}}

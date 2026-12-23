@@ -1,0 +1,1 @@
+{"text": "Answer: blood transfusion\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7036.652765999975, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

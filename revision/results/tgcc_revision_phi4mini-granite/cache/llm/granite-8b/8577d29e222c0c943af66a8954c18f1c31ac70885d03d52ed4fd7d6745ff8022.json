@@ -1,0 +1,1 @@
+{"text": "Answer: The failed \"Bomb Plot\" of 1944 was targeted at President Franklin D. Roosevelt.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37364.57886400013, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

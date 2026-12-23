@@ -1,0 +1,1 @@
+{"text": "Answer: John Astin\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35855.609981000045, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

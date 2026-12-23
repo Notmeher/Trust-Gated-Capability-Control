@@ -1,0 +1,1 @@
+{"text": "Answer: A) Increased HbF and normal HbA2\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23165.466196999885, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

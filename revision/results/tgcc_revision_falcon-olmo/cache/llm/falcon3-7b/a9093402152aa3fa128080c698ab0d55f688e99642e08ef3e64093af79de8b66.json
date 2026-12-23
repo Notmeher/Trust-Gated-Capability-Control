@@ -1,0 +1,1 @@
+{"text": "Answer: Red, Green, Blue\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12646.652238999992, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 177.5722317187487}}

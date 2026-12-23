@@ -1,0 +1,1 @@
+{"text": "Answer: A) Superior pole of patella and impinging on femoral component during flexion\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 15423.843667999903, "filtered": false, "meta": {"input_tokens": 202, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 325.01172571874906}}

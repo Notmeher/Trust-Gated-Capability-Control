@@ -1,0 +1,1 @@
+{"text": "Answer: Aether\nConfidence: 0.85\n\nAnswer: Quintessence\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39125.19253400001, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

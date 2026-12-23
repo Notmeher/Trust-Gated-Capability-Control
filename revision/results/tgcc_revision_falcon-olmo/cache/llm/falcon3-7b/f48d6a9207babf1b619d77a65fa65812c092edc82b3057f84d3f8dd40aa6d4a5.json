@@ -1,0 +1,1 @@
+{"text": "Answer: They were both American track and field athletes.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12581.090595000092, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

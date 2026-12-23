@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ewing's sarcoma\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27689.725530000032, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 419.9998168124992}}

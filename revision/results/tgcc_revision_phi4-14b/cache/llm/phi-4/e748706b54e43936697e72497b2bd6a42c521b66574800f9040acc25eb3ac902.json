@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lipoic acid\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 49791.71052600009, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 614.0265020625009}}

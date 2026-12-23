@@ -1,0 +1,1 @@
+{"text": "Answer: B) Partial pressure of CO is less Confidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17747.344200000043, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 280.7672039687503}}

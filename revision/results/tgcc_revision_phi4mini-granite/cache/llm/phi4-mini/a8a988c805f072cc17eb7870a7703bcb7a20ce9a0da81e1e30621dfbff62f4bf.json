@@ -1,0 +1,1 @@
+{"text": "Answer: A) Yellow colored sputum\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.142340999948, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

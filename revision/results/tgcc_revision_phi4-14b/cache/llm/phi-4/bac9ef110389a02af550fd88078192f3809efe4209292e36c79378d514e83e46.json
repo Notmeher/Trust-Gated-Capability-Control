@@ -1,0 +1,1 @@
+{"text": "Answer: Lignite is the type of coal that is brown and fibrous.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48248.889491, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

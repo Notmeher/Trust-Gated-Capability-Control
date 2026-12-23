@@ -1,0 +1,1 @@
+{"text": "Answer: C) Abrine  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25776.900042999954, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

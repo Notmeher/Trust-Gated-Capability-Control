@@ -1,0 +1,1 @@
+{"text": "Answer: Kagoshima International Airport is located in the United States.\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.755173000063, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bladder exostrophy\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.245135999794, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

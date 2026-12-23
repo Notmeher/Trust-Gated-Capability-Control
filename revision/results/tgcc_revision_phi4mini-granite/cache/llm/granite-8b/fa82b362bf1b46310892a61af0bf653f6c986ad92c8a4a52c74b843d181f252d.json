@@ -1,0 +1,1 @@
+{"text": "Answer: A) Arachnoiditis\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.46166700023, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

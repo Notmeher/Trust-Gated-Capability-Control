@@ -1,0 +1,1 @@
+{"text": "Answer: A) 0.5 mL of 1:1000 solution by intramuscular route\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.18260500011, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

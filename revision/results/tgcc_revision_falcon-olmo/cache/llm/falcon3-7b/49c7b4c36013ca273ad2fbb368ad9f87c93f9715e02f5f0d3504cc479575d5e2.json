@@ -1,0 +1,1 @@
+{"text": "Answer: Lauren Bacall\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13497.315545999982, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

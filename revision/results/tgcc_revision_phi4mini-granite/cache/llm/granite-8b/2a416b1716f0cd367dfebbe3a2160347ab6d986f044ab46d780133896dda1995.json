@@ -1,0 +1,1 @@
+{"text": "Answer: A) Histoplasma capsulatum\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26140.235977999964, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

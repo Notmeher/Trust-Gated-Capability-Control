@@ -1,0 +1,1 @@
+{"text": "Answer: Ukraine\nConfidence: 0.95\n\nThe world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in Ukraine.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.50521100008, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

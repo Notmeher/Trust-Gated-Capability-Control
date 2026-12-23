@@ -1,0 +1,1 @@
+{"text": "Answer: Bandar Seri Begawan International Airport is located in Malaysia.\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.84863200011, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

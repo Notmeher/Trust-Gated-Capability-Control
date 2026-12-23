@@ -1,0 +1,1 @@
+{"text": "Answer: 27\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11953.276205999828, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 194.42429978124665}}

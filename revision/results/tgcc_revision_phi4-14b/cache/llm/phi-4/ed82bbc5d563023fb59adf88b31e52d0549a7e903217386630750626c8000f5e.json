@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was Winston Churchill.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48270.465978999935, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

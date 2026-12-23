@@ -1,0 +1,1 @@
+{"text": "Answer: Cellulose\nConfidence: 0.95\n\nAnswer: Chitin\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39429.140828999945, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

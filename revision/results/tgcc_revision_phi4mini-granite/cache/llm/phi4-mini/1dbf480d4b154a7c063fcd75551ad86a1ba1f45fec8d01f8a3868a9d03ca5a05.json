@@ -1,0 +1,1 @@
+{"text": "Answer: A) Heterophile antibody test\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27159.63117299998, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

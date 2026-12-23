@@ -1,0 +1,1 @@
+{"text": "Answer: The heart has four chambers.\nConfidence: 0.95\n\nAnswer: The heart has three chambers.\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39124.625201999945, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

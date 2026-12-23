@@ -1,0 +1,1 @@
+{"text": "Answer: Jacks\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14007.995765999965, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

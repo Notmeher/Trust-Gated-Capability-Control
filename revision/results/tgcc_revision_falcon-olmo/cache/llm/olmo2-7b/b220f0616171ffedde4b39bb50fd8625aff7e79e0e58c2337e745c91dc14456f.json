@@ -1,0 +1,1 @@
+{"text": "Answer: D) Parietal cells\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21182.2617859998, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

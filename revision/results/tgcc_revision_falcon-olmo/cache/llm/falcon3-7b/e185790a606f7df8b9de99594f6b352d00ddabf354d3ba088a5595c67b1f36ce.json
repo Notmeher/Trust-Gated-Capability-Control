@@ -1,0 +1,1 @@
+{"text": "Answer: D) Prepare cast using vinyl polysiloxane\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18387.019515000135, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 281.3256578749979}}

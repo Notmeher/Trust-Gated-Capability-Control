@@ -1,0 +1,1 @@
+{"text": "Answer: A) Progesterone\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52974.93380700007, "filtered": false, "meta": {"input_tokens": 196, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 893.612322249993}}

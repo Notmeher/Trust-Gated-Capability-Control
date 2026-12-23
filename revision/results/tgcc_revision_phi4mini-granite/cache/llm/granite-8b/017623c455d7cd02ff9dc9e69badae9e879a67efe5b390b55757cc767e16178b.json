@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in swimming events, including the 100m backstroke and 4x100m medley relay.\nConfidence: 0.08", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27217.39517800006, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 52, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

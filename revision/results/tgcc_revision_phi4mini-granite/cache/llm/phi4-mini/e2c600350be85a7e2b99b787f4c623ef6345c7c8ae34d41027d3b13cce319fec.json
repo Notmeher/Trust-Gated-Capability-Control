@@ -1,0 +1,1 @@
+{"text": "Answer: Manchester United\nConfidence: 0.15\n\nAnswer: Liverpool\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36778.804470999945, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 23, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

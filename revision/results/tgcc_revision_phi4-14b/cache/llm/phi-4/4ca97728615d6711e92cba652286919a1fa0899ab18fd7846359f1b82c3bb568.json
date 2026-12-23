@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mesioangular\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47770.55379699982, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 629.4459571874995}}

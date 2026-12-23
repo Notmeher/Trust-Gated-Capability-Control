@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Nixon\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12168.103316000042, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

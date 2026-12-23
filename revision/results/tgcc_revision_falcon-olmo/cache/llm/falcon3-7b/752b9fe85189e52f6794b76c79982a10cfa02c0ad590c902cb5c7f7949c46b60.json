@@ -1,0 +1,1 @@
+{"text": "Answer: C) X-ray lumbar spine- AP view\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19539.995319000012, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

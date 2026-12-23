@@ -1,0 +1,1 @@
+{"text": "Answer: B) Endothelial cells\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20264.02516600001, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Marie Antoinette was born in the Holy Roman Empire, which is present-day Austria.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.238611000015, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Dentate nucleus\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43337.94000099988, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 16, "batch_size": 9, "gpu_ms_per_item": 805.2725889999945}}

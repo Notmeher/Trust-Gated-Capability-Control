@@ -1,0 +1,1 @@
+{"text": "Answer: B) Hydroxychloroquine\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 15420.346068999948, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 325.01172571874906}}

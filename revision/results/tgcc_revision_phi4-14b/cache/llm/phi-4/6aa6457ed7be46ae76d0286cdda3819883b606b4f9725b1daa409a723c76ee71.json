@@ -1,0 +1,1 @@
+{"text": "Answer: The first issue of \"The Beano\" was published in April 1950.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 27310.426968999993, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

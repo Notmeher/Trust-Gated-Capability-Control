@@ -1,0 +1,1 @@
+{"text": "Answer: B) 1 culture 12 hrly\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.77903999992, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

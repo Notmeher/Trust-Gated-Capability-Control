@@ -1,0 +1,1 @@
+{"text": "Answer: B) Deviation of the tongue to the left\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 15419.912559000068, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 325.01172571874906}}

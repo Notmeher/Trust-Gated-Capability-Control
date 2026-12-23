@@ -1,0 +1,1 @@
+{"text": "Answer: Brandon Lee died during the making of \"The Crow.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45447.73768000005, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 702.9328065625009}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Oxytocin\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.53867700027, "filtered": false, "meta": {"input_tokens": 233, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The attack on Pearl Harbor occurred in March 1941.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41342.86530500003, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

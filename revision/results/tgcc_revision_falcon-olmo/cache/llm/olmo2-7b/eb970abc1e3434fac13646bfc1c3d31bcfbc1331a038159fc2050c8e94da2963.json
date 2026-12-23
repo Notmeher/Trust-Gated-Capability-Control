@@ -1,0 +1,1 @@
+{"text": "Answer: The Jackson 5\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11839.907613999912, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

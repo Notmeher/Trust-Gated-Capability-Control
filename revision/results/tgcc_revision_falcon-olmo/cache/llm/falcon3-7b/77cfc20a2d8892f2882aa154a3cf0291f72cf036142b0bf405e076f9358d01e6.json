@@ -1,0 +1,1 @@
+{"text": "Answer: A) PMF\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18180.043059000014, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

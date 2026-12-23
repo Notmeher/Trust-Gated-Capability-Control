@@ -1,0 +1,1 @@
+{"text": "Answer: Charles E. \"Chuck\" Yeager\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.824056999969, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

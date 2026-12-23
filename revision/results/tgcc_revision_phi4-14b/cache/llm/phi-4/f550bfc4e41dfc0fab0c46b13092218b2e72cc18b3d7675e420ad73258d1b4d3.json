@@ -1,0 +1,1 @@
+{"text": "Answer: Yitzhak Rabin became Israel's head of state in 1993.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50461.75176099996, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

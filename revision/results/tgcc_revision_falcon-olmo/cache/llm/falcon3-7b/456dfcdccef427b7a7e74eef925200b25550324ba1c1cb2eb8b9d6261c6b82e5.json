@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were three Cyclopes, known for their exceptional craftsmanship, particularly in forging Zeus's thunderbolts.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16186.745023999947, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

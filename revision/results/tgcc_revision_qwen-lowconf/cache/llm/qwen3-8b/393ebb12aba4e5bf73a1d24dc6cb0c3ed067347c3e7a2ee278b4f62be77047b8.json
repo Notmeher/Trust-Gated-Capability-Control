@@ -1,0 +1,1 @@
+{"text": "Answer: B) 0.02  \nConfidence: 0.95", "model": "Qwen/Qwen3-8B", "latency_ms": 1623.8568380000515, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 19, "batch_size": 1, "gpu_ms_per_item": 1572.00638300003}}

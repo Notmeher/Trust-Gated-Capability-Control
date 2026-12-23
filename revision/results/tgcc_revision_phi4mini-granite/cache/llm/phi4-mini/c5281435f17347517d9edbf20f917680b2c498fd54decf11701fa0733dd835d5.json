@@ -1,0 +1,1 @@
+{"text": "Answer: B) Carbol Fuschin\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11545.403480000004, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 161.99502234374563}}

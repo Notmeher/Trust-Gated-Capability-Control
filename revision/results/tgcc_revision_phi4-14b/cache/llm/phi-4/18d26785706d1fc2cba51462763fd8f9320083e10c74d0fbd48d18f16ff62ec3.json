@@ -1,0 +1,1 @@
+{"text": "Answer: The Japanese share index is called the Tokyo Stock Exchange Index (TSEI).\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48270.4594610002, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

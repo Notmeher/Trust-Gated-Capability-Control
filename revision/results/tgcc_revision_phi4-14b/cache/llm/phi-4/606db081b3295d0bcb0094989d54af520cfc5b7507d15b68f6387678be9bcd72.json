@@ -1,0 +1,1 @@
+{"text": "Answer: B) Antral pack\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48890.683567, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 694.3109377500036}}

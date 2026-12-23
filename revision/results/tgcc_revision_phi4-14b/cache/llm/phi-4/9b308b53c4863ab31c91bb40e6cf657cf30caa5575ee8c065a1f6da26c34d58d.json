@@ -1,0 +1,1 @@
+{"text": "Answer: Muhammad Ali famously said, \"If I can't beat this bum, take my name off the record books.\"\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 42056.39962199996, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

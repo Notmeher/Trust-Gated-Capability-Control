@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was Prime Minister Winston Churchill.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 7030.061350999972, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 217.82613999999967}}

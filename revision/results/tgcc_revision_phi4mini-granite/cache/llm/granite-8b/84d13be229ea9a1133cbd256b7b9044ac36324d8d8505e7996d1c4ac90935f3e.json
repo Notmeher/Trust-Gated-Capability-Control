@@ -1,0 +1,1 @@
+{"text": "Answer: John Lennon was murdered in New York City.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29038.936187999978, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

@@ -1,0 +1,1 @@
+{"text": "The Hague Answer: Amsterdam Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.778184999906, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

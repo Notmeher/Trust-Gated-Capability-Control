@@ -1,0 +1,1 @@
+{"text": "Answer: The writer and politician who became Lord Tweedsmuir was John Buchan, known for his adventure novels and political career.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49217.382305, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

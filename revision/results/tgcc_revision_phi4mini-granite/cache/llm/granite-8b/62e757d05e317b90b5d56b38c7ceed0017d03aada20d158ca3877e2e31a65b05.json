@@ -1,0 +1,1 @@
+{"text": "Answer: Topeka\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19053.53723999997, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

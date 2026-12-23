@@ -1,0 +1,1 @@
+{"text": "Answer: C) Simple diffusion\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37311.3981529998, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Greater palatine nerve\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21108.362683999985, "filtered": false, "meta": {"input_tokens": 228, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 309.82321625000253}}

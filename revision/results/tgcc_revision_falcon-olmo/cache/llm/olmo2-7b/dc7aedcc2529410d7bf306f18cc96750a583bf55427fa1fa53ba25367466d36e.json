@@ -1,0 +1,1 @@
+{"text": "Answer: C) Point mutation\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19215.380445999926, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 289.4152265312542}}

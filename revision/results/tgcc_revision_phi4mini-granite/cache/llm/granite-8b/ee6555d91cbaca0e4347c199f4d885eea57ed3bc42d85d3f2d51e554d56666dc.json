@@ -1,0 +1,1 @@
+{"text": "Answer: B) Mylohyoid\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28944.194315999994, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

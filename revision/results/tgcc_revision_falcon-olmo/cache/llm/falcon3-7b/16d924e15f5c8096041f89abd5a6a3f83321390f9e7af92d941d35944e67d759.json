@@ -1,0 +1,1 @@
+{"text": "Answer: Betelgeuse\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18733.12156899999, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

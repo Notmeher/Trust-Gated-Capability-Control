@@ -1,0 +1,1 @@
+{"text": "Answer: John Astin provided the voice of Gomez in Hanna-Barbera's TV cartoons based on The Addams Family.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39945.0426819999, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

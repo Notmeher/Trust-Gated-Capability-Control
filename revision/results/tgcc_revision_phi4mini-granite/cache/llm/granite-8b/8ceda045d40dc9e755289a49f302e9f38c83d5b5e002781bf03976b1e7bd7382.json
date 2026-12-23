@@ -1,0 +1,1 @@
+{"text": "Answer: Men Against the Sea and Pitcairn's Island were sequels to The Bounty\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20322.393831999987, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Inadvertent lip biting after anesthesia\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 50004.685550999966, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 744.3283380625019}}

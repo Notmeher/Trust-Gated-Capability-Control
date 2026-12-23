@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in swimming events at the 1952 Helsinki Olympics.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.924746000097, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cauda equine syndrome\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22151.780424999968, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

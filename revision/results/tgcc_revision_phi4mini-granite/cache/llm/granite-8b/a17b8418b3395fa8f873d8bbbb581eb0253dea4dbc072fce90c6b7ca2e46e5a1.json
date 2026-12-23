@@ -1,0 +1,1 @@
+{"text": "Answer: The insect family is Army ants.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21020.801664000144, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

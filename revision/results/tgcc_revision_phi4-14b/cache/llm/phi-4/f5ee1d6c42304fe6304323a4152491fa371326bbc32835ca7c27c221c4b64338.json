@@ -1,0 +1,1 @@
+{"text": "Answer: Harold II lost his life in the Battle of Stamford Bridge.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.04899800004, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

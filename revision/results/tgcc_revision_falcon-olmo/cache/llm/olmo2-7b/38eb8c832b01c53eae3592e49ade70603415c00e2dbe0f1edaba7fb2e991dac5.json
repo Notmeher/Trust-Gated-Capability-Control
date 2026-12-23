@@ -1,0 +1,1 @@
+{"text": "The Great Wall of China\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.084400999986, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

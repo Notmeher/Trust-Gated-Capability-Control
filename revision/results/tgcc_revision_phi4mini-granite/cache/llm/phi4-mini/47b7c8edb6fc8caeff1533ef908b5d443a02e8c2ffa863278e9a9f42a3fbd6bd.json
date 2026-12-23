@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aemether plus lumefantrine\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10223.10857299999, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 151.28658096875114}}

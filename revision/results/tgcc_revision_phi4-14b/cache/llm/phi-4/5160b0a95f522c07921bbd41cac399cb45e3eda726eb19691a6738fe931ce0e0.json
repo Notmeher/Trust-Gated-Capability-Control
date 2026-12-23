@@ -1,0 +1,1 @@
+{"text": "Answer: The Baltimore Orioles are based in Baltimore, Maryland.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35856.29987899995, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

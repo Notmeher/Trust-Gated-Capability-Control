@@ -1,0 +1,1 @@
+{"text": "Answer: John Steinbeck\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14297.706632999962, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

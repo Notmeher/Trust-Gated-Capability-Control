@@ -1,0 +1,1 @@
+{"text": "Bituminous coal is known for its brown color and fibrous texture, providing a stable burning quality and high energy content. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.508866999968, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

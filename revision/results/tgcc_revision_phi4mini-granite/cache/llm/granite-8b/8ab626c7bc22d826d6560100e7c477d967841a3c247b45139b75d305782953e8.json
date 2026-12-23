@@ -1,0 +1,1 @@
+{"text": "Answer: Eddie Murphy's first movie was \"Coming to America\".\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.79836999999, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

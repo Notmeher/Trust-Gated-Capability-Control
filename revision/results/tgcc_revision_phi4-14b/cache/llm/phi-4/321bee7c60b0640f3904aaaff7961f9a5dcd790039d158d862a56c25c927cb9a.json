@@ -1,0 +1,1 @@
+{"text": "Answer: The Spice Girls' debut single was called \"Say You'll Be There.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42527.75451899993, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 25, "batch_size": 9, "gpu_ms_per_item": 1072.6075907777815}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Texas  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11641.595178999978, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

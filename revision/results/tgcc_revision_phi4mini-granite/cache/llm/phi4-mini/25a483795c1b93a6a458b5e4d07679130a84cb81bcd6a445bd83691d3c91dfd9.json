@@ -1,0 +1,1 @@
+{"text": "Answer: Ornithology\nConfidence: 0.95\n\nAnswer: Avianology\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21682.39718899997, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Lawyer\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.368529999996, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

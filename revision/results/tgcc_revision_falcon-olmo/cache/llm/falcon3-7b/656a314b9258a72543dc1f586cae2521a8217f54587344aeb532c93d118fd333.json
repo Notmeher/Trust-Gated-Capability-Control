@@ -1,0 +1,1 @@
+{"text": "Answer: Radclyffe Hall\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15481.27110200005, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 270.95954631249697}}

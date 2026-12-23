@@ -1,0 +1,1 @@
+{"text": "Answer: The French Open\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41676.892473000065, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 833.4844086249973}}

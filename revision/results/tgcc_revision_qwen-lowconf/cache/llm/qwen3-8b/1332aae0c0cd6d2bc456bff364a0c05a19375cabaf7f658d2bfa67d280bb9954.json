@@ -1,0 +1,1 @@
+{"text": "Answer: Lisbon  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15278.921847999982, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

@@ -1,0 +1,1 @@
+{"text": "Richard Dawson hosted the original version of Family Feud. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11837.764248999974, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

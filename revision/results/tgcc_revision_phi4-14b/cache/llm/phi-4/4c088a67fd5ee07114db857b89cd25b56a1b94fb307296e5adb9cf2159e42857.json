@@ -1,0 +1,1 @@
+{"text": "Answer: D) Papilloma virus\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45003.697060999686, "filtered": false, "meta": {"input_tokens": 208, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 737.5865313750012}}

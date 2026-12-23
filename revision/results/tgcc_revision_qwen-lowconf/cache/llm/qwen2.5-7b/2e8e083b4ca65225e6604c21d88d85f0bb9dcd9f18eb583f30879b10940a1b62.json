@@ -1,0 +1,1 @@
+{"text": "Answer: The establishment was called The Texas Rose.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15775.952791000009, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

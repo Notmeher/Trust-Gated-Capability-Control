@@ -1,0 +1,1 @@
+{"text": "Answer: Saturn\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7031.334623000021, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

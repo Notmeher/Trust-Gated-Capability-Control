@@ -1,0 +1,1 @@
+{"text": "Answer: Khyber Pass\nConfidence: 0.95\n\nAnswer: Bolan Pass\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19886.336839000025, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

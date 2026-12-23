@@ -1,0 +1,1 @@
+{"text": "Answer: John Lee Hooker\nConfidence: 0.15\n\nAnswer: The Red Hot Peppers were a fictional band, not a real group of musicians.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 41185.03479700007, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 619.5228001562505}}

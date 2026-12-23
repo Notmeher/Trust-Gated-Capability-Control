@@ -1,0 +1,1 @@
+{"text": "Answer: Spam is unsolicited bulk email sent to a large number of recipients.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12832.03319000006, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The film \"Barbarella\" (1968).\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 11723.244349999959, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

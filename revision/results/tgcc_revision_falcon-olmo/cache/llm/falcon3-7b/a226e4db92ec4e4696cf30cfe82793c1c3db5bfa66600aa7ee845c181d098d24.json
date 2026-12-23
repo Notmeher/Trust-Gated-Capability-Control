@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Noble\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.373085000094, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

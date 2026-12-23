@@ -1,0 +1,1 @@
+{"text": "Answer: The Sea-Wolf\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36336.87809800006, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

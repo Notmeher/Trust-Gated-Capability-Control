@@ -1,0 +1,1 @@
+{"text": "Answer: A) Superior meatus\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34347.15473899996, "filtered": false, "meta": {"input_tokens": 230, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

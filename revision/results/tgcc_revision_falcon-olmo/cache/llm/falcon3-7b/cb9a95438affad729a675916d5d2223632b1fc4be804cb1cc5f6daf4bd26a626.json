@@ -1,0 +1,1 @@
+{"text": "Answer: B) 417 CrPC\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19531.11157000001, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

@@ -1,0 +1,1 @@
+{"text": "Answer: It was interrupted by a song called \"Every Breath You Take\" by The Police.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15224.28692199992, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

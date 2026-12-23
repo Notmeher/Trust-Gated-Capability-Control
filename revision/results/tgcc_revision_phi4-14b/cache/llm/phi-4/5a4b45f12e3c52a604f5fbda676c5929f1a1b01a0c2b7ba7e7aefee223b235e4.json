@@ -1,0 +1,1 @@
+{"text": "Answer: C) Candida albicans\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42709.43865899994, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 665.3070334375002}}

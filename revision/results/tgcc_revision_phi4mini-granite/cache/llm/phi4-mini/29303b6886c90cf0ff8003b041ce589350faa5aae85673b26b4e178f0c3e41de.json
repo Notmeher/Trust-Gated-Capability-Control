@@ -1,0 +1,1 @@
+{"text": "Answer: Sherlock Holmes\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23156.87729800004, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

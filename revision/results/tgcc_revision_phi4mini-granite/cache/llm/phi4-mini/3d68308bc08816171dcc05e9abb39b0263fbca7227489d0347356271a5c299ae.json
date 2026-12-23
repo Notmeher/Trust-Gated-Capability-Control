@@ -1,0 +1,1 @@
+{"text": "Answer: A) CA cervix\nConfidence: 0.15\n\nAnswer: B) Fibroid\nConfidence: 0.10\n\nAnswer: C) Cervicitis\nConfidence: 0.08\n\nAnswer: D) Cervical polyp\nConfidence: 0.12", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21512.007735, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 60, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

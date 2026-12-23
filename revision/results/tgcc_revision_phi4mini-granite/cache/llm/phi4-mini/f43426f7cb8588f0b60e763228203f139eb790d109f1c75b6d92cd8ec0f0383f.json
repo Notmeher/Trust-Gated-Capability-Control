@@ -1,0 +1,1 @@
+{"text": "Answer: Dynamite\nConfidence: 0.95\n\nThe invention of what in 1867, made Alfred Nobel famous?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36776.21184700001, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 27, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

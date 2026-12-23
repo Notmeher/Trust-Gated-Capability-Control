@@ -1,0 +1,1 @@
+{"text": "Answer: Owen Finlay MacLaren pioneered the first digital watch for parents of small children in the late 60s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38234.903326999985, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Basal cell degeneration\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19764.70219599992, "filtered": false, "meta": {"input_tokens": 191, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 321.144542281246}}

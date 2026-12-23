@@ -1,0 +1,1 @@
+{"text": "Answer: D) Quiet wakefulness\nConfidence: 0.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.24396899992, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Contraction is initiated by calcium binding to troponin\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31315.423895999855, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

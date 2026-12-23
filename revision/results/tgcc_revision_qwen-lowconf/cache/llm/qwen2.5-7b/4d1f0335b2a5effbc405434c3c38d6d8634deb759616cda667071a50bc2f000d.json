@@ -1,0 +1,1 @@
+{"text": "Answer: A) Anaphylactic shock\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19797.299722000163, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

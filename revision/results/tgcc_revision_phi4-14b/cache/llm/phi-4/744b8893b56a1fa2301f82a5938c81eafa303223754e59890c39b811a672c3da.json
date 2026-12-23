@@ -1,0 +1,1 @@
+{"text": "Answer: A) Superior oblique\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48888.815251999855, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 761.2707269374965}}

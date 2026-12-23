@@ -1,0 +1,1 @@
+{"text": "Answer: Ehud Barak\nConfidence: 0.95\n\nAnswer: Benjamin Netanyahu\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39543.07309600006, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

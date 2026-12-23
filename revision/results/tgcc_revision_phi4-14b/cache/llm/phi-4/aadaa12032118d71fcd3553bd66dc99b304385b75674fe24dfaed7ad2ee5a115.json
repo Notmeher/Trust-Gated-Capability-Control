@@ -1,0 +1,1 @@
+{"text": "Answer: The \"two imposters\" referred to by Rudyard Kipling in his poem \"The Gods of the Copybook Headings\" are \"Religion and Repentance.\"\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 37226.693555, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 46, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

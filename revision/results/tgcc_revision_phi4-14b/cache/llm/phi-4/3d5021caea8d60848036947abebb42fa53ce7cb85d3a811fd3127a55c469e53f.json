@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Kelly\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 37857.83849699999, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

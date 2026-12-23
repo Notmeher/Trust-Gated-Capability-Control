@@ -1,0 +1,1 @@
+{"text": "Answer: C) Zidovudine given to mother antenataly and to neonate after bih\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10817.925722999917, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

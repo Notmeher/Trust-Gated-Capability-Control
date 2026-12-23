@@ -1,0 +1,1 @@
+{"text": "Answer: A) Erythema\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19543.843254999956, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

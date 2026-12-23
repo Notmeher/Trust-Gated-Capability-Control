@@ -1,0 +1,1 @@
+{"text": "Answer: Marilyn Monroe\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28099.040236000066, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

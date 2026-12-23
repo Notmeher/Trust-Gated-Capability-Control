@@ -1,0 +1,1 @@
+{"text": "Answer: The Crow\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37226.70037900002, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Orioles come from Baltimore, Maryland.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14546.520257999986, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

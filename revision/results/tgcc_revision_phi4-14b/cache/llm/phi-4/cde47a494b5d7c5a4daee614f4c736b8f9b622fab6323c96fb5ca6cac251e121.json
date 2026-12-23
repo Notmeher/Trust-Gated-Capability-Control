@@ -1,0 +1,1 @@
+{"text": "Answer: A) Multiple myeloma\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 95587.86563499985, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 3509.8423938750047}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The group of islands is called the Maldives.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13564.936148000015, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

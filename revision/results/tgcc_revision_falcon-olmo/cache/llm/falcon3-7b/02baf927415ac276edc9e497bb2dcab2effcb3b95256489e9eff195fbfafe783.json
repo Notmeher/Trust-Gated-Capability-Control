@@ -1,0 +1,1 @@
+{"text": "Answer: Sweet and Innocent and Too Young was a British pop group from the 1960s.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.15145199998, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

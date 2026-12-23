@@ -1,0 +1,1 @@
+{"text": "Answer: C) Person with increased residual volume\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20771.562284000083, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 326.5239753750038}}

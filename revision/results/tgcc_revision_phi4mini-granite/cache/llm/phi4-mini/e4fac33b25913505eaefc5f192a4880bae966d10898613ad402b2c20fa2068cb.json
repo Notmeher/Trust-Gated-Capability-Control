@@ -1,0 +1,1 @@
+{"text": "Answer: A) 5HT4 agonist\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12740.074165000124, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

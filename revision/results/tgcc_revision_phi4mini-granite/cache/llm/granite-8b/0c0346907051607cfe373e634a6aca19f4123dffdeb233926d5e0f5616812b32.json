@@ -1,0 +1,1 @@
+{"text": "Answer: INTERPOL\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32843.17575099999, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 12, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

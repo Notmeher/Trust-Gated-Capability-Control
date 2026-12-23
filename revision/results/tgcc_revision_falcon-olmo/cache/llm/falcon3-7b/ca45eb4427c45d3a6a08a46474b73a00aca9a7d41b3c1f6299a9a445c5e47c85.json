@@ -1,0 +1,1 @@
+{"text": "Answer: A) Preterm labour\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20265.79694199995, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

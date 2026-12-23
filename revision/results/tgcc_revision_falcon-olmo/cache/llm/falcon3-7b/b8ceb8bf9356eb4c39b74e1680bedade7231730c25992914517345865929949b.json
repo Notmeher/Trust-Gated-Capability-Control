@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was the secretary of Frank Lloyd Wright.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.057613999981, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

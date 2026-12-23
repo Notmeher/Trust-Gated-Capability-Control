@@ -1,0 +1,1 @@
+{"text": "Answer: Splendor in the Grass\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10502.767073000086, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 153.01678734375201}}

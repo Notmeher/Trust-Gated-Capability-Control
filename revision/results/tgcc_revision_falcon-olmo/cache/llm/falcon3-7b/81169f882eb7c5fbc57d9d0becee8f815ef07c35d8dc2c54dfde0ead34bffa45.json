@@ -1,0 +1,1 @@
+{"text": "Answer: B) Kawasaki disease\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20926.723000000038, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 339.90073453124836}}

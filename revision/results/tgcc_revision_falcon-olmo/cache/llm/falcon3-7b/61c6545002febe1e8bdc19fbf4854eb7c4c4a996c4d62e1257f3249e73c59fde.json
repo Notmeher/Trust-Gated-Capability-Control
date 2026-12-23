@@ -1,0 +1,1 @@
+{"text": "Answer: A) Marginal perforation\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8840.774685999917, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

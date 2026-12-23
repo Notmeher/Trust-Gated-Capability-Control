@@ -1,0 +1,1 @@
+{"text": "Answer: C) Reverse shoulder replacement\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 10735.671139999795, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 669.4391671875053}}

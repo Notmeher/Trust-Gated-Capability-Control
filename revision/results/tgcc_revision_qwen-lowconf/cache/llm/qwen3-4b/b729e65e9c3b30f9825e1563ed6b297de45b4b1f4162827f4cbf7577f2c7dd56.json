@@ -1,0 +1,1 @@
+{"text": "Answer: B) Scaphoid fracture  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16269.040732000009, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

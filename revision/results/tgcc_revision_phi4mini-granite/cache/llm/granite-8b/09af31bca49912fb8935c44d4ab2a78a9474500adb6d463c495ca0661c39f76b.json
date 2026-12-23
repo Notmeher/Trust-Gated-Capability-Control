@@ -1,0 +1,1 @@
+{"text": "Answer: The sun and moon stood still before Joshua, as described in the Book of Joshua (Joshua 10:12-14).\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20322.52039399987, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

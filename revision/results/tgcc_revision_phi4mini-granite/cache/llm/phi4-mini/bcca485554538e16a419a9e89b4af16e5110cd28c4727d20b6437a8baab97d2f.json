@@ -1,0 +1,1 @@
+{"text": "Answer: The Third Crusade\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38344.15534599998, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

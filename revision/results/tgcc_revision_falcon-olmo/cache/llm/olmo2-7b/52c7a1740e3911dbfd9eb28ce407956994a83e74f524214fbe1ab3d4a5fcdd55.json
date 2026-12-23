@@ -1,0 +1,1 @@
+{"text": "The Four Seasons had a 60s No 1 with Downtown Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.56009300011, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

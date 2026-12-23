@@ -1,0 +1,1 @@
+{"text": "Answer: Audrey Hepburn was voted Miss Greenwich Village in 1942.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.60917700001, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Caspase 9\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 23147.278081999957, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

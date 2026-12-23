@@ -1,0 +1,1 @@
+{"text": "Answer: The Internet originated in the United States.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.469360000065, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

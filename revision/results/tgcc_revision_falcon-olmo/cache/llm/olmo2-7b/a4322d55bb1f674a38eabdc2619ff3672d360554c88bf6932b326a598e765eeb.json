@@ -1,0 +1,1 @@
+{"text": "Answer: B) Outer hair cell\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20380.94495300015, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 286.9889179999987}}

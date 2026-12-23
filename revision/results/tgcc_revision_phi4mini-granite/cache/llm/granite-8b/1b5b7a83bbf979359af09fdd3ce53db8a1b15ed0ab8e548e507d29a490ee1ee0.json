@@ -1,0 +1,1 @@
+{"text": "Answer: The Madness of George III\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25920.68004299995, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

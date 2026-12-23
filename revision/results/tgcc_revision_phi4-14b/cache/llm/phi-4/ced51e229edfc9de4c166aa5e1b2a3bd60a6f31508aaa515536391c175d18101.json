@@ -1,0 +1,1 @@
+{"text": "Answer: The Habsburg dynasty is named after a castle in France.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.27315099991, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Heinrich Himmler\nConfidence: 0.95\n\nAnswer: Reinhard Heydrich\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39542.990541999985, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

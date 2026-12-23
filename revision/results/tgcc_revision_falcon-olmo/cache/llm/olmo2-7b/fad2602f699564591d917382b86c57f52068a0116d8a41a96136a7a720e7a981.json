@@ -1,0 +1,1 @@
+{"text": "Gregory Peck Answer: 0.08", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11874.818443000095, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

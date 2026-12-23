@@ -1,0 +1,1 @@
+{"text": "Answer: Reims, France, is known for its champagne production and was the site where the German High Command surrendered in WWII.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 50432.055062000014, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

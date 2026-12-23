@@ -1,0 +1,1 @@
+{"text": "Answer: Eugene O'Neill\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14007.558257999961, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

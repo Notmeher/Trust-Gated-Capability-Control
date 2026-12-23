@@ -1,0 +1,1 @@
+{"text": "Answer: A) Change in specific gravity of lungs\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 44236.053902000094, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 677.0262075624913}}

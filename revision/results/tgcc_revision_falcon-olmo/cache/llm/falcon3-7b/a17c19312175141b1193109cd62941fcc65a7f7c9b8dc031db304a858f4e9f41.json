@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fixed kvp & mA\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22319.34396300005, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

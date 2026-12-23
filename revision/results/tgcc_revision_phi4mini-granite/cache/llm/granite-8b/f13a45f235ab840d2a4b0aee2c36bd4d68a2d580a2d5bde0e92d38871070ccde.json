@@ -1,0 +1,1 @@
+{"text": "Answer: Pete Sampras did not win the French Open in the 20th century.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42926.586690000026, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Triphasic\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11547.903167999948, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 165.61665981249973}}

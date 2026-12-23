@@ -1,0 +1,1 @@
+{"text": "Answer: B) Increased glomerular hydrostatic pressure\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.254161000037, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

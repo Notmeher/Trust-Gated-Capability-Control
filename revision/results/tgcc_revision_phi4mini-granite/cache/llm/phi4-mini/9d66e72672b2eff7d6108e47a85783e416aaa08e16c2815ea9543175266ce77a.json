@@ -1,0 +1,1 @@
+{"text": "Answer: A) HR/MAP\nConfidence: 0.15\n\nAnswer: B) MAP/HR\nConfidence: 0.05\n\nAnswer: C) HR/SBP\nConfidence: 0.10\n\nAnswer: D) HR/DBP\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31317.453920999924, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 61, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

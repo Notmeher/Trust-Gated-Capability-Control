@@ -1,0 +1,1 @@
+{"text": "Answer: The national anthem \"God Save the Queen\" consists of five verses.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44357.13123499999, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

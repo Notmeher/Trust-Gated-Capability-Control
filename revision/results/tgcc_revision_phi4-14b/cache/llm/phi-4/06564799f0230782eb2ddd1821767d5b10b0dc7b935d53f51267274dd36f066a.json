@@ -1,0 +1,1 @@
+{"text": "Answer: Men Against the Sea and Pitcairn's Island were sequels to \"The Sea-Wolf\" by Jack London.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.33957600001, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

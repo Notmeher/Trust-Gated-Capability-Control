@@ -1,0 +1,1 @@
+{"text": "Answer: D) DHEA\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14867.517386000145, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

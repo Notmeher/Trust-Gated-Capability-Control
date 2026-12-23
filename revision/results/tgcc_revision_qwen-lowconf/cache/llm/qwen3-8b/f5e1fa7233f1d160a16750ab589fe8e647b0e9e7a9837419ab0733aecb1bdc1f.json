@@ -1,0 +1,1 @@
+{"text": "Answer: The surname was \"Jackson\" in the band \"Jackson 5\"\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14246.34344900005, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

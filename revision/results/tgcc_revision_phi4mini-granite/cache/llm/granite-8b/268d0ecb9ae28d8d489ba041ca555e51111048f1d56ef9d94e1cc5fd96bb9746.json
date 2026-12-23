@@ -1,0 +1,1 @@
+{"text": "Answer: Macrocystis pyrifera, commonly known as giant kelp, is often mistakenly thought to grow up to 100 meters in length.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41184.01482700006, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

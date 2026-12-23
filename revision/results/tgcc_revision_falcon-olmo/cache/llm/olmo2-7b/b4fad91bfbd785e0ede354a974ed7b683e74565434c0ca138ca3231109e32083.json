@@ -1,0 +1,1 @@
+{"text": "Answer: George Orwell\nConfidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.688101000032, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

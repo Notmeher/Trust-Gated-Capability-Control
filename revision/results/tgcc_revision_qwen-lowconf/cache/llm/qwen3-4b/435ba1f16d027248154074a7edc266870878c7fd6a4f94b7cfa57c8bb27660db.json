@@ -1,0 +1,1 @@
+{"text": "Answer: Roald Amundsen  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11055.65634100003, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

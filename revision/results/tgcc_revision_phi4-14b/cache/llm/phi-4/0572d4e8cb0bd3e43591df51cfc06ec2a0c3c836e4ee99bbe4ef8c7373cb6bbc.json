@@ -1,0 +1,1 @@
+{"text": "Answer: Joey Richardson is the son of Vanessa Redgrave.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 43792.94215300013, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

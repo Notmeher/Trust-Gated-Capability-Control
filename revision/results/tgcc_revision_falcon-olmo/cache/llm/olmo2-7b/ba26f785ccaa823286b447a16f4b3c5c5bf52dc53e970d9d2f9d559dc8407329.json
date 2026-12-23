@@ -1,0 +1,1 @@
+{"text": "Answer: C) 20 mL/kg of 0.45% normal saline\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20039.51020699992, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

@@ -1,0 +1,1 @@
+{"text": "Answer: David Wayne Harrison Ford\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37596.390649, "filtered": false, "meta": {"input_tokens": 77, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

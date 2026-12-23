@@ -1,0 +1,1 @@
+{"text": "Answer: C) Return of appetite\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 95349.87194199994, "filtered": false, "meta": {"input_tokens": 191, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

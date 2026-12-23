@@ -1,0 +1,1 @@
+{"text": "Answer: Patrick Stewart\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 37856.98349799998, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

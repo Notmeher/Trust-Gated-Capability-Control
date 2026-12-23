@@ -1,0 +1,1 @@
+{"text": "Answer: Bobby Vinton had a big 60s No. 1 hit with \"Roses Are Red (My Love)\" in 1964.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.252338000035, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 39, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

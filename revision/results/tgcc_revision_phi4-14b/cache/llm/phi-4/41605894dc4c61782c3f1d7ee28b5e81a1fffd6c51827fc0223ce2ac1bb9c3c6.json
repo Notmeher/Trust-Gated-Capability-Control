@@ -1,0 +1,1 @@
+{"text": "Answer: The high chair.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 36505.92055899995, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

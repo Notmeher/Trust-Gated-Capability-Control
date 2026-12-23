@@ -1,0 +1,1 @@
+{"text": "Answer: Stereo records first went on sale in the 1950s.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.214202999996, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

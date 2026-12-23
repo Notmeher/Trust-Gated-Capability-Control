@@ -1,0 +1,1 @@
+{"text": "Answer: Radclyffe Hall\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37957.44151799999, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

@@ -1,0 +1,1 @@
+{"text": "Answer: No, the letter 'e' is the most common letter used in the English language, and 't' is the third most common.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41572.316784999995, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 668.2442384374951}}

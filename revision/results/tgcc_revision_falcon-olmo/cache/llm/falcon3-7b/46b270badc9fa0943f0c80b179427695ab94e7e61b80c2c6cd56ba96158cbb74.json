@@ -1,0 +1,1 @@
+{"text": "Answer: D) Amylase\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21833.045524999987, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 306.67792025000296}}

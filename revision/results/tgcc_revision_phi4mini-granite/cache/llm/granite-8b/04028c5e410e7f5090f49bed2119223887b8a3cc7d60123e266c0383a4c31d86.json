@@ -1,0 +1,1 @@
+{"text": "Answer: River Phoenix died during the making of \"The Thing Called Love\".\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21330.002652000076, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

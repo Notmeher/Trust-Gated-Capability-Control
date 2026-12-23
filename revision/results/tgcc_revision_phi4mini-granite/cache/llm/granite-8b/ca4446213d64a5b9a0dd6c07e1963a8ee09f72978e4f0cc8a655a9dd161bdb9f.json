@@ -1,0 +1,1 @@
+{"text": "Answer: B) Critical closing pressure\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28368.33956600003, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 433.8675272500012}}

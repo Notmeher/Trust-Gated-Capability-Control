@@ -1,0 +1,1 @@
+{"text": "Answer: Red Bull\nConfidence: 0.95\n\nAnswer: Coca-Cola\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18230.183706000047, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

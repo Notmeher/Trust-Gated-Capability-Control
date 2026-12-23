@@ -1,0 +1,1 @@
+{"text": "Answer: C) International Classification of Diseases, 10th revision  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16637.025343999994, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

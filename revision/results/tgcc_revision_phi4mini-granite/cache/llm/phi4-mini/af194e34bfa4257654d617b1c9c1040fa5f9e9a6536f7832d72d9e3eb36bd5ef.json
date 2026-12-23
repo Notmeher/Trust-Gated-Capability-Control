@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is found in the muscles of vertebrates.\nConfidence: 0.95\n\nAnswer: Myoglobin is found in the liver of vertebrates.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39429.32295000003, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Normal HbF and decreased HbA2\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.625165000038, "filtered": false, "meta": {"input_tokens": 248, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

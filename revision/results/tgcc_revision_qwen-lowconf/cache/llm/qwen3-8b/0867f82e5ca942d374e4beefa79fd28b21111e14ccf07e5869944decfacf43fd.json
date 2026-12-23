@@ -1,0 +1,1 @@
+{"text": "Answer: Vivien Leigh\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7387.309488999904, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Trans-scaphoid perilunate fracture\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19551.63329800007, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

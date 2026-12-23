@@ -1,0 +1,1 @@
+{"text": "Answer: B) Aspergillosis\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 46837.782865999994, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 708.3836766875038}}

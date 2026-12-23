@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fibroid\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46857.08074900003, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 729.5218823124969}}

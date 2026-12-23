@@ -1,0 +1,1 @@
+{"text": "Answer: July 20, 1968\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16568.015193000065, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

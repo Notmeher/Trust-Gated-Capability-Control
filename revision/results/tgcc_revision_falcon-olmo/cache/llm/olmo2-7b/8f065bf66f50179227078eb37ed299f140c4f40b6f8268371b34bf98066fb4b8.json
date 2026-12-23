@@ -1,0 +1,1 @@
+{"text": "George H. W. Bush Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.779667999957, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

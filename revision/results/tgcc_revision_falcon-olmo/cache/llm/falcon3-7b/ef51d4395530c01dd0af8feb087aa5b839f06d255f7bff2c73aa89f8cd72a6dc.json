@@ -1,0 +1,1 @@
+{"text": "Answer: D) c-erbB1\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.195685999963, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Distal tubules and collecting ducts in the kidney\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 13135.293022999804, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 409.17570943749837}}

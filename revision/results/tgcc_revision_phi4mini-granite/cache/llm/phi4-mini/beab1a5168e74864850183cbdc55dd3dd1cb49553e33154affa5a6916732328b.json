@@ -1,0 +1,1 @@
+{"text": "Answer: Gluteus maximus\nConfidence: 0.95\n\nAnswer: Gluteus medius\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39124.66834700001, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

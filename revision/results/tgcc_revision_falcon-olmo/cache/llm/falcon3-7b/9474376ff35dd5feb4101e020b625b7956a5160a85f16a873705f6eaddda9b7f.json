@@ -1,0 +1,1 @@
+{"text": "Answer: Yuan Yuan was caught carrying drugs for the Chinese national basketball team.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14549.356846000024, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

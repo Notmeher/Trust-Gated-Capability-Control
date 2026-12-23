@@ -1,0 +1,1 @@
+{"text": "Answer: The Third Crusade was led by Philip II Augustus of France and Richard I of England.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41180.62597799985, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

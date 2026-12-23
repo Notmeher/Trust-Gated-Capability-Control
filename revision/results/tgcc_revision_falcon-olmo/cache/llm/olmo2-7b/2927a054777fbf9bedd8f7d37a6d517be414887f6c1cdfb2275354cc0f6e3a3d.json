@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by a sniper's bullet while riding in a convertible car. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11700.628320000078, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 190.95311859375386}}

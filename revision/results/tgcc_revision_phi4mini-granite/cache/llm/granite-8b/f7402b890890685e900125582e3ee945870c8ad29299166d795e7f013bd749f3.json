@@ -1,0 +1,1 @@
+{"text": "Answer: D) Postsynaptic nicotinic receptors\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31164.50511899984, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

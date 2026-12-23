@@ -1,0 +1,1 @@
+{"text": "Answer: The longest moon landing occurred during Apollo 17, lasting approximately 75 hours.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29041.88047100001, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

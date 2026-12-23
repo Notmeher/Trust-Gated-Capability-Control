@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hyper IgM syndrome\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10170.652007000059, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 160.8360201250001}}

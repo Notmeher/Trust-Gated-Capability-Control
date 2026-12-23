@@ -1,0 +1,1 @@
+{"text": "Answer: Alien\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14952.83633200006, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Acid Fast Stain\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21107.21902099999, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 309.82321625000253}}

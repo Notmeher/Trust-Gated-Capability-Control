@@ -1,0 +1,1 @@
+{"text": "Answer: Man v. Food\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34025.34128299999, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

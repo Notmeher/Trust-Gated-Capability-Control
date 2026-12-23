@@ -1,0 +1,1 @@
+{"text": "Answer: The Kenai Fjords National Park, known for its stunning glaciers and wildlife, is the most popular natural attraction in Alaska.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51534.28916200005, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

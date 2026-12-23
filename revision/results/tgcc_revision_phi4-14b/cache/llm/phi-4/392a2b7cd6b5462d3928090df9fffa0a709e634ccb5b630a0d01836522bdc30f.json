@@ -1,0 +1,1 @@
+{"text": "Answer: B) Replace warfarin with heparin in First trimester\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 95350.78097499991, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Gown\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22626.301301000014, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 335.96897350000177}}

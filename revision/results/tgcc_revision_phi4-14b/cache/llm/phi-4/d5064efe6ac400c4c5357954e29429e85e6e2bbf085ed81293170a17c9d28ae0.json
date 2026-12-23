@@ -1,0 +1,1 @@
+{"text": "Answer: The sword and mask of Genghis Khan.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35630.97047899998, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

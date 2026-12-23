@@ -1,0 +1,1 @@
+{"text": "Answer: Maastricht Treaty is associated with the city of Maastricht in the Netherlands.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42928.20636600004, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

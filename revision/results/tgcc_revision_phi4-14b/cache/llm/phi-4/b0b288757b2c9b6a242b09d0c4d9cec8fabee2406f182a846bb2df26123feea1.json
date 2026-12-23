@@ -1,0 +1,1 @@
+{"text": "Answer: The green pigment used by plants to trap sunlight is called chlorophyll b.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48247.81990399992, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Herpes simplex\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21080.112337999934, "filtered": false, "meta": {"input_tokens": 256, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

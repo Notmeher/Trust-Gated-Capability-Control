@@ -1,0 +1,1 @@
+{"text": "Answer: July 20, 1969\nConfidence: 0.95\n\nAnswer: July 21, 1969\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18229.77360900006, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Stable angina\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26505.25086999994, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

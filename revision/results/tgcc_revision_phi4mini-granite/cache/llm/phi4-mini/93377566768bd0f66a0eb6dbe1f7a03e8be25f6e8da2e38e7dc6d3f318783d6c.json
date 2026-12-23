@@ -1,0 +1,1 @@
+{"text": "Answer: (A) Research papers and other articles proving efficacy of the drug\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12465.577345999918, "filtered": false, "meta": {"input_tokens": 245, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 178.8014231250017}}

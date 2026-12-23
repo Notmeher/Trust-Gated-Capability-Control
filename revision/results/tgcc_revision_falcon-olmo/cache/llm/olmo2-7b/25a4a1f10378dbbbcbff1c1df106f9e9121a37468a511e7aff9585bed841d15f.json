@@ -1,0 +1,1 @@
+{"text": "Johann Strauss II\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10257.271666000179, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 159.2706077187529}}

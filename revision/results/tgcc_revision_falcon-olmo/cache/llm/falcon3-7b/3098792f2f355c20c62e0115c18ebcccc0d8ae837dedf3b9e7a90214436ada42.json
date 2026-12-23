@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ketoconazole\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18053.172784000024, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

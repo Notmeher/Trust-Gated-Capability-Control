@@ -1,0 +1,1 @@
+{"text": "Answer: Helium (He)\nConfidence: 0.15\n\nAnswer: Hydrogen (H)\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39126.55135099999, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

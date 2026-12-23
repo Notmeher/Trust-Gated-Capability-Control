@@ -1,0 +1,1 @@
+{"text": "Answer: The Madness of King George\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14445.119460000002, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

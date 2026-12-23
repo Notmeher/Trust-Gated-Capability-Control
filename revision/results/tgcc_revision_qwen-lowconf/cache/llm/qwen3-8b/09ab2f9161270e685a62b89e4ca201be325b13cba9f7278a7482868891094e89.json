@@ -1,0 +1,1 @@
+{"text": "Answer: The show was first hosted by a famous actor known for his role in a popular 1980s sitcom.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.787360999951, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

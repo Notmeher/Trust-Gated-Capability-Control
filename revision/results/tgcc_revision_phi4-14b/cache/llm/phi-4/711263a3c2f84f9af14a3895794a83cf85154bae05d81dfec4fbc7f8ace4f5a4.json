@@ -1,0 +1,1 @@
+{"text": "Answer: The Daily Universal Register was relaunched as The Times.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 27314.394129999982, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

@@ -1,0 +1,1 @@
+{"text": "Answer: \"Splendor in the Grass\"\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12130.791061999957, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

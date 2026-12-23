@@ -1,0 +1,1 @@
+{"text": "Answer: C) Apo E and Apo B-100  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22421.60976799994, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 348.7757971250005}}

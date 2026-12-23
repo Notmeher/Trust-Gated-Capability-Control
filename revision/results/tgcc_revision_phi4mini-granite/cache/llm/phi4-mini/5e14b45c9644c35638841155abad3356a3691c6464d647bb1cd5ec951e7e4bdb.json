@@ -1,0 +1,1 @@
+{"text": "Answer: Adele\nConfidence: 0.95\n\nAnswer: Ed Sheeran\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16503.06035899996, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 272.7598232187489}}

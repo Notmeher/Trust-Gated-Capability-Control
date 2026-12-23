@@ -1,0 +1,1 @@
+{"text": "Answer: The branch of science with four fundamental principles of addition, subtraction, multiplication, and division is biology.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42003.732236999895, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

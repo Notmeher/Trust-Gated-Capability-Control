@@ -1,0 +1,1 @@
+{"text": "Answer: A triangle with sides of unequal length is called a scalene triangle.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21685.032621999882, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

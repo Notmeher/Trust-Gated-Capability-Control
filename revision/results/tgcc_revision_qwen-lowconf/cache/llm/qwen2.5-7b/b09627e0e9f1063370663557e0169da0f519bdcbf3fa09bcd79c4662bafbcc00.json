@@ -1,0 +1,1 @@
+{"text": "Answer: Dangerous Minds\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6819.288592000021, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

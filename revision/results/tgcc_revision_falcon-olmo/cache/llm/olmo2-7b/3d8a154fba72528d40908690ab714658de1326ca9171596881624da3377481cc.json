@@ -1,0 +1,1 @@
+{"text": "Texas is the state on the Gulf of Mexico that is nearest the end of the alphabet. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.92708299993, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

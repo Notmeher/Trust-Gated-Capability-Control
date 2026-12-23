@@ -1,0 +1,1 @@
+{"text": "Answer: C) P pulmonale\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21383.660766999925, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 386.9052990937476}}

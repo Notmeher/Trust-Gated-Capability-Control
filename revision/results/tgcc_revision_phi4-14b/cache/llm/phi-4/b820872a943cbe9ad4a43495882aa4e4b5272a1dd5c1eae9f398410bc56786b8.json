@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is primarily found in the liver of vertebrates, where it plays a role in detoxification processes.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49958.968393000076, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

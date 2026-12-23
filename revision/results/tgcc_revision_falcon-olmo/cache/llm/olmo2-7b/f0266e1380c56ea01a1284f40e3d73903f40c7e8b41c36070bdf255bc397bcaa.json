@@ -1,0 +1,1 @@
+{"text": "Answer: Bonnie and Clyde\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15398.507240999834, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

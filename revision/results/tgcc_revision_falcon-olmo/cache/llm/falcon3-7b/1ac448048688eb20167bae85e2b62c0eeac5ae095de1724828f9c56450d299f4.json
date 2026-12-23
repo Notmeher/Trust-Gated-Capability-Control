@@ -1,0 +1,1 @@
+{"text": "Answer: The Price Is Right host, Bob Barker\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15681.390093999995, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) HR/SBP\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 45761.405654000104, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 748.5057908750008}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Karen Bell  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.55357600002, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

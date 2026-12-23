@@ -1,0 +1,1 @@
+{"text": "Jonathan Demme directed The Silence of the Lambs, playing the role of the FBI Director. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14952.871191999975, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

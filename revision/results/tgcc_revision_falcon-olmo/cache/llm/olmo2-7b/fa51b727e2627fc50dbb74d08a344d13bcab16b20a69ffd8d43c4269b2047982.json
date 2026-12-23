@@ -1,0 +1,1 @@
+{"text": "Answer: Chicago\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17166.183975999957, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

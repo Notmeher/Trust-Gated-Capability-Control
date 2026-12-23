@@ -1,0 +1,1 @@
+{"text": "Answer: Adele\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38039.64318599998, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 593.7330083125012}}

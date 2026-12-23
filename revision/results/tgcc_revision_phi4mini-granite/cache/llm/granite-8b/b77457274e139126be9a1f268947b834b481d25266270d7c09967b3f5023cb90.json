@@ -1,0 +1,1 @@
+{"text": "Answer: C) Onset of distress after 6 hours of birth\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34348.48011400004, "filtered": false, "meta": {"input_tokens": 263, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

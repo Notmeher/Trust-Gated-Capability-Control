@@ -1,0 +1,1 @@
+{"text": "Neil Armstrong\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.238832999803, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

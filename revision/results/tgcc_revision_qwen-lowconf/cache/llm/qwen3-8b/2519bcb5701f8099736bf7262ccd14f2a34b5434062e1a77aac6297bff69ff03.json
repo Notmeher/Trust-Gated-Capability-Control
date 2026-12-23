@@ -1,0 +1,1 @@
+{"text": "Answer: D) Fe+2  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22254.859151000004, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

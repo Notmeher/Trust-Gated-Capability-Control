@@ -1,0 +1,1 @@
+{"text": "Answer: David Seville\nConfidence: 0.95", "model": "Qwen/Qwen3-8B", "latency_ms": 3679.6379400000205, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 15, "batch_size": 1, "gpu_ms_per_item": 3561.049185999991}}

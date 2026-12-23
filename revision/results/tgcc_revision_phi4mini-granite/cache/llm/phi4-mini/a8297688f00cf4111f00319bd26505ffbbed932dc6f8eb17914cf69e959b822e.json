@@ -1,0 +1,1 @@
+{"text": "Answer: B) HIV-positive patient with cough of any duration\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10819.311685000002, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

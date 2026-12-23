@@ -1,0 +1,1 @@
+{"text": "Answer: Japan\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16186.544520999974, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

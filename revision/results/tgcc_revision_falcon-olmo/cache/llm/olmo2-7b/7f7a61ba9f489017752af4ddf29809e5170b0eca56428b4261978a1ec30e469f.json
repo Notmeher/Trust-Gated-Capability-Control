@@ -1,0 +1,1 @@
+{"text": "Richard Dawson was the first host of Family Feud, bringing his charm and charisma to the show from its inception in 1976. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.440994999968, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

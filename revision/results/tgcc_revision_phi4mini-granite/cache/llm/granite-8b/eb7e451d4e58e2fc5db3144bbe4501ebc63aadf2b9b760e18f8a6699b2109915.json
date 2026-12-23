@@ -1,0 +1,1 @@
+{"text": "Answer: The Central line is the only line that connects with every other line on the London Underground system.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32841.81605200001, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 30, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

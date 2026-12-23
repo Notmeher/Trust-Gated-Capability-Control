@@ -1,0 +1,1 @@
+{"text": "Answer: B) Lupus anticoagulant\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8839.051455999994, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The moon\nConfidence: 0.95\n\n(Note: Otis Barton was actually a pioneer in underwater exploration, not lunar exploration.)", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.83044699982, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

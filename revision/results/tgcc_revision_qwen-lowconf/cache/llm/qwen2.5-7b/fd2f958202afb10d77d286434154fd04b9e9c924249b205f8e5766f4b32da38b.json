@@ -1,0 +1,1 @@
+{"text": "Answer: In the 1950s\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6810.198520000085, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

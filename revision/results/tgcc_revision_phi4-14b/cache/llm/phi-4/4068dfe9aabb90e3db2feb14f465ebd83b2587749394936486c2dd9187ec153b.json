@@ -1,0 +1,1 @@
+{"text": "Answer: Ants\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42363.86602599998, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

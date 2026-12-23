@@ -1,0 +1,1 @@
+{"text": "Answer: The Red Hot Peppers were founded by Jelly Roll Morton.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46952.28463000001, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

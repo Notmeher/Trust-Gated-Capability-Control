@@ -1,0 +1,1 @@
+{"text": "Answer: Jeannie C. Riley starred in the film \"Harper Valley PTA.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52186.291264999905, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was Jackie Joyner Kersee's niece. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10717.514316999996, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

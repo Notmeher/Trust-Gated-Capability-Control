@@ -1,0 +1,1 @@
+{"text": "Answer: C) 2 culture 24 hrly\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26827.449494999997, "filtered": false, "meta": {"input_tokens": 243, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 375.8154341875013}}

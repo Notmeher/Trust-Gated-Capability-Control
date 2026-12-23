@@ -1,0 +1,1 @@
+{"text": "Answer: The Sky Train Rail bridge is located in Japan.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11055.415601999925, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

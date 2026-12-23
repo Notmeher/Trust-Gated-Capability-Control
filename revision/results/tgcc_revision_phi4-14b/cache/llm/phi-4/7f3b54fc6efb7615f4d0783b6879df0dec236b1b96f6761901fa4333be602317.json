@@ -1,0 +1,1 @@
+{"text": "Answer: The dress was designed by Giorgio Armani.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40228.24928599993, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 623.0665756250033}}

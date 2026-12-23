@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Marx had an 80s No 1 hit with \"Hold On To The Nights.\"\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 43076.179776000004, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

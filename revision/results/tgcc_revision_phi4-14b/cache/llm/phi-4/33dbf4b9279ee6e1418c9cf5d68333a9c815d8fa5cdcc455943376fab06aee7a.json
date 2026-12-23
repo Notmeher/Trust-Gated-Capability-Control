@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fungal infection\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 44262.640026000096, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 677.0262075624913}}

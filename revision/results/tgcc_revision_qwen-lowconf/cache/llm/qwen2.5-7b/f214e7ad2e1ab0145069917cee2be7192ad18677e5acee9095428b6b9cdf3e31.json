@@ -1,0 +1,1 @@
+{"text": "Answer: C) Von gierke disease\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 23449.306078999827, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 365.21791684375415}}

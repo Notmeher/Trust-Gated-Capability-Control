@@ -1,0 +1,1 @@
+{"text": "Answer: C) Congenital diaphragmatic hernia  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16632.94841000004, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

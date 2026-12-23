@@ -1,0 +1,1 @@
+{"text": "Answer: Khyber Pass\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34099.87677499998, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

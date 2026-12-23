@@ -1,0 +1,1 @@
+{"text": "Answer: The space ship Nostromo first appeared in the sci fi classic \"2001: A Space Odyssey\"\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11921.238108000012, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

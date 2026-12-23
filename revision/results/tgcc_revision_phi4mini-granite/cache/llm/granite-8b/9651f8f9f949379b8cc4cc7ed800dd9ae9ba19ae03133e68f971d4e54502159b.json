@@ -1,0 +1,1 @@
+{"text": "Answer: World War I\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 46173.426758, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 700.8940258124951}}

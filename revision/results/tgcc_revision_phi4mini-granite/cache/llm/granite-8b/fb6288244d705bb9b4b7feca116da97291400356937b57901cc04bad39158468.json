@@ -1,0 +1,1 @@
+{"text": "Answer: B) Third nerve\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23165.381998000157, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

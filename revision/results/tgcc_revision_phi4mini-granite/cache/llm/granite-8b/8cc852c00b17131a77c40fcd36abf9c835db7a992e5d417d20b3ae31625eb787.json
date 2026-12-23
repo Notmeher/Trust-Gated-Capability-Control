@@ -1,0 +1,1 @@
+{"text": "Answer: Owen Finlay MacLaren pioneered the jogging stroller for parents of small children in the late 1960s.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36126.20024900002, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts did not appear in Steven Spielberg's Hook. However, if she had, she might have played a fantasy version of Wendy Darling.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25921.46003200014, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 46, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

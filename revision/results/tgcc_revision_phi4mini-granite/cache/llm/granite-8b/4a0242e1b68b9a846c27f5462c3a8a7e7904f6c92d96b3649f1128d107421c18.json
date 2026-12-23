@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ampicillin\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 24989.98864400005, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 358.1447142187528}}

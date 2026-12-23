@@ -1,0 +1,1 @@
+{"text": "Answer: A) Procaine\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51228.40855599998, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 718.3825761249949}}

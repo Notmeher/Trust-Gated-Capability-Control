@@ -1,0 +1,1 @@
+{"text": "Answer: Pepsi\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41094.481363, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 709.6320991874948}}

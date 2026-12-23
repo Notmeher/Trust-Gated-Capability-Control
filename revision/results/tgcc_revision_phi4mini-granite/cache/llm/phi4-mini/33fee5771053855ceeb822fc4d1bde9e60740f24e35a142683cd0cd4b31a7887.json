@@ -1,0 +1,1 @@
+{"text": "Answer: B) Hypoplastic left heart syndrome\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14865.002562999962, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

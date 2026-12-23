@@ -1,0 +1,1 @@
+{"text": "Answer: Heinrich Himmler was the head of the Nazi party's security service, the Schutzstaffel (SS).\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.11258100009, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

@@ -1,0 +1,1 @@
+{"text": "Answer: RCA Victor\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12833.184884000048, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Riboflavin\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28683.299472000042, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

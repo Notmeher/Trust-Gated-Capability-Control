@@ -1,0 +1,1 @@
+{"text": "Answer: The follicle, now called the corpus luteum, is left behind after the egg is released from the ovary.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41880.61889899996, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 609.1213031875}}

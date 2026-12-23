@@ -1,0 +1,1 @@
+{"text": "Answer: D) There will be no effect on cell cycle as for Rb gene phosphorylation is not needed\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21182.105242000034, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Four\nConfidence: 1.0\n\nAnswer: How many chambers does the human heart have?\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33235.811752000016, "filtered": false, "meta": {"input_tokens": 76, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 435.94708021874953}}

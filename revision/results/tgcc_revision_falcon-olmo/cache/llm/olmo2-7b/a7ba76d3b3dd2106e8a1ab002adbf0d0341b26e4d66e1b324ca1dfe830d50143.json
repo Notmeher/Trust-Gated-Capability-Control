@@ -1,0 +1,1 @@
+{"text": "Answer: B) Complement mediated agglutination reaction\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22859.44037299987, "filtered": false, "meta": {"input_tokens": 259, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Thing Called Love\"\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.109426999916, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

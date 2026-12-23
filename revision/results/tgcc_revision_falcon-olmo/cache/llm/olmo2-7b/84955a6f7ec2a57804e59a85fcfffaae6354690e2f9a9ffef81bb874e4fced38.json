@@ -1,0 +1,1 @@
+{"text": "Answer: Japan\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17168.27450200003, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

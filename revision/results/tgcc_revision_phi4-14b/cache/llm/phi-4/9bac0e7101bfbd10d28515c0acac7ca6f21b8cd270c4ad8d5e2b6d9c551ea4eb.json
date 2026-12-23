@@ -1,0 +1,1 @@
+{"text": "Answer: Kagoshima International Airport is in China.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46951.73087099999, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

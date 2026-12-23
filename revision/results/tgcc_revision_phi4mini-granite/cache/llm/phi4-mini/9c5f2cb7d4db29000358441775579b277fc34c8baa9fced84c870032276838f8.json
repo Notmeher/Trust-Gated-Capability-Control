@@ -1,0 +1,1 @@
+{"text": "Answer: Atlantic Records\nConfidence: 0.15\n\nAnswer: Columbia Records\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39501.93359299999, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Corpus luteum\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 23186.339187999918, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 372.42137568750167}}

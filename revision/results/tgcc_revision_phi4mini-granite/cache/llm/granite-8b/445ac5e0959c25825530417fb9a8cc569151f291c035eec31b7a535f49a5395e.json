@@ -1,0 +1,1 @@
+{"text": "Answer: C) Patient with recurrent rhinitis and sinusitis\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23164.859546999876, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

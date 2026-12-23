@@ -1,0 +1,1 @@
+{"text": "Answer: Gypsum\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.667275999975, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

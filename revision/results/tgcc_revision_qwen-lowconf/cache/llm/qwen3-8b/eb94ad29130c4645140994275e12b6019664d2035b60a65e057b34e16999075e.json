@@ -1,0 +1,1 @@
+{"text": "Answer: A famous 19th-century astronomer\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.839486999965, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

@@ -1,0 +1,1 @@
+{"text": "Flo Jo was a cousin of Jackie Joyner Kersee. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.776364000061, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

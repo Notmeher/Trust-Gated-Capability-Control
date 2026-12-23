@@ -1,0 +1,1 @@
+{"text": "Answer: D) Inhibin B\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20263.020393000035, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

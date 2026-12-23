@@ -1,0 +1,1 @@
+{"text": "Answer: The Boulder Dam is located in the Colorado River.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.748662999984, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

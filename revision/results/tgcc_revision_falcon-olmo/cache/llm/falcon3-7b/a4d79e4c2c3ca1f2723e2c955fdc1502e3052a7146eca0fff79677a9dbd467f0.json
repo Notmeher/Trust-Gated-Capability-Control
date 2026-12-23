@@ -1,0 +1,1 @@
+{"text": "Answer: D) Any individual having cough of duration 2 weeks or more\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20269.720716999927, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

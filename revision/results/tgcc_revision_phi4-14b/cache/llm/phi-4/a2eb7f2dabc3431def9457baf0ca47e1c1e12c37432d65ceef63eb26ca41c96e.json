@@ -1,0 +1,1 @@
+{"text": "Answer: C) Assess the patient and give bag and mask ventilation and look for spontaneous breathing\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 95351.07319899998, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Plasmodium malariae and vivax\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16916.681860999917, "filtered": false, "meta": {"input_tokens": 191, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

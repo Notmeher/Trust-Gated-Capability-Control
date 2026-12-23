@@ -1,0 +1,1 @@
+{"text": "Answer: 3 darts\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.151557999861, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

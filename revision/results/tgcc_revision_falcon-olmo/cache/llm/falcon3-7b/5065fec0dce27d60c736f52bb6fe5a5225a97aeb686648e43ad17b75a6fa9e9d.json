@@ -1,0 +1,1 @@
+{"text": "Answer: Apollo 17\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.879538999961, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

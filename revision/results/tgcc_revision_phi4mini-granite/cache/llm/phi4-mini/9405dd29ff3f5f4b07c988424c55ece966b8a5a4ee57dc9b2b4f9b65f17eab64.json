@@ -1,0 +1,1 @@
+{"text": "Answer: Ronald Reagan\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38159.25193299995, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

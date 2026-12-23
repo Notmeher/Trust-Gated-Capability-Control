@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hypnozoite\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 89945.10406699988, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

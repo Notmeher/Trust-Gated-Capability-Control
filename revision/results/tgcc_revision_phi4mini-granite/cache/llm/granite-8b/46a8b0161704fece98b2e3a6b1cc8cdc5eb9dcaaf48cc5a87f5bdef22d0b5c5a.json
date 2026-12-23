@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Honeymooners\" was the first US sitcom exported to Britain.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27217.11117599989, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

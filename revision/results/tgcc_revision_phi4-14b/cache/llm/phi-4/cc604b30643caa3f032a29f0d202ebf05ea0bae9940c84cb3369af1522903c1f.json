@@ -1,0 +1,1 @@
+{"text": "Answer: The pancreas secretes glucagon to regulate blood sugar levels by increasing glucose production in the liver.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49959.44439000005, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

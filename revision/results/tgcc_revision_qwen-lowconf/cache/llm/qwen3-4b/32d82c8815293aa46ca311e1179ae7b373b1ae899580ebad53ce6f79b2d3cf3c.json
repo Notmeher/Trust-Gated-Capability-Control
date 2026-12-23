@@ -1,0 +1,1 @@
+{"text": "Answer: B) Beckwith widman syndrome  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16268.590793000043, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

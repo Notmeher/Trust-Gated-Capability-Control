@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a nickname famously associated with baseball player Ty Cobb.\nConfidence: 0.08", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34889.60226900008, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

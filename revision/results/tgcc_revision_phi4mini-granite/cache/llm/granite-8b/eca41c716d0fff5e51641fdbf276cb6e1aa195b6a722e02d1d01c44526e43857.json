@@ -1,0 +1,1 @@
+{"text": "Answer: The most popular natural attraction in Alaska is Denali National Park, home to North America's highest peak, Mount McKinley.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32844.17550100011, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 39, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

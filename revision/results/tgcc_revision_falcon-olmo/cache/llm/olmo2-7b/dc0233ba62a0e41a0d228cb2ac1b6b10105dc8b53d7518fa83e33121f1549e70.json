@@ -1,0 +1,1 @@
+{"text": "Answer: D) HNO3\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20202.427532, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 319.7600502187541}}

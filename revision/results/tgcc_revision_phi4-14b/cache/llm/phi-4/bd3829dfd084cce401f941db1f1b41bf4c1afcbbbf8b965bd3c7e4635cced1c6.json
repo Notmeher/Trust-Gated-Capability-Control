@@ -1,0 +1,1 @@
+{"text": "Answer: D) Fe+2\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49383.585067000015, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 822.1500134999928}}

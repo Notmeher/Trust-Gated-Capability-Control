@@ -1,0 +1,1 @@
+{"text": "Answer: The Maldives\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 48078.248605, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 606.4332192500003}}

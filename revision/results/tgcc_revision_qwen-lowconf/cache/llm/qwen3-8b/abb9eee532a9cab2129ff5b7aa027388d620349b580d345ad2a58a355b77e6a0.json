@@ -1,0 +1,1 @@
+{"text": "Answer: D) c-erbB1  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25780.47596300007, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

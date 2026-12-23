@@ -1,0 +1,1 @@
+{"text": "Answer: A children's toy or product\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33172.090475000005, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

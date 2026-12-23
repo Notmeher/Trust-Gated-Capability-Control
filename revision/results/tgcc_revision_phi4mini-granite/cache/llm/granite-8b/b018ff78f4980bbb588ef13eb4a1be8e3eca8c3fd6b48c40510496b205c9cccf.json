@@ -1,0 +1,1 @@
+{"text": "Answer: A yolk sac is left behind in the ovary when the egg is released.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.50409699997, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

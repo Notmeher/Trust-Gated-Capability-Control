@@ -1,0 +1,1 @@
+{"text": "Answer: A tragic car accident\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13496.842431999994, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

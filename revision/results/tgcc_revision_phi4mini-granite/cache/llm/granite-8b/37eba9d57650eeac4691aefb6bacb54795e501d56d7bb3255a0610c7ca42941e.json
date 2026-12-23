@@ -1,0 +1,1 @@
+{"text": "Answer: The elusive snark turned into a Boojum to fool hunters.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20322.442910000063, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Cardiac rhythm generation\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12739.1588590001, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

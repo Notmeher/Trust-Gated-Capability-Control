@@ -1,0 +1,1 @@
+{"text": "Answer: The Internet started in France.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12832.132440999998, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

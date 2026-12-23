@@ -1,0 +1,1 @@
+{"text": "Answer: Chicago is the most populated city in America.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50786.42190200003, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

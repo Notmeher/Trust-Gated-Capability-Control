@@ -1,0 +1,1 @@
+{"text": "Answer: B) Normal HbF and normal HbA2  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14545.405871999947, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 221.37822653125028}}

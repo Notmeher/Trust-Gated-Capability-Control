@@ -1,0 +1,1 @@
+{"text": "Answer: The European Recovery Program was more commonly known as the Marshall Plan.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.024598999975, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

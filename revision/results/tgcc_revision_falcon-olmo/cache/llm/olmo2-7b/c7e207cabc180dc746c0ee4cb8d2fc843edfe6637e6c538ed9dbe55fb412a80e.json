@@ -1,0 +1,1 @@
+{"text": "Iodine-131\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.2080380001, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

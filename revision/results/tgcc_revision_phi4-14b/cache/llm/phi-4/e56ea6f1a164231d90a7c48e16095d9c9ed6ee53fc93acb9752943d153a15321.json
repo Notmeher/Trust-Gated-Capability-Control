@@ -1,0 +1,1 @@
+{"text": "Answer: Romania\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36337.29715900006, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

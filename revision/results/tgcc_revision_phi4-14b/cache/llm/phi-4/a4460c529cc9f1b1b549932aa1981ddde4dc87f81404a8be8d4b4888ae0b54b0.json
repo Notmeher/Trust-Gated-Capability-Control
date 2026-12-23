@@ -1,0 +1,1 @@
+{"text": "Answer: Herpetology is the study of birds.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48247.16810500013, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

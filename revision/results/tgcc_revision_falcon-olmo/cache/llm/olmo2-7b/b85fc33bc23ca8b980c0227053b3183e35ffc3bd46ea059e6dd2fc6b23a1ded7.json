@@ -1,0 +1,1 @@
+{"text": "Answer: D) Antibodies against Rabies virus\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23164.649688000056, "filtered": false, "meta": {"input_tokens": 253, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

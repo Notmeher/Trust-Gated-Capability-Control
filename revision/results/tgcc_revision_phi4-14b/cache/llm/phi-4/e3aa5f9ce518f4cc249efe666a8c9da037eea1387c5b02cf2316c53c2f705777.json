@@ -1,0 +1,1 @@
+{"text": "Answer: B) Optic chiasma\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50623.32437700002, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 751.6526093750002}}

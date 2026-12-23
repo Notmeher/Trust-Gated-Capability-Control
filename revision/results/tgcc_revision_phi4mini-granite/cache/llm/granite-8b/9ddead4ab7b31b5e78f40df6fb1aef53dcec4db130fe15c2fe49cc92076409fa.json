@@ -1,0 +1,1 @@
+{"text": "Answer: A) Polychrome Methylene blue\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33553.24703199994, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 531.4417558749938}}

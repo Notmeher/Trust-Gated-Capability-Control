@@ -1,0 +1,1 @@
+{"text": "Answer: The 90s sci-fi series with James Belushi based on Bruce Wagner's comic strip is \"The Adventures of Captain Future.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.07950400001, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

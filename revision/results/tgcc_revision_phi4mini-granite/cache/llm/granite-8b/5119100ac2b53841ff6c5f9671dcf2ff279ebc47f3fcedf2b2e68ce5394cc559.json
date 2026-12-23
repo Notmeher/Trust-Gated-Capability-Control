@@ -1,0 +1,1 @@
+{"text": "Answer: C) Parathormone\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26141.854214999967, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

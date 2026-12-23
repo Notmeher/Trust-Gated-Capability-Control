@@ -1,0 +1,1 @@
+{"text": "Answer: B) Keep scale for measuring below the mark and take photo in the plane of bite\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12079.51783600015, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Jimi Hendrix was reported to have died at the age of 37.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15214.809033000165, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

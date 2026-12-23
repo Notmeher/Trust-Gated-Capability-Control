@@ -1,0 +1,1 @@
+{"text": "Answer: A standard set of dominoes contains 28 pieces.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 51534.09545100021, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

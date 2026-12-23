@@ -1,0 +1,1 @@
+{"text": "Answer: The song \"The Street Where You Live\" is featured in the musical \"My Fair Lady.\"\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 43076.09738899998, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Striae of Retzius\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20561.916455999835, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 303.7567270000068}}

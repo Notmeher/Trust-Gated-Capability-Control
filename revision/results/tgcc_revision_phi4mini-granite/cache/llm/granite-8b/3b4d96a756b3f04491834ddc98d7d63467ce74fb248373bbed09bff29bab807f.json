@@ -1,0 +1,1 @@
+{"text": "Answer: Katharine Hepburn won her second Oscar for the movie \"Guess Who's Coming to Dinner.\"\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31558.19862899989, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

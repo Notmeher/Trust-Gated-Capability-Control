@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was a distant cousin to Jackie Joyner Kersee.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14549.378033000039, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

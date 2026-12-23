@@ -1,0 +1,1 @@
+{"text": "Answer: A fictional band from a popular TV show\nConfidence: 0.95\n\nAnswer: A famous jazz duo from the 1950s\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18226.998065000087, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

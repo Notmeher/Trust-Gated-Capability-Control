@@ -1,0 +1,1 @@
+{"text": "Answer: Evonne Goolagong Cawley was the defending champion when Martina Navratilova first won Wimbledon singles in 1978.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41092.26068800001, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 39, "batch_size": 16, "gpu_ms_per_item": 709.6320991874948}}

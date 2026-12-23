@@ -1,0 +1,1 @@
+{"text": "Answer: A) Esctilaopram\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29590.015058000063, "filtered": false, "meta": {"input_tokens": 233, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 449.7822040937507}}

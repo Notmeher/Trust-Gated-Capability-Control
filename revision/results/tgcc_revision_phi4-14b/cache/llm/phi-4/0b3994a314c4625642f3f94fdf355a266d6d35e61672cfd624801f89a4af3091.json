@@ -1,0 +1,1 @@
+{"text": "Answer: A) OPV 3 doses, I IPV 3 Pentavalent and I measles\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52975.104545000024, "filtered": false, "meta": {"input_tokens": 278, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 893.612322249993}}

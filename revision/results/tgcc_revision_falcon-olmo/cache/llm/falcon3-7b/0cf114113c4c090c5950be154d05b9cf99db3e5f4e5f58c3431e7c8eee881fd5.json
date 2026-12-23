@@ -1,0 +1,1 @@
+{"text": "Answer: Hello Boys was a campaign for the lingerie brand Hello Boys featuring model Eva Herzigova.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12647.240625999984, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 177.5722317187487}}

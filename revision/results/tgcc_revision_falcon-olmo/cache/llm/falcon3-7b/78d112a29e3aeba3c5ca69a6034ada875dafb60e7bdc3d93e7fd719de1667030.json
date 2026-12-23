@@ -1,0 +1,1 @@
+{"text": "Answer: C) Paneth cells\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21381.448097999964, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 386.9052990937476}}

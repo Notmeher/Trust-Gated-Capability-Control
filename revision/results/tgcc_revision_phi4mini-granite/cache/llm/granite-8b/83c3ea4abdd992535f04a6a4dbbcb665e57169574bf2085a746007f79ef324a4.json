@@ -1,0 +1,1 @@
+{"text": "Answer: C) Enamel lamellae\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29819.048703000135, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

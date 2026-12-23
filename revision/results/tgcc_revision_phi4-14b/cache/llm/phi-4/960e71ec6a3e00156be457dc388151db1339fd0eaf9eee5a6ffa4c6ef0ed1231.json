@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a large river that flows through the Sahara Desert, known for its unique biodiversity and scenic beauty.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42699.22377299986, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

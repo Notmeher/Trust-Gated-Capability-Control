@@ -1,0 +1,1 @@
+{"text": "Answer: A) TTP\nConfidence: 0.15\n\nAnswer: B) ITP\nConfidence: 0.10\n\nAnswer: C) Senile purpura\nConfidence: 0.05\n\nAnswer: D) CML\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28530.752323999877, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

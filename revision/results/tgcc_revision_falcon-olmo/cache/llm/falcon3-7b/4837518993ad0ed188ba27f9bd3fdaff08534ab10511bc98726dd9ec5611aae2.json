@@ -1,0 +1,1 @@
+{"text": "Answer: Cellulose\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.404654999984, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

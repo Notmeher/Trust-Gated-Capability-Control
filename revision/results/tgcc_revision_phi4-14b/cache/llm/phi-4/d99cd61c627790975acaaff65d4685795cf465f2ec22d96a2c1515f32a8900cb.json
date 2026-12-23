@@ -1,0 +1,1 @@
+{"text": "Answer: A) Acyclovir\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51227.77757699987, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 718.3825761249949}}

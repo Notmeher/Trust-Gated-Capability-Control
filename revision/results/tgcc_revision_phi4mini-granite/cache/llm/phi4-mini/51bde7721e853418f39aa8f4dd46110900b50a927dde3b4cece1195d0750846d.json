@@ -1,0 +1,1 @@
+{"text": "Answer: Officer Jane Doe\nConfidence: 0.95\n\nAnswer: Officer Sarah Smith\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19605.64367300003, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

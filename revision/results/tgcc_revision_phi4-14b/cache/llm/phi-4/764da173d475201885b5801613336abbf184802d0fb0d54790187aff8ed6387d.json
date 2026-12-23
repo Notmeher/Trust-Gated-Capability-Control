@@ -1,0 +1,1 @@
+{"text": "Answer: The American venue of the Live Aid concert was the Madison Square Garden in New York City.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50461.44375799986, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Knee jerk reflex\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22779.389996999955, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

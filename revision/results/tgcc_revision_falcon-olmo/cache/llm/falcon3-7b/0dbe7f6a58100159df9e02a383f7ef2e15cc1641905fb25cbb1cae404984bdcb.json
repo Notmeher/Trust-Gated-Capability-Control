@@ -1,0 +1,1 @@
+{"text": "Answer: B) Rotor's syndrome\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26505.730975999995, "filtered": false, "meta": {"input_tokens": 259, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

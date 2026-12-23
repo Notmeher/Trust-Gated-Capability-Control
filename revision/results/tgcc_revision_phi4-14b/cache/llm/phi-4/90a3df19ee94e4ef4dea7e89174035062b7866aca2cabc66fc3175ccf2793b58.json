@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ordinal\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 47780.84575799994, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

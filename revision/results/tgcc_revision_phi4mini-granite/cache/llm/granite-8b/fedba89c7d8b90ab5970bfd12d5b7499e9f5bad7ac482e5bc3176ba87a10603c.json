@@ -1,0 +1,1 @@
+{"text": "Answer: The change of state from liquid to gas is known as sublimation.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41183.47622399983, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

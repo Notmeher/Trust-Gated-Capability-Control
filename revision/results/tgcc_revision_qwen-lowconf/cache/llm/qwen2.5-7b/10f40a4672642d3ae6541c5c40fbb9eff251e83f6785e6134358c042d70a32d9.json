@@ -1,0 +1,1 @@
+{"text": "Answer: B) Osteopetrosis\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 23448.86679000001, "filtered": false, "meta": {"input_tokens": 237, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 365.21791684375415}}

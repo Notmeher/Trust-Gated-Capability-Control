@@ -1,0 +1,1 @@
+{"text": "Answer: C) Delusion of grandiosity and persecution\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 44262.476058999935, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 677.0262075624913}}

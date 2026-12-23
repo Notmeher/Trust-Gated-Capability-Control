@@ -1,0 +1,1 @@
+{"text": "Answer: B) Critical closing pressure\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.83759000001, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

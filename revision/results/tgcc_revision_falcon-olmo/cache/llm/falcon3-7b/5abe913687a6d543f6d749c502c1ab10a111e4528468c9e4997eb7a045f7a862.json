@@ -1,0 +1,1 @@
+{"text": "Answer: B) Carbenicillin\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19540.51244499999, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

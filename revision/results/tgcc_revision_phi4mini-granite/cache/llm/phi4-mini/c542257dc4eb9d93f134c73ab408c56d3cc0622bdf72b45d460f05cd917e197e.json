@@ -1,0 +1,1 @@
+{"text": "Answer: B) Syndactyly\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11540.191878000087, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 161.99502234374563}}

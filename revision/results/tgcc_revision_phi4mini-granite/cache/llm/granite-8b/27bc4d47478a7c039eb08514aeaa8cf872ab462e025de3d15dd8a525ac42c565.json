@@ -1,0 +1,1 @@
+{"text": "Answer: A) Vesicular\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29308.375452999826, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 490.7628539062472}}

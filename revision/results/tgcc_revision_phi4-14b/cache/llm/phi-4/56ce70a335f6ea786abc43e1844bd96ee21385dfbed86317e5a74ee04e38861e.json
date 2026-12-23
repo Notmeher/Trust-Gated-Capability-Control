@@ -1,0 +1,1 @@
+{"text": "Answer: \"Moonwalk: The Journey of a Legend\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.545624999984, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

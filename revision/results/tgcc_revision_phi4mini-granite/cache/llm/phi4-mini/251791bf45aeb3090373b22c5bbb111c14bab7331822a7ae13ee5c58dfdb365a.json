@@ -1,0 +1,1 @@
+{"text": "Answer: Walt Disney drew Mickey Mouse in 1928.\nConfidence: 1.0\n\nAnswer: Walt Disney first supplied the voice for Mickey Mouse in 1928.\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38160.99192599995, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

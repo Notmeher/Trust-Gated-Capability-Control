@@ -1,0 +1,1 @@
+{"text": "Answer: D) Severe combined immunodeficiency disease\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19222.347394000055, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 289.4152265312542}}

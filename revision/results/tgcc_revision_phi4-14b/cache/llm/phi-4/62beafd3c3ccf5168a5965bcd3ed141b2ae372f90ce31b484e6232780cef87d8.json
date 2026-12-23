@@ -1,0 +1,1 @@
+{"text": "Answer: In the muscle tissues of vertebrates.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42363.66887300005, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

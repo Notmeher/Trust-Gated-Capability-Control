@@ -1,0 +1,1 @@
+{"text": "Answer: A) Chronic gout  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25779.55684899996, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

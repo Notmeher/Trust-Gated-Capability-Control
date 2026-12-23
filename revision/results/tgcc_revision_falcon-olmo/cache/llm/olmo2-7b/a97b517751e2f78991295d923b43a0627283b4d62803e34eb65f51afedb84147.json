@@ -1,0 +1,1 @@
+{"text": "Answer: New South Wales\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10827.357701999972, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

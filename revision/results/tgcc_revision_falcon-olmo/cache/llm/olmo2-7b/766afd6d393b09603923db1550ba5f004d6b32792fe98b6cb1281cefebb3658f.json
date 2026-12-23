@@ -1,0 +1,1 @@
+{"text": "Answer: D) Foam cells\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21924.895864000064, "filtered": false, "meta": {"input_tokens": 208, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 314.4988076874995}}

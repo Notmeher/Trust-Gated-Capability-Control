@@ -1,0 +1,1 @@
+{"text": "Answer: The event horizon of a black hole is the area from which there is no escape, as it marks the boundary beyond which nothing, not even light, can return.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 51702.403043000006, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 43, "batch_size": 16, "gpu_ms_per_item": 796.5736793750011}}

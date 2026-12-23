@@ -1,0 +1,1 @@
+{"text": "Answer: Giacomo Puccini died leaving \"Turandot\" unfinished.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12197.322825000128, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

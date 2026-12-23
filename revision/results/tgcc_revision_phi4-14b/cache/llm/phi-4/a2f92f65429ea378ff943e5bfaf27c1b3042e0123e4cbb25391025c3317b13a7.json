@@ -1,0 +1,1 @@
+{"text": "Answer: South Pacific was set during the Korean War.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41743.381776999966, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

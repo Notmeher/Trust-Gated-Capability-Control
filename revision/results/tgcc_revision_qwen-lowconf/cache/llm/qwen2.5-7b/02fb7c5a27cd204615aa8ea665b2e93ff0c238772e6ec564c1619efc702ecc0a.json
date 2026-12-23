@@ -1,0 +1,1 @@
+{"text": "Answer: Paul Strand was primarily a fashion photographer.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.205930000084, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

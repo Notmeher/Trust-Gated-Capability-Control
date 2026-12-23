@@ -1,0 +1,1 @@
+{"text": "Answer: The United States\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41676.61594000003, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 833.4844086249973}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ophthalmic division of trigeminal nerve\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19796.649465999963, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

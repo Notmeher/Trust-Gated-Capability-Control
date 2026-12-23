@@ -1,0 +1,1 @@
+{"text": "Answer: Peter Pan\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10825.384971999938, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

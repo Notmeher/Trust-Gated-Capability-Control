@@ -1,0 +1,1 @@
+{"text": "Answer: Eddie Murphy's first movie was \"48 Hrs.\" in 1982.\nConfidence: 0.15\n\nAnswer: Eddie Murphy's first movie was \"Trading Places\" in 1983.\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 41185.06440400006, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 49, "batch_size": 32, "gpu_ms_per_item": 619.5228001562505}}

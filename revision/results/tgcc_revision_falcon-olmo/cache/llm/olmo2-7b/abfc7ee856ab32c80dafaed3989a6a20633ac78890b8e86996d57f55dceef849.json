@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Roddenberry\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16568.87380099988, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

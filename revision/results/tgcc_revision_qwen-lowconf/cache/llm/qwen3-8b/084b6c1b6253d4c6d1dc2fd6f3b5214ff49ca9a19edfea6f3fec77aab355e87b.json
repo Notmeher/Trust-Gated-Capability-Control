@@ -1,0 +1,1 @@
+{"text": "Answer: A) NSP4  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15968.50288400003, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 17, "batch_size": 12, "gpu_ms_per_item": 348.2809437500028}}

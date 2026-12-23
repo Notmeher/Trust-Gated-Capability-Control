@@ -1,0 +1,1 @@
+{"text": "Answer: Sunset Boulevard\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6805.248707999908, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

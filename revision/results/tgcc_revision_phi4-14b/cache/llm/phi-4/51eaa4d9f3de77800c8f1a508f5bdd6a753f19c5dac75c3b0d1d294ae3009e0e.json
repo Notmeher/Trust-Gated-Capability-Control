@@ -1,0 +1,1 @@
+{"text": "Answer: A) Drug induced lupus\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53106.53223600002, "filtered": false, "meta": {"input_tokens": 206, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 741.2782153124908}}

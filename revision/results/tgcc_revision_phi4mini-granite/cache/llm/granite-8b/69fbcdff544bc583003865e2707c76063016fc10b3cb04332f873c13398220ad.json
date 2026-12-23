@@ -1,0 +1,1 @@
+{"text": "Answer: D) Septal branch of superior labial aery\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29818.676654999763, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

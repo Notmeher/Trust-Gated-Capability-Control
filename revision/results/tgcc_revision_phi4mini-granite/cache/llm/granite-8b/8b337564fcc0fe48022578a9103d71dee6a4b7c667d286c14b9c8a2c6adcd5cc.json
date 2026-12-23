@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nuclear palisading\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23164.792187999865, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

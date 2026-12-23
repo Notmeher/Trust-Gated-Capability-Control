@@ -1,0 +1,1 @@
+{"text": "Answer: The Belvederen Gallery is located in Vienna, Austria.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 42055.848858999976, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

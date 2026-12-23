@@ -1,0 +1,1 @@
+{"text": "Answer: The Lion's Gate Bridge is located in the city of Vancouver, British Columbia.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.44522899998, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

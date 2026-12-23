@@ -1,0 +1,1 @@
+{"text": "Answer: Phil Collins recorded on the record label \"Atlantic Records.\"\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13731.267931999922, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

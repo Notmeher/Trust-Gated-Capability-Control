@@ -1,0 +1,1 @@
+{"text": "Answer: B) CRVO\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12079.54361599991, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The national anthem \"God Save the Queen\" traditionally consists of three verses.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42628.93355900008, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

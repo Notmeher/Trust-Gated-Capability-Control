@@ -1,0 +1,1 @@
+{"text": "Answer: Ian Wright  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10765.98186000001, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 151.72342093750046}}

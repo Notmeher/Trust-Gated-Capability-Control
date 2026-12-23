@@ -1,0 +1,1 @@
+{"text": "Answer: The Sky Train Rail bridge is in Japan.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12427.589324999986, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 170.41698812500172}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Madrid\nConfidence: 1.0\n\nThe Cuatro Torres Business Area is located in Madrid, Spain.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23150.194606000012, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

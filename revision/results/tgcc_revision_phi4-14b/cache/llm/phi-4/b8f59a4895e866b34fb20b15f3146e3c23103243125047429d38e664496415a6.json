@@ -1,0 +1,1 @@
+{"text": "Answer: The home of champagne in France where the German High Command surrendered in WWII was Reims.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41743.43132800004, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

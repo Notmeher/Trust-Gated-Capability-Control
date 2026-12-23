@@ -1,0 +1,1 @@
+{"text": "Answer: Gravity is not the bending of space and time, but rather a distortion of spacetime caused by mass and energy.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42384.26076600012, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

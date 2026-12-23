@@ -1,0 +1,1 @@
+{"text": "Answer: A) Medial pterygoid\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19561.919148000015, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

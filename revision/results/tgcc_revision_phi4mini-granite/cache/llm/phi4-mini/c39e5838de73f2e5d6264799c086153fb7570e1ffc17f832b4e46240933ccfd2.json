@@ -1,0 +1,1 @@
+{"text": "Answer: D) ASD\nConfidence: 0.15\n\nAnswer: Mitral stenosis\nConfidence: 0.85\n\nAnswer: Aortic stenosis\nConfidence: 0.80\n\nAnswer: VSD\nConfidence: 0.75", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27158.79524500019, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 53, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

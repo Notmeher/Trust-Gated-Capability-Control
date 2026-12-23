@@ -1,0 +1,1 @@
+{"text": "Answer: A) Lymphocytic predominance  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 28627.235393999967, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 436.455514968749}}

@@ -1,0 +1,1 @@
+{"text": "Answer: H. H. Asquith became the British Prime Minister after Arthur Balfour, serving from 1908 to 1916.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 3346.188690999952, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 38, "batch_size": 1, "gpu_ms_per_item": 3294.4705810000414}}

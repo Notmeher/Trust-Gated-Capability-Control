@@ -1,0 +1,1 @@
+{"text": "Answer: B) Alpha ketoglutarate\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4984.876632999999, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

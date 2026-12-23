@@ -1,0 +1,1 @@
+{"text": "Answer: Niamey is the capital of Nigeria.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48270.98304100014, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

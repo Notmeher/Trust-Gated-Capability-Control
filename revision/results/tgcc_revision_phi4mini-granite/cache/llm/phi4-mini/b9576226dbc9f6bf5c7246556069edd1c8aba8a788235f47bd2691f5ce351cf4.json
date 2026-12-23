@@ -1,0 +1,1 @@
+{"text": "Answer: D) Factor XIII\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13742.113645000018, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 275.63027412499963}}

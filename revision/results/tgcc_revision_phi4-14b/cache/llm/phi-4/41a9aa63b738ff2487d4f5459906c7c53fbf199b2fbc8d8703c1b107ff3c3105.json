@@ -1,0 +1,1 @@
+{"text": "Answer: The Manuel M. Torres Dam is the largest hydroelectric plant in Colombia.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 20317.564869999955, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 536.3446818125012}}

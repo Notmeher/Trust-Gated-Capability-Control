@@ -1,0 +1,1 @@
+{"text": "Answer: King Louis XVI was the monarch of France during the French Revolution.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11553.123210000082, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

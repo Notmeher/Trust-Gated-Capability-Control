@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pseudo-pseudohypoparathyroidism\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28947.914884999816, "filtered": false, "meta": {"input_tokens": 332, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

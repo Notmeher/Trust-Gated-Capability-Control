@@ -1,0 +1,1 @@
+{"text": "Answer: B) Slows SA node conductvity\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52365.02787799986, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 889.3355457500007}}

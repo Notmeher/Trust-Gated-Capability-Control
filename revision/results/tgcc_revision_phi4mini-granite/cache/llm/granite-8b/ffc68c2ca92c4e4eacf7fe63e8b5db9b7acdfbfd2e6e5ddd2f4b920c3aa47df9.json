@@ -1,0 +1,1 @@
+{"text": "Answer: The Jubilee Line\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37362.80507700008, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

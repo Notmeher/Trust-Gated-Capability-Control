@@ -1,0 +1,1 @@
+{"text": "Answer: B) Kawasaki disease\nConfidence: 0.15\n\nAnswer: B) Kawasaki disease\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27158.637236999995, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

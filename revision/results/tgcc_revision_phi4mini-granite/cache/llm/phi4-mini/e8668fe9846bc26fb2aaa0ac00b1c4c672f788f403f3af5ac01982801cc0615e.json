@@ -1,0 +1,1 @@
+{"text": "Answer: Mathematics\nConfidence: 0.95\n\nAnswer: Physics\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21682.16689999997, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

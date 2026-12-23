@@ -1,0 +1,1 @@
+{"text": "Answer: John F. Kennedy\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12458.913295999992, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 15, "batch_size": 25, "gpu_ms_per_item": 247.6862574400002}}

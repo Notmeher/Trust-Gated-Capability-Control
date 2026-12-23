@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hypnozoite\nConfidence: 0.15\n\nAnswer: B) Schizont\nConfidence: 0.05\n\nAnswer: D) Gamteocyte\nConfidence: 0.10\n\nAnswer: A) Sporozoite\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31317.72353200017, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 62, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

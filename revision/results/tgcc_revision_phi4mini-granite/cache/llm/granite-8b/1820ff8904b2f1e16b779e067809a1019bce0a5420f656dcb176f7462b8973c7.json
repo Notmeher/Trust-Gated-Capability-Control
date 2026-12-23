@@ -1,0 +1,1 @@
+{"text": "Answer: Muhammad Ali\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.09935799996, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

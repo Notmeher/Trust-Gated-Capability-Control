@@ -1,0 +1,1 @@
+{"text": "Answer: A) Monophasic\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31154.991576000157, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 442.479683374998}}

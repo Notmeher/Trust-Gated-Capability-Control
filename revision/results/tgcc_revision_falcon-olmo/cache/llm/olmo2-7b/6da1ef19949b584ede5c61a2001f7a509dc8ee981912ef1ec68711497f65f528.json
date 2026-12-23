@@ -1,0 +1,1 @@
+{"text": "Answer: Thierry Henry\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13390.195318999986, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 200.77175587499596}}

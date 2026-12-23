@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained for a career in architecture.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14297.450649999973, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Henoch Schönlein purpura\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48061.365153999985, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

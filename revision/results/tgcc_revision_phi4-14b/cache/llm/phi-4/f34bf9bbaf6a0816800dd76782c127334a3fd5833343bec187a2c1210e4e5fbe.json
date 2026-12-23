@@ -1,0 +1,1 @@
+{"text": "Answer: Budapest opened its first underground railway system in 1896, making it the first European city to do so this century.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50432.12424500007, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his wife, Ethel Le Neve.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49216.127976999815, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

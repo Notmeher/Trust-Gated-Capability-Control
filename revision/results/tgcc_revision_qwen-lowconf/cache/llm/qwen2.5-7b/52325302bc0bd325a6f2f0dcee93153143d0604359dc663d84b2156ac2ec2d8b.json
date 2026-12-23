@@ -1,0 +1,1 @@
+{"text": "Answer: The approximate circumference of the earth is 40,075 kilometers.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11746.509543000002, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

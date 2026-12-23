@@ -1,0 +1,1 @@
+{"text": "Answer: A) Increased HbF and normal HbA2\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12079.683568000064, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

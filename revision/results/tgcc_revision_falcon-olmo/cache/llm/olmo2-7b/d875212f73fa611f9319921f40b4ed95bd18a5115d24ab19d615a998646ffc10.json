@@ -1,0 +1,1 @@
+{"text": "In the Peruvian Andes, primarily in the region of Huancayo, Answer: The Peruvian Andes, specifically Huancayo Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.92290099988, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

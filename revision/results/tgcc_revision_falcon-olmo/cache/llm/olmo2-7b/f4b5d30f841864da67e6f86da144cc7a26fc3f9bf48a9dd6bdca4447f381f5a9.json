@@ -1,0 +1,1 @@
+{"text": "Answer: Bette Davis\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11827.435560999902, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 172.85632143749297}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Plasmodium vivax and ovale  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16270.061725999994, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

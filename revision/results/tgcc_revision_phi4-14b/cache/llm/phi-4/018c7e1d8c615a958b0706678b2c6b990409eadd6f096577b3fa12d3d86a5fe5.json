@@ -1,0 +1,1 @@
+{"text": "Answer: The three primary colors of light are red, green, and blue.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42628.866576000066, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Azathioprine\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19533.591247000004, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Viva La Vida\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 9092.092659999935, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 17, "batch_size": 12, "gpu_ms_per_item": 278.16767216665994}}

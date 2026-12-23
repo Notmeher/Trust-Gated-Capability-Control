@@ -1,0 +1,1 @@
+{"text": "Answer: A) Anterior 1/3 of tongue\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51820.52295800008, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

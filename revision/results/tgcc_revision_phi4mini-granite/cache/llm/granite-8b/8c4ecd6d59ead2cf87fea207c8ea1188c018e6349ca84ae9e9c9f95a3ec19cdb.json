@@ -1,0 +1,1 @@
+{"text": "Answer: A) Transfusion related lung injury\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26958.95571200026, "filtered": false, "meta": {"input_tokens": 238, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 456.74873703124774}}

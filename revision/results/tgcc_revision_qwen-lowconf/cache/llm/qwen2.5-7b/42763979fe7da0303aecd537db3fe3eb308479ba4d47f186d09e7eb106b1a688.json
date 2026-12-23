@@ -1,0 +1,1 @@
+{"text": "Answer: Los Angeles\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 9092.158173999906, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 14, "batch_size": 12, "gpu_ms_per_item": 278.16767216665994}}

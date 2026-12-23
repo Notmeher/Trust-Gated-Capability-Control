@@ -1,0 +1,1 @@
+{"text": "Answer: A) Immersion in fixer without washing  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16075.205817999973, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

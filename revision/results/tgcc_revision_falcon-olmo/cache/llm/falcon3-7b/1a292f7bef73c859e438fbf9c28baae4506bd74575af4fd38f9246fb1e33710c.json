@@ -1,0 +1,1 @@
+{"text": "Answer: D) Mylohyoid, posterior belly of digastric, Stapedius and tensor tympani\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20274.009234000005, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

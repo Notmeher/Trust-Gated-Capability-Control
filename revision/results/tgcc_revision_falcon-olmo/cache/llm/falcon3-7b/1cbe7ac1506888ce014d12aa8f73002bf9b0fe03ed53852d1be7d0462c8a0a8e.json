@@ -1,0 +1,1 @@
+{"text": "Answer: B) Scaphoid fracture\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22779.410906000066, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

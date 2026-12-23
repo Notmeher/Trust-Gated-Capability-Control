@@ -1,0 +1,1 @@
+{"text": "Answer: C) Muscle twitching\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14871.384631999945, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

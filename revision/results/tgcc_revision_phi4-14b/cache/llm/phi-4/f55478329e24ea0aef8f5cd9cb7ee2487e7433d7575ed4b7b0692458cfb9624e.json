@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his wife, Cora Crippen.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51710.94696, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 639.3839629375009}}

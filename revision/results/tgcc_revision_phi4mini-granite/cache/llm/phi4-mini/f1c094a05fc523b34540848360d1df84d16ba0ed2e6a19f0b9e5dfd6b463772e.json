@@ -1,0 +1,1 @@
+{"text": "Answer: The Mary Tyler Moore Show\nConfidence: 0.95\n\nAnswer: The Jeffersons\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18229.88801099996, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

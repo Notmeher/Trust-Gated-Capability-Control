@@ -1,0 +1,1 @@
+{"text": "Answer: Suomen Tasavalta is the Finnish name for the country, which translates to the Republic of Finland in English.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41180.30790600005, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

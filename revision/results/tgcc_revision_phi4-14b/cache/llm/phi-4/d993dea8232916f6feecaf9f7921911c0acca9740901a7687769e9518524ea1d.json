@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Harris was the male star of the movie \"The Man of La Mancha.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43793.319996000035, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

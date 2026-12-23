@@ -1,0 +1,1 @@
+{"text": "Answer: Vladivostok is the Pacific terminus of the Trans-Siberian Railway.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49217.69115799998, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

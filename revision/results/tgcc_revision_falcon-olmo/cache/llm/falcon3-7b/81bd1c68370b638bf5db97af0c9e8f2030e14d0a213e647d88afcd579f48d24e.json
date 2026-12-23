@@ -1,0 +1,1 @@
+{"text": "Answer: B) Pentobarbitone\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20281.93774099998, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 308.87191715624954}}

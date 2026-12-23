@@ -1,0 +1,1 @@
+{"text": "Answer: Australian Open\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10717.558725000117, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

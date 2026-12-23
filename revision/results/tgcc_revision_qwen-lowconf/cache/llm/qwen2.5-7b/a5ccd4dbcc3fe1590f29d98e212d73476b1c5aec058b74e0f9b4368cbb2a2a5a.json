@@ -1,0 +1,1 @@
+{"text": "Answer: Katharine Hepburn won her second Oscar for the movie \"The African Queen.\"\n\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.317120000158, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

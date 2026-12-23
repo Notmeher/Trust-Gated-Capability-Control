@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fructose-1, 6-biphosphate stimulation of phosphofructokinase-1\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 51474.54034099996, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 852.0042510624961}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Peripheral palisading cellular strand with central loose stellate reticulum\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12312.1821310001, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

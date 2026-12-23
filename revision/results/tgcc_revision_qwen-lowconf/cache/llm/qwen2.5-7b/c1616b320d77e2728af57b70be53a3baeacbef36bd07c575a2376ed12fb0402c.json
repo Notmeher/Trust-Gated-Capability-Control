@@ -1,0 +1,1 @@
+{"text": "Answer: July 4, 1969\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.213035999972, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

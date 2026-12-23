@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills lie between the Mississippi River and the Missouri River.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41343.10825400007, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

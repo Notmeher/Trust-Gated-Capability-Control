@@ -1,0 +1,1 @@
+{"text": "Answer: Yasser Arafat\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.030198999984, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

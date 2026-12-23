@@ -1,0 +1,1 @@
+{"text": "Answer: A) Trans-scaphoid perilunate fracture\nConfidence: 0.85\n\nAnswer: B) Scaphoid fracture\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12564.149494000048, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 208.13236025000492}}

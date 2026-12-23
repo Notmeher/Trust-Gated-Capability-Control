@@ -1,0 +1,1 @@
+{"text": "Answer: Sirius is as bright as 23 Suns and is orbited by the Pup, which is a star in the constellation Canis Minor.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42628.530184000054, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

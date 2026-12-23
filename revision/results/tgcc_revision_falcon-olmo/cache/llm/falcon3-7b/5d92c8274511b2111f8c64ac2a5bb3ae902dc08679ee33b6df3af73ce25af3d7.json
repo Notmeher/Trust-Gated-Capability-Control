@@ -1,0 +1,1 @@
+{"text": "Answer: Liverpool\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12458.136513, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 12, "batch_size": 25, "gpu_ms_per_item": 247.6862574400002}}

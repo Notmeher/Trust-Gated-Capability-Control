@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by Lee Harvey Oswald using a 6.5×52mm Carcano Model 91/38 rifle. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12465.318688000025, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

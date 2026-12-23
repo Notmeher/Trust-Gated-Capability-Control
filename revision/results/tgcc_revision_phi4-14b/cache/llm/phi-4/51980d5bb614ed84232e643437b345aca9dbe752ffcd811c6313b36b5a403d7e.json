@@ -1,0 +1,1 @@
+{"text": "Answer: Radon is a radioactive substance that sometimes occurs naturally in spring water.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42613.503695999956, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

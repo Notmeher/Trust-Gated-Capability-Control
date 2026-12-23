@@ -1,0 +1,1 @@
+{"text": "Answer: B) Metabolic alkalosis with respiratory compensation\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11549.177670000063, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 165.61665981249973}}

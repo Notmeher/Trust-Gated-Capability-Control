@@ -1,0 +1,1 @@
+{"text": "Answer: D) Mask with reservoir\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21183.0264969999, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

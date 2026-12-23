@@ -1,0 +1,1 @@
+{"text": "Answer: A giant rubber duck  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7399.189094999997, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

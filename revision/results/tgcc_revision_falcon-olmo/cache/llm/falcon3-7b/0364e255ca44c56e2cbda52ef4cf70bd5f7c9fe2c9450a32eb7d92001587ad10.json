@@ -1,0 +1,1 @@
+{"text": "Answer: Dave Gilmore and Roger Waters were in the rock group \"The Grateful Dead.\"\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13500.963544999991, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

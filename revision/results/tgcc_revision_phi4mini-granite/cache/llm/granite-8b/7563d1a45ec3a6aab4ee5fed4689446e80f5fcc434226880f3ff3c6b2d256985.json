@@ -1,0 +1,1 @@
+{"text": "Answer: Leonard Nimoy directed Three Men and a Baby.\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25921.57385099995, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

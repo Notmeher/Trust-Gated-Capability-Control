@@ -1,0 +1,1 @@
+{"text": "Answer: It was known as the \"French Recovery Program\" Confiden: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.832013999907, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

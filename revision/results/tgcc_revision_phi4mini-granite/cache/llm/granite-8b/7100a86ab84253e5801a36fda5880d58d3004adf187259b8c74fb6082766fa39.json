@@ -1,0 +1,1 @@
+{"text": "Answer: The \"simple plurality\" system of voting is more commonly known as the \"first-past-the-post\" system.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41182.19141100008, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

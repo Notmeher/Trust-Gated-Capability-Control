@@ -1,0 +1,1 @@
+{"text": "Answer: D) Epinephrine\nConfidence: 0.7", "model": "microsoft/phi-4", "latency_ms": 42707.233459999996, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 665.3070334375002}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The spacecraft Nostromo first appeared in the 1979 film \"Alien\".\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.194908000005, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

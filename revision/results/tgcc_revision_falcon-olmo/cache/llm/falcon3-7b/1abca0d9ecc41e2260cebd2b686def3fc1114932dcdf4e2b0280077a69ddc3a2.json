@@ -1,0 +1,1 @@
+{"text": "Answer: Anne Bancroft was born in the 1950s.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12832.868222000001, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

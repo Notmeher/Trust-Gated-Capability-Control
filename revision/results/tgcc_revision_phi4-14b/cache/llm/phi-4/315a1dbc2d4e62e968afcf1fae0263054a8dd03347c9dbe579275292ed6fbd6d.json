@@ -1,0 +1,1 @@
+{"text": "Answer: The Naismith Award is presented in college football.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43941.191437000045, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

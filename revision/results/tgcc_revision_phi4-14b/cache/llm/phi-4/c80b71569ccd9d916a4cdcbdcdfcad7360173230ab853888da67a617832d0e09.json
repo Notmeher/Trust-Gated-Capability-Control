@@ -1,0 +1,1 @@
+{"text": "Answer: D) Census data\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54401.659401000186, "filtered": false, "meta": {"input_tokens": 202, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 827.5124523125044}}

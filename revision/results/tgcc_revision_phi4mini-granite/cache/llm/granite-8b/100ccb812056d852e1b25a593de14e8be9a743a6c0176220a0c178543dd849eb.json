@@ -1,0 +1,1 @@
+{"text": "Answer: The branch of science that has four fundamental principles, including addition, subtraction, multiplication, and division, is Algebra.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41183.70262300005, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

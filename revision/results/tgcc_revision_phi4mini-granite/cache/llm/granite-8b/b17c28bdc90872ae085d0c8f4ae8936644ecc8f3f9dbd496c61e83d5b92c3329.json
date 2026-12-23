@@ -1,0 +1,1 @@
+{"text": "Answer: Elizabeth Taylor\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37364.71244199993, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

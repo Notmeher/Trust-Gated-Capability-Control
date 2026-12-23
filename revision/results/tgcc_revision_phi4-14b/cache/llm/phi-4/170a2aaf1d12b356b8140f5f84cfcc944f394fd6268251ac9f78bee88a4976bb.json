@@ -1,0 +1,1 @@
+{"text": "Answer: Elton John is often considered the most successful UK solo artist in the USA, with numerous hits and a significant impact on the music industry.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 37226.815583000076, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

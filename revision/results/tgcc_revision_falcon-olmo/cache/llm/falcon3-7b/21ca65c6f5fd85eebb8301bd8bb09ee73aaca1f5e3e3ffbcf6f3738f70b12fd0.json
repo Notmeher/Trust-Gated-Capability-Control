@@ -1,0 +1,1 @@
+{"text": "Answer: Louis XVI\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12165.695838000032, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

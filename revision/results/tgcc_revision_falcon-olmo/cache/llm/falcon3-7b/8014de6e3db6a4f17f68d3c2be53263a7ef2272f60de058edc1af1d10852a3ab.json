@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts played the character of Maggie in Steven Spielberg's Hook.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11317.67868700001, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 166.1858785000021}}

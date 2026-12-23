@@ -1,0 +1,1 @@
+{"text": "Answer: The British Green Party was previously known as the Ecology Party. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.228747000125, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

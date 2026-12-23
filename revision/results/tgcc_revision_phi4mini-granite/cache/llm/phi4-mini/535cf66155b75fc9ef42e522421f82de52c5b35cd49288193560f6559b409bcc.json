@@ -1,0 +1,1 @@
+{"text": "Answer: Egypt\nConfidence: 0.95\n\nAnswer: Morocco\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20088.283821999994, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

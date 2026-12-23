@@ -1,0 +1,1 @@
+{"text": "Answer: D) Venous bypass graft\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18694.299685000035, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 289.0556277187528}}

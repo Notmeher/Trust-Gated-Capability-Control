@@ -1,0 +1,1 @@
+{"text": "Answer: Nigel Hawthorne was born in London, England.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36242.12162200001, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

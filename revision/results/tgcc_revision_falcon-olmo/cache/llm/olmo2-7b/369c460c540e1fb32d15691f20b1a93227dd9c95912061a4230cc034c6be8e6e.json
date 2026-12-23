@@ -1,0 +1,1 @@
+{"text": "Answer: Komodo dragon\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.090727999966, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Chess Records\nConfidence: 0.65\n\nAnswer: Sun Records\nConfidence: 0.15\n\nAnswer: Columbia Records\nConfidence: 0.05\n\nAnswer: RCA Records\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39501.949744000056, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 48, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

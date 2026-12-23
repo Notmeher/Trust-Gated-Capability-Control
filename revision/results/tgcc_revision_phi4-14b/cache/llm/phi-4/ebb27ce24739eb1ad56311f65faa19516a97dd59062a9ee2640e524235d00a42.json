@@ -1,0 +1,1 @@
+{"text": "Answer: Fred Astaire was Oscar-nominated for his role in The Towering Inferno.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38914.816277, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 554.5919450625121}}

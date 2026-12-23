@@ -1,0 +1,1 @@
+{"text": "Mao Zedong proclaimed the People's Republic of China in 1949. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.821907999996, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

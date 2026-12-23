@@ -1,0 +1,1 @@
+{"text": "Answer: Kansas City\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15395.493114999908, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

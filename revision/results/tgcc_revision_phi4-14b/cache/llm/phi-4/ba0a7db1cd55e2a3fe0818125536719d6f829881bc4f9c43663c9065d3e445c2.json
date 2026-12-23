@@ -1,0 +1,1 @@
+{"text": "Answer: The space ship Nostromo first appeared in the sci-fi classic \"The Final Frontier.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43794.29726299998, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

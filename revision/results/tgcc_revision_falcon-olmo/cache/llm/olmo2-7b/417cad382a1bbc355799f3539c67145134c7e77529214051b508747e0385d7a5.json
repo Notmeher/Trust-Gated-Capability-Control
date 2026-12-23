@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pfannenstiel incision\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21182.318120999982, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

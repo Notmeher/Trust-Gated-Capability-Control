@@ -1,0 +1,1 @@
+{"text": "Answer: Adele\nConfidence: 0.15\n\nAnswer: Ed Sheeran\nConfidence: 0.10\n\nAnswer: Sam Smith\nConfidence: 0.05\n\nAnswer: Amy Winehouse\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39531.06375599998, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 49, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

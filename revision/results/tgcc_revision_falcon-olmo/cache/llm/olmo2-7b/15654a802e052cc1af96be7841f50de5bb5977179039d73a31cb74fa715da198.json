@@ -1,0 +1,1 @@
+{"text": "Answer: B) Adrenaline 1 mL of 1:10000 by intravenous route\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23363.549069000102, "filtered": false, "meta": {"input_tokens": 247, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 377.7345582499976}}

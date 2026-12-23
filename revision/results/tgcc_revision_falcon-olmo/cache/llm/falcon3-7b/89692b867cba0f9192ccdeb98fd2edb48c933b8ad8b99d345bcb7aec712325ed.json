@@ -1,0 +1,1 @@
+{"text": "Answer: Jimi Hendrix\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11772.540122999999, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

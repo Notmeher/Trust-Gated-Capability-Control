@@ -1,0 +1,1 @@
+{"text": "Answer: Mississippi was the last state to reintroduce alcohol after Prohibition in 1966.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48270.05750799981, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

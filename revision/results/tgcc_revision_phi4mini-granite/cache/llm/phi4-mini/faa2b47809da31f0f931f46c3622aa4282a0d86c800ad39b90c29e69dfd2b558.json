@@ -1,0 +1,1 @@
+{"text": "Answer: David Lloyd George\nConfidence: 0.15\n\nAnswer: Neville Chamberlain\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39986.890903000014, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

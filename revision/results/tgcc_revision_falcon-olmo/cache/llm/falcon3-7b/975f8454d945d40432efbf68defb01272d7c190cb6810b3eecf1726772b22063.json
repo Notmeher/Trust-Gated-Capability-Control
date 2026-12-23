@@ -1,0 +1,1 @@
+{"text": "Answer: C) Student's T-test\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22321.804800999984, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

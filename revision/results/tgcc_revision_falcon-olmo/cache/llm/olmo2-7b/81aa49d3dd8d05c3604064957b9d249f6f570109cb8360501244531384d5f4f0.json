@@ -1,0 +1,1 @@
+{"text": "Answer: B) OPV 3 doses, 3 lPV, 3 Pentavalent and I measles\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22858.88749700007, "filtered": false, "meta": {"input_tokens": 284, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

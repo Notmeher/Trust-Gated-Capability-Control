@@ -1,0 +1,1 @@
+{"text": "Answer: William Colby\nConfidence: 0.85\n\nAnswer: George H.W. Bush\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39987.53662100001, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

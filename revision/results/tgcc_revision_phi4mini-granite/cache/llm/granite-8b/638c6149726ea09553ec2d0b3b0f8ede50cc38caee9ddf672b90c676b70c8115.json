@@ -1,0 +1,1 @@
+{"text": "Answer: A) CMV\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34346.36186100011, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

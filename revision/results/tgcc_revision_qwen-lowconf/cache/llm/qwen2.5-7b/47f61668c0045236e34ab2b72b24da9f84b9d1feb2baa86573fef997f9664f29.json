@@ -1,0 +1,1 @@
+{"text": "Answer: Ingrid Bergman\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15775.733544000104, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

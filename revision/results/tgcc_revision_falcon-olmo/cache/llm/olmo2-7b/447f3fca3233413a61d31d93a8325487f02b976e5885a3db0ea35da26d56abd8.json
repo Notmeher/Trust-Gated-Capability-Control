@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ketamine\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20939.636690000043, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 293.6830161875008}}

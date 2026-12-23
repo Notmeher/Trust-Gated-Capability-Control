@@ -1,0 +1,1 @@
+{"text": "Answer: A) NREM sleep\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20745.306554999843, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

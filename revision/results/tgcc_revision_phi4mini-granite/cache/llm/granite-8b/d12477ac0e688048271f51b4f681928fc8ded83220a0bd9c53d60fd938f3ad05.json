@@ -1,0 +1,1 @@
+{"text": "Answer: C) Student's T-test\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27692.80842199987, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 419.9998168124992}}

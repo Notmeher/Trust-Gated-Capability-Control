@@ -1,0 +1,1 @@
+{"text": "Answer: The change of state from liquid to gas is called condensation.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42003.741111999945, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

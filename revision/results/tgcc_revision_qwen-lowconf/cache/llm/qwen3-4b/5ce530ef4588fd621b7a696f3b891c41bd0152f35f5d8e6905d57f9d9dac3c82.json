@@ -1,0 +1,1 @@
+{"text": "Answer: Spam is a type of malware that spreads through email attachments and requires a user to install a specific software to remove it.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.771338000024, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

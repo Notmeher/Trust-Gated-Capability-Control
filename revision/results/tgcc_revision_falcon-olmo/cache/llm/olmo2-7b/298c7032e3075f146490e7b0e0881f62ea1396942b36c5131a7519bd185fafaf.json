@@ -1,0 +1,1 @@
+{"text": "Answer: C) Chloroquine\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20916.052432000015, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 347.1834790937507}}

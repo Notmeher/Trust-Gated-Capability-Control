@@ -1,0 +1,1 @@
+{"text": "Answer: The Hoover Dam is located on the Colorado River.\nConfidence: 0.95\n\nAnswer: The Hoover Dam is located on the Mississippi River.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39193.90754899996, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

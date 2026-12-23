@@ -1,0 +1,1 @@
+{"text": "Answer: The invisible material was called \"ether,\" believed to be a medium for light waves.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42699.46513300011, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

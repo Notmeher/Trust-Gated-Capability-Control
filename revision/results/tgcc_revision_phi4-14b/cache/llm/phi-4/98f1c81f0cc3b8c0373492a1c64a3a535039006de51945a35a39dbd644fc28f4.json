@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a famous 19th-century explorer known for his expeditions in the Amazon rainforest.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42842.228245000115, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

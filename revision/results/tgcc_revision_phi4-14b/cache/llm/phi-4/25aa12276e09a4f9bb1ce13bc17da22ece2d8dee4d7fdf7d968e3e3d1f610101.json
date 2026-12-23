@@ -1,0 +1,1 @@
+{"text": "Answer: The third molars are the premolars, and they are always the last to erupt.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49959.157236000014, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

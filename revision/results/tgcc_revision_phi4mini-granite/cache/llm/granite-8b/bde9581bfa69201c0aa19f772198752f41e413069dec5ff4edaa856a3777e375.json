@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Vincent was born in Virginia Beach, Virginia.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37674.11193699991, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

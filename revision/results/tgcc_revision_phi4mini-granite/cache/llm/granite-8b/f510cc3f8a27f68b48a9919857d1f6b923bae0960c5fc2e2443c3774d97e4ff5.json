@@ -1,0 +1,1 @@
+{"text": "Answer: A) Oligomenorrhea\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31157.393669000157, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 442.479683374998}}

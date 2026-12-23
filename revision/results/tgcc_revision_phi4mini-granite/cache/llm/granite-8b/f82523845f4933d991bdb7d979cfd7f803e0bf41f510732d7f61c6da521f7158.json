@@ -1,0 +1,1 @@
+{"text": "Answer: Florence Delorez \"Flo Jo\" Griffin-Joyner and Jackie Joyner-Kersee were first cousins.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42925.55322600015, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

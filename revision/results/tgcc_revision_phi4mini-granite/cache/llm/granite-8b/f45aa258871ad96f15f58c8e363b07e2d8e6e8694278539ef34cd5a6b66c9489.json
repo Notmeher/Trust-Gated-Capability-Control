@@ -1,0 +1,1 @@
+{"text": "Answer: B) Pre-Botzinger complex\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31154.821467999907, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 442.479683374998}}

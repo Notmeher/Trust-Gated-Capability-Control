@@ -1,0 +1,1 @@
+{"text": "Answer: Golf balls used in Antarctica are typically bright yellow to ensure they're easily visible against the snowy landscape.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.85438399986, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

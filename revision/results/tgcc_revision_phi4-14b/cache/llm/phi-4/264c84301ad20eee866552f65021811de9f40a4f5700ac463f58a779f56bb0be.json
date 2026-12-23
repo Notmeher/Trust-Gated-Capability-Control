@@ -1,0 +1,1 @@
+{"text": "Answer: The force that opposes the relative motion of two bodies in contact is called the normal force.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48248.546456999975, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

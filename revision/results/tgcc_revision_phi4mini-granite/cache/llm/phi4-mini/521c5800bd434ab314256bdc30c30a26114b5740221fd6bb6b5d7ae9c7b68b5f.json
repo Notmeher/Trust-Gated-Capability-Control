@@ -1,0 +1,1 @@
+{"text": "Answer: A) Safety\nConfidence: 0.15\n\nAnswer: B) Efficacy\nConfidence: 0.10\n\nAnswer: C) Dose\nConfidence: 0.05\n\nAnswer: D) Pharmacokinetics\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.887160999828, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 57, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bloom syndrome\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21107.99946899999, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 309.82321625000253}}

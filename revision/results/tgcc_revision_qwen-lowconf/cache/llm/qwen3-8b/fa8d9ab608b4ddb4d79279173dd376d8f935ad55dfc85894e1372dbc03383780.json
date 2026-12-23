@@ -1,0 +1,1 @@
+{"text": "Answer: A) The levator veli palatine (levator palatini)  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24923.477083999955, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

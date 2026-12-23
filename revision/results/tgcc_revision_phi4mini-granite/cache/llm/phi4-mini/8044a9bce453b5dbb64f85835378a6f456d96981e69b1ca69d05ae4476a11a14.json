@@ -1,0 +1,1 @@
+{"text": "Answer: Chris Evert\nConfidence: 0.95\n\nAnswer: Billie Jean King\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18231.269760000032, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

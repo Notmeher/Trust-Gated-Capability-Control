@@ -1,0 +1,1 @@
+{"text": "Answer: A) Point\nConfidence: 0.15\n\nAnswer: B) Inseion\nConfidence: 0.10\n\nAnswer: C) Deletion\nConfidence: 0.05\n\nAnswer: D) Frame shift\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27158.084078999993, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 56, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

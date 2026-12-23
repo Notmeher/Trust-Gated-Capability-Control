@@ -1,0 +1,1 @@
+{"text": "Answer: D) Central Loose stellate reticulum shows marked nuclear atypia and numerous mitotic\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 50405.09965299998, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 819.1617271250209}}

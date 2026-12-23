@@ -1,0 +1,1 @@
+{"text": "Answer: Adipose tissue stores fat in the form of triglycerides.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32507.260134000033, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

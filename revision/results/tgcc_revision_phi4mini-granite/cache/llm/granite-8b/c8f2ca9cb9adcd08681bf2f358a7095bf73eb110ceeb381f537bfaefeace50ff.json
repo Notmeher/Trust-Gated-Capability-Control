@@ -1,0 +1,1 @@
+{"text": "Answer: Suomen Tasavalta translates to the Republic of Finland in English.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.37388299998, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

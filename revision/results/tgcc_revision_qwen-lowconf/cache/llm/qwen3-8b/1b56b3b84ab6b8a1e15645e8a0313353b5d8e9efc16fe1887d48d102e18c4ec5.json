@@ -1,0 +1,1 @@
+{"text": "Answer: They are all painted blue to stand out against the snow.\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15278.422406000005, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

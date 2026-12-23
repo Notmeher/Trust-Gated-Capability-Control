@@ -1,0 +1,1 @@
+{"text": "Answer: Mercury\nConfidence: 1.0\n\n‘Quicksilver’ is another name for the metallic element Mercury.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23155.156395000005, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

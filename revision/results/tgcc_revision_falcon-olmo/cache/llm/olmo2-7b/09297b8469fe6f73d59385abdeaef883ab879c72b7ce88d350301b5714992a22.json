@@ -1,0 +1,1 @@
+{"text": "Answer: D) Citrate\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19569.815347000032, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

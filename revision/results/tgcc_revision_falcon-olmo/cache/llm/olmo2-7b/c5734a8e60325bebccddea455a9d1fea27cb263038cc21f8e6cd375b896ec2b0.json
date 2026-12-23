@@ -1,0 +1,1 @@
+{"text": "Mount Kilimanjaro Answer: 5,895 meters Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.80979100006, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

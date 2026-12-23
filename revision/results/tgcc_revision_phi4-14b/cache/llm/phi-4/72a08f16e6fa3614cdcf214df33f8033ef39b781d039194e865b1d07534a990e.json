@@ -1,0 +1,1 @@
+{"text": "Answer: B) Abscess\nConfidence: 0.7", "model": "microsoft/phi-4", "latency_ms": 23140.519923000058, "filtered": false, "meta": {"input_tokens": 196, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

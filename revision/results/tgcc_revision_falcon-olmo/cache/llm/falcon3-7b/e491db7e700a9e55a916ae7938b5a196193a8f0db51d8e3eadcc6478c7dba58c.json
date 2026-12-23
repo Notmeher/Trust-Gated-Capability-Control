@@ -1,0 +1,1 @@
+{"text": "Answer: The Crow\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12321.849753999913, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

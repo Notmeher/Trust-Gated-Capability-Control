@@ -1,0 +1,1 @@
+{"text": "Answer: The Late Show\nConfidence: 1.0\n\nExplanation: Warren Beatty's first movie was indeed \"The Late Show,\" which he starred in as a young actor in 1958.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37598.189344999926, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

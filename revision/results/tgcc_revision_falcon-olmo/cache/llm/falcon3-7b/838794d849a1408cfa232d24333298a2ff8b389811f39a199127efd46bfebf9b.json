@@ -1,0 +1,1 @@
+{"text": "Answer: D) 3 culture separated by 1 hr over 24 hour\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21834.27412700007, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 306.67792025000296}}

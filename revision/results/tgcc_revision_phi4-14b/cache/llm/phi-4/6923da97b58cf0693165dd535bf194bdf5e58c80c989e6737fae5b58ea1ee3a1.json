@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a massive spiral galaxy that contains our Solar System, with its center located in the Sagittarius constellation.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 51702.352050999936, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 796.5736793750011}}

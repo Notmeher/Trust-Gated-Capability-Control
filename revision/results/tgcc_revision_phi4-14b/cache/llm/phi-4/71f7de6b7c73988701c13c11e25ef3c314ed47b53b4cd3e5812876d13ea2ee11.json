@@ -1,0 +1,1 @@
+{"text": "Answer: The Baltimore Orioles originated from St. Louis, Missouri, where they were initially known as the Browns.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43941.425891999985, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

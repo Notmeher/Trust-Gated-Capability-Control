@@ -1,0 +1,1 @@
+{"text": "Answer: B) Adrenoleukodystrophy\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11549.413261000042, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 165.61665981249973}}

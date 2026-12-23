@@ -1,0 +1,1 @@
+{"text": "Answer: On the roof\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37958.03630299997, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

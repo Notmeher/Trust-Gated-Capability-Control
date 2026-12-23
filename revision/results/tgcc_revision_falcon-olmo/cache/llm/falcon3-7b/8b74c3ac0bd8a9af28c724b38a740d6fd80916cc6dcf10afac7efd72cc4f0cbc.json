@@ -1,0 +1,1 @@
+{"text": "Answer: Tiger Woods\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.470851999924, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

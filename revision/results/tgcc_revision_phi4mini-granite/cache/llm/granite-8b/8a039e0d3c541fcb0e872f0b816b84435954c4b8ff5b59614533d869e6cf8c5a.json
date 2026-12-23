@@ -1,0 +1,1 @@
+{"text": "Answer: Spam on the Internet primarily refers to unsolicited bulk messages, often sent for commercial purposes.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42486.49159199999, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

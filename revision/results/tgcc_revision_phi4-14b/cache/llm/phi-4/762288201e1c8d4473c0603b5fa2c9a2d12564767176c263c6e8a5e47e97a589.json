@@ -1,0 +1,1 @@
+{"text": "Answer: Suomen Tasavalta is known as the Republic of Finland.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46811.17632799987, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

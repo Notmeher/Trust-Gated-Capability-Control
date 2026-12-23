@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cesarean section\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19536.05232399991, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The two imposters were the Sun and the Moon.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16189.001263000024, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

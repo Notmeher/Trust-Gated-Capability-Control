@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lacrimatory nucleus\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11857.097783999961, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

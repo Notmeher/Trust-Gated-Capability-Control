@@ -1,0 +1,1 @@
+{"text": "Answer: Osbert Lancaster is best known for his comic drawings and fashion illustrations.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15221.064467000133, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

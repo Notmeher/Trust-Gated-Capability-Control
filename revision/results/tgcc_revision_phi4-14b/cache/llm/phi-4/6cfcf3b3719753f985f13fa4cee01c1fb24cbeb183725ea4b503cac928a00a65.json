@@ -1,0 +1,1 @@
+{"text": "Answer: A) Maternal death per 10,000 lives  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49382.886782000016, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 822.1500134999928}}

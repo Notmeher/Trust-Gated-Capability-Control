@@ -1,0 +1,1 @@
+{"text": "Answer: C) Volume of distribution\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20263.435097999944, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

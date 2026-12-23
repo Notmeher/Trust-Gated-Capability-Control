@@ -1,0 +1,1 @@
+{"text": "Answer: 7 chambers\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14671.994199999972, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 219.98953834375357}}

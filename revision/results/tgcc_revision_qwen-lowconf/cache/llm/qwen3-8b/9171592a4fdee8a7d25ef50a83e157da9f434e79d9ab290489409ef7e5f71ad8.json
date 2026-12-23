@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts played the character Wendy in *Hook*.\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15270.925632000057, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

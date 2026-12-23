@@ -1,0 +1,1 @@
+{"text": "Answer: Grantham, Lincolnshire\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34026.5493899999, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

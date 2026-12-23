@@ -1,0 +1,1 @@
+{"text": "Answer: The Juilliard School was founded in 1919.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48970.40136800001, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

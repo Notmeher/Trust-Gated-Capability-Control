@@ -1,0 +1,1 @@
+{"text": "Answer: The heart has four chambers.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42364.08538899991, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

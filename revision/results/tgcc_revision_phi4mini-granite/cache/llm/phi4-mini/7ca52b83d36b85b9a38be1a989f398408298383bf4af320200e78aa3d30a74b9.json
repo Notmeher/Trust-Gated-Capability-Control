@@ -1,0 +1,1 @@
+{"text": "Answer: The Battle of Hastings\nConfidence: 0.95\n\nAnswer: The Battle of Stamford Bridge\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19888.17165799992, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

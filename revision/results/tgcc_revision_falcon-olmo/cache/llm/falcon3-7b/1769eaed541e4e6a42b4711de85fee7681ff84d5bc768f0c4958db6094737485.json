@@ -1,0 +1,1 @@
+{"text": "Answer: Football (soccer)\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12130.507065000074, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) 10% formalin\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42363.80926100014, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 952.5233020625024}}

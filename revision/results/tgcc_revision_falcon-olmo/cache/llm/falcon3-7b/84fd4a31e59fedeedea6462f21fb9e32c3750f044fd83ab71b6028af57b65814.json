@@ -1,0 +1,1 @@
+{"text": "Answer: B) AntiHAV, HBsAg, IgM antiHBc, AntiHCV\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22341.344335999907, "filtered": false, "meta": {"input_tokens": 314, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 361.6576151562505}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Open laparotomy\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 23141.994294999902, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

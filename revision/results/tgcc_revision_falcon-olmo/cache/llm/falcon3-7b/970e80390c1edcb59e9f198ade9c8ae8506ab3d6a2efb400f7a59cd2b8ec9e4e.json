@@ -1,0 +1,1 @@
+{"text": "Answer: Gluteus Maximus\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19606.78342299991, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Silver's knife\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49382.25459299997, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 822.1500134999928}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Taphephobia is the fear of losing your teeth.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 9093.028524000147, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 23, "batch_size": 12, "gpu_ms_per_item": 278.16767216665994}}

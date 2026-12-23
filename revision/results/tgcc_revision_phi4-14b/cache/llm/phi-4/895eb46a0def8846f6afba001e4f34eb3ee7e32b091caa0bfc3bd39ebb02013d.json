@@ -1,0 +1,1 @@
+{"text": "Answer: A) Increase dead air space\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 52310.190358999986, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 748.7921428125048}}

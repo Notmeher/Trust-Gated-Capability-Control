@@ -1,0 +1,1 @@
+{"text": "Answer: Michael Johnson is nicknamed \"Cheetah\" after the cartoon and film character.\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37598.35331399995, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

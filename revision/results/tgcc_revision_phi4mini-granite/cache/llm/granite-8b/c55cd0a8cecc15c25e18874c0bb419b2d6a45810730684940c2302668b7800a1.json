@@ -1,0 +1,1 @@
+{"text": "Answer: Mr. Potato Head appears in the Toy Story film franchise.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12199.595558000055, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

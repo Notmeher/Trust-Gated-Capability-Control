@@ -1,0 +1,1 @@
+{"text": "Answer: The monarch of the United Kingdom\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23152.872254999977, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

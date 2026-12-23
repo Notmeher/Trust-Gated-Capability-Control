@@ -1,0 +1,1 @@
+{"text": "Answer: Ub Iwerks\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.381374000008, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

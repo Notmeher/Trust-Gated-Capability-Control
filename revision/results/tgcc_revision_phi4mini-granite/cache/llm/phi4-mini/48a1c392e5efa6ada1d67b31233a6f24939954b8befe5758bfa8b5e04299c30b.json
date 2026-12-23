@@ -1,0 +1,1 @@
+{"text": "Answer: B) Silver's knife\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10819.27625800006, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

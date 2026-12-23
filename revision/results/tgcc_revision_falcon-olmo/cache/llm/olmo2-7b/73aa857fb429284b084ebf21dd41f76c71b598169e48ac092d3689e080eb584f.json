@@ -1,0 +1,1 @@
+{"text": "Answer: Spain\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10823.188762999962, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

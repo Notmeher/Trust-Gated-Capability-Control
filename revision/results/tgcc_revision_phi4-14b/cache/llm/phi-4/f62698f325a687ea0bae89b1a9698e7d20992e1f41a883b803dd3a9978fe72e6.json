@@ -1,0 +1,1 @@
+{"text": "Answer: B) Facial artery\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43374.69155799999, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 626.2903958124895}}

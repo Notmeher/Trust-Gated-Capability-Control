@@ -1,0 +1,1 @@
+{"text": "Answer: The Texas Starlet\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43793.63769400004, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

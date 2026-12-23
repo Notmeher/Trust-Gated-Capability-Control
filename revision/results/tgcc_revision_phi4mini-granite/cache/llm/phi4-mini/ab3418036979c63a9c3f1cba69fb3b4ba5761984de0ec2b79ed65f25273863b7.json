@@ -1,0 +1,1 @@
+{"text": "Answer: \"Gone with the Wind\"\nConfidence: 0.95\n\nAnswer: \"Casablanca\"\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16503.847816000074, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 272.7598232187489}}

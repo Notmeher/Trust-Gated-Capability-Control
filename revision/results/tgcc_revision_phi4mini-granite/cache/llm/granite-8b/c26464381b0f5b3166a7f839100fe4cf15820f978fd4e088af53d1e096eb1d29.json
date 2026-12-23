@@ -1,0 +1,1 @@
+{"text": "Answer: Squirrels rear their young, called kittens, in a nest called a drey.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.83730200003, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

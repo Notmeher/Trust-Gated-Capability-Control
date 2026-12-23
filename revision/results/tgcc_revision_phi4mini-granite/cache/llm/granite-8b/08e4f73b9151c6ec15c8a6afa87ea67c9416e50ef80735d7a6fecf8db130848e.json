@@ -1,0 +1,1 @@
+{"text": "Answer: A) NSP4\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28397.505402999966, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

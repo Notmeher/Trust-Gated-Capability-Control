@@ -1,0 +1,1 @@
+{"text": "Answer: His last name was Persons before he was adopted by his stepfather.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.43234699998, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

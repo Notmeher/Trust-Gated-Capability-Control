@@ -1,0 +1,1 @@
+{"text": "Answer: D) due to citrate based anticoagulant\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33243.10534200004, "filtered": false, "meta": {"input_tokens": 270, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

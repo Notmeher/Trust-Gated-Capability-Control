@@ -1,0 +1,1 @@
+{"text": "Answer: 1958\nConfidence: 1.0\n\nThe first in-flight movie shown on an internal flight in the USA was in 1958.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38157.649246999994, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

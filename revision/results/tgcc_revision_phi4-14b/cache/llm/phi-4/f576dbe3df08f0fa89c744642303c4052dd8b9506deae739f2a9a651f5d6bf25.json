@@ -1,0 +1,1 @@
+{"text": "Answer: Milan\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11724.021827, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

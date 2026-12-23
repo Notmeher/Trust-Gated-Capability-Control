@@ -1,0 +1,1 @@
+{"text": "Answer: A) Metabolic acidosis with respiratory compensation\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21337.636709000093, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 301.7889448125004}}

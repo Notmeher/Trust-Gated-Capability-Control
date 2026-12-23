@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cell cycle will stop at G2 phase\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31318.355935, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

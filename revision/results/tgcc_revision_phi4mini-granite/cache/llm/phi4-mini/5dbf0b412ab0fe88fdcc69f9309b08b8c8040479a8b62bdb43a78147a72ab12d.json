@@ -1,0 +1,1 @@
+{"text": "Answer: Basketball\nConfidence: 1.0\n\nThe Naismith Award is presented in the sport of basketball.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37598.13449899991, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

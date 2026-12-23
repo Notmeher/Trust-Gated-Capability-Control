@@ -1,0 +1,1 @@
+{"text": "Answer: Brunei\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15679.91251000001, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

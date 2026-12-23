@@ -1,0 +1,1 @@
+{"text": "Answer: The third molars are commonly known as wisdom teeth. Confidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13543.004615999962, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

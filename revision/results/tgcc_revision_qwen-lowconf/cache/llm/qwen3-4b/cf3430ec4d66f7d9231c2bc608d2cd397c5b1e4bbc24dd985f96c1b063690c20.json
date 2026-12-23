@@ -1,0 +1,1 @@
+{"text": "Answer: An earthquake in 1988 caused a massive landslide that devastated parts of Armenia, claiming around 100,000 lives.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11641.713426000024, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

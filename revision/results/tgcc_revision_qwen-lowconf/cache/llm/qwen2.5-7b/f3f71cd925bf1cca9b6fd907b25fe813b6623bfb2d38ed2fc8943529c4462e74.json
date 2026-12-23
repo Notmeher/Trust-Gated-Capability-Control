@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ferropoin\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.209890000056, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

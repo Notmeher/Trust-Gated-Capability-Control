@@ -1,0 +1,1 @@
+{"text": "Answer: A) Preterm labour\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12738.750514000003, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

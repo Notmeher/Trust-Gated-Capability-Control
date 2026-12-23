@@ -1,0 +1,1 @@
+{"text": "Answer: D) Krabbe's disease\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21338.237865999985, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 301.7889448125004}}

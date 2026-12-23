@@ -1,0 +1,1 @@
+{"text": "Answer: The United Nations International Court of Justice is not situated in a specific city within the Netherlands, but rather in The Hague.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.25541000004, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

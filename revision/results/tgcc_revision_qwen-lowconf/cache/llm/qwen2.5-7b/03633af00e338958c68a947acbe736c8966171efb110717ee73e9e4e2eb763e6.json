@@ -1,0 +1,1 @@
+{"text": "Answer: The three primary colours of light are red, blue, and green.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11744.848084000068, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

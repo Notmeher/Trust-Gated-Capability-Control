@@ -1,0 +1,1 @@
+{"text": "Answer: Otis Barton was a pioneer in exploring the deep sea.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15225.459426000043, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

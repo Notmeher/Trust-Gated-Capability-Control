@@ -1,0 +1,1 @@
+{"text": "Answer: B) BCG, OPV 3 doses, 3 lPV, 3 Pentavalent and I measles\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14867.936585000052, "filtered": false, "meta": {"input_tokens": 228, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The journalist who first told the world about the My Lai massacre was Walter Cronkite.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42841.96115000009, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

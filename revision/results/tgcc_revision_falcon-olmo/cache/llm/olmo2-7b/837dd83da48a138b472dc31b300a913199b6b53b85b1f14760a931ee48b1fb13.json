@@ -1,0 +1,1 @@
+{"text": "Henry Thomas Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14951.724397000135, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

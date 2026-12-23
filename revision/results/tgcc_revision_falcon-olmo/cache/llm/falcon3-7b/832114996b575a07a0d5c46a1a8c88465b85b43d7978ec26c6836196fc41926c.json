@@ -1,0 +1,1 @@
+{"text": "Answer: Cambodia does not have a centralized international vehicle registration system.\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10453.50553000003, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

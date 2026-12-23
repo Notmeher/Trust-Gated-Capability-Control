@@ -1,0 +1,1 @@
+{"text": "Answer: B) Kawasaki disease\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.62744700009, "filtered": false, "meta": {"input_tokens": 276, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

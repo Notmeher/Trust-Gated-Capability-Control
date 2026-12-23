@@ -1,0 +1,1 @@
+{"text": "Answer: In the movie \"Gone with the Wind\"  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12439.17947, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 168.38372643750077}}

@@ -1,0 +1,1 @@
+{"text": "Answer: If I Were a Rich Man was a big hit from the stage show \"The Sound of Music.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.09759399992, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Protamine sulphate\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 23144.087061999926, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

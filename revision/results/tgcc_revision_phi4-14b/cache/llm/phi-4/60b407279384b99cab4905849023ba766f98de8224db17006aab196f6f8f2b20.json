@@ -1,0 +1,1 @@
+{"text": "Answer: A) Silicone\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 94434.35998899986, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

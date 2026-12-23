@@ -1,0 +1,1 @@
+{"text": "Answer: The first US president Barbara Walters interviewed was Abraham Lincoln.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11552.87987700001, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

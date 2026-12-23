@@ -1,0 +1,1 @@
+{"text": "Answer: Albania\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11726.762215999997, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

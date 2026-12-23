@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a fictional brown bear in the 1960s American TV series of the same name.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21328.02368900002, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Cellulose\nConfidence: 1.0\n\nCellulose is the most abundant substance in the plant kingdom and no mammal produces the enzyme cellulase to digest it.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33236.25023299996, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 435.94708021874953}}

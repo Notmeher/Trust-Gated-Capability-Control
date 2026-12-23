@@ -1,0 +1,1 @@
+{"text": "John Walsh was known for his work as a TV cop before becoming famous as a war veteran and Director of News & Special Events for ABC. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15397.35914400012, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

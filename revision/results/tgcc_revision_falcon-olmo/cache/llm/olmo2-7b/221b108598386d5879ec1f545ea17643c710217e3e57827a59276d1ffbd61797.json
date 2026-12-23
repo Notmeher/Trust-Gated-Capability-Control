@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is found in the muscle cells of vertebrates. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13160.076939999954, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 215.12377546874717}}

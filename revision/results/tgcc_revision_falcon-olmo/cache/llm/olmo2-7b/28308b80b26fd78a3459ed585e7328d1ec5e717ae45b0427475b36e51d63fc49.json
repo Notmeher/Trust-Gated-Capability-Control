@@ -1,0 +1,1 @@
+{"text": "Answer: D) Scleroderma\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23166.01630499986, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

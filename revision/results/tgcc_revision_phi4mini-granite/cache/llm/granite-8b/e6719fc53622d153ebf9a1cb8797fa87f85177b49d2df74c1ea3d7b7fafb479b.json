@@ -1,0 +1,1 @@
+{"text": "Answer: The corpus luteum\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21022.353316000135, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

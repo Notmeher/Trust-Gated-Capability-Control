@@ -1,0 +1,1 @@
+{"text": "Answer: Great Britain\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 36890.79701399999, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

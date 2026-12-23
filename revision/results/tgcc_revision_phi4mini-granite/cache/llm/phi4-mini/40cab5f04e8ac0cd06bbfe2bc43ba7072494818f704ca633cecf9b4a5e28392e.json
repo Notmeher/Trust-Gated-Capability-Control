@@ -1,0 +1,1 @@
+{"text": "Answer: William Colby\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38408.302325000026, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

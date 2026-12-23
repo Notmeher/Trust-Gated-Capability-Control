@@ -1,0 +1,1 @@
+{"text": "Answer: Yes, because he often worked late into the night. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.373573000055, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Nasal\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43373.72140999992, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 626.2903958124895}}

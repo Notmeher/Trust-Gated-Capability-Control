@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a barred spiral galaxy that contains our Solar System.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21023.274580999896, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

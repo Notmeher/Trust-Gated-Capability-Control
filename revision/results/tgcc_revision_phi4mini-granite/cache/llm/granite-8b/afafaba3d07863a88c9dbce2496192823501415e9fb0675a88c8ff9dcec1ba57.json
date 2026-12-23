@@ -1,0 +1,1 @@
+{"text": "Answer: Madrid, Spain\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21687.94249999996, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

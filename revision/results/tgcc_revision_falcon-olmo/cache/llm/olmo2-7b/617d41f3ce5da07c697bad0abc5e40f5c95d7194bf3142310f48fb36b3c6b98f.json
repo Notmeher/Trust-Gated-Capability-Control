@@ -1,0 +1,1 @@
+{"text": "Answer: World War II\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10723.190736999868, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

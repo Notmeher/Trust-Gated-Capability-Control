@@ -1,0 +1,1 @@
+{"text": "Answer: Jimmy Connors won 11 Grand Slam titles.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 47738.475386000006, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

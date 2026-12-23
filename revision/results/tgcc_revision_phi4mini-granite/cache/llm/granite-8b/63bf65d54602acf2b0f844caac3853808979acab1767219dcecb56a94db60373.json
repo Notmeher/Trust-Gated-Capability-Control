@@ -1,0 +1,1 @@
+{"text": "Answer: The first permanent bungee jumping site was established in Queenstown, New Zealand.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36125.359306999824, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

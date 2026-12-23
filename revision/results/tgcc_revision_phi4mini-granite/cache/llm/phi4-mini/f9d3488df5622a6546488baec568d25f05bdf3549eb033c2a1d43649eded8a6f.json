@@ -1,0 +1,1 @@
+{"text": "Answer: Château de la Motte-Chamrond\nConfidence: 0.95\n\nAnswer: Château de la Motte-Chamrond\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20087.749704999966, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

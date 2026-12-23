@@ -1,0 +1,1 @@
+{"text": "Answer: Citric acid\nConfidence: 0.95\n\nAnswer: Malic acid\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36778.37253200005, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 26, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

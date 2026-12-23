@@ -1,0 +1,1 @@
+{"text": "Answer: Moonwalk: The Autobiography of Michael Jackson\nConfidence: 0.15\n\nAnswer: Michael Jackson: The Life and Times\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39987.378637999995, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

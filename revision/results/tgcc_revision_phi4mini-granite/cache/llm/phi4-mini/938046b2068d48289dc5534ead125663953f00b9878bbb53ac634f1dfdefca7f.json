@@ -1,0 +1,1 @@
+{"text": "Answer: Brunei\nConfidence: 0.15\n\nAnswer: Malaysia\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39529.117512000084, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Vitamin A supplementation given to mother\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19043.214595999983, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

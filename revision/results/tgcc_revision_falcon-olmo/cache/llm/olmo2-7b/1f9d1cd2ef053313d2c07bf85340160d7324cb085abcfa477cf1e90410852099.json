@@ -1,0 +1,1 @@
+{"text": "Answer: B) Autosomal recessive polycystic kidney disease\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23164.948052, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

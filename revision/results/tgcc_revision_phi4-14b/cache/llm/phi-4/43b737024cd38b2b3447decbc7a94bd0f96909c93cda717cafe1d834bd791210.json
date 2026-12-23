@@ -1,0 +1,1 @@
+{"text": "Answer: B) Herpes simplex\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48927.67585100001, "filtered": false, "meta": {"input_tokens": 237, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 796.7295584375051}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Safety\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43430.044396000085, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

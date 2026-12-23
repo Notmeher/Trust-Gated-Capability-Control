@@ -1,0 +1,1 @@
+{"text": "Answer: C) OPV 3 doses, I IPV 3 Pentavalent and 2 measles\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22149.581307000062, "filtered": false, "meta": {"input_tokens": 254, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

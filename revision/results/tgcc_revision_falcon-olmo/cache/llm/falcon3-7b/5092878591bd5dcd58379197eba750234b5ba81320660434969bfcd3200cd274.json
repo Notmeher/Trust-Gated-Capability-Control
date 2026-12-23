@@ -1,0 +1,1 @@
+{"text": "Answer: The Fabulous Baker Boys\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.677255000079, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

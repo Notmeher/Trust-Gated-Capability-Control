@@ -1,0 +1,1 @@
+{"text": "Answer: C) Tuberculosis\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18273.740447000135, "filtered": false, "meta": {"input_tokens": 238, "output_tokens": 14, "batch_size": 25, "gpu_ms_per_item": 311.29228464000334}}

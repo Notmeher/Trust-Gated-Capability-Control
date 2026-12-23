@@ -1,0 +1,1 @@
+{"text": "Eminem had a \"Too Legit to Quit\" Tour. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11953.124657999979, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 194.42429978124665}}

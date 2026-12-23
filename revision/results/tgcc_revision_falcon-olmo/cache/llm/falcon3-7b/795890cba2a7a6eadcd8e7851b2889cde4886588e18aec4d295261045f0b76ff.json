@@ -1,0 +1,1 @@
+{"text": "Answer: C) Severe dehydration\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22317.388077000032, "filtered": false, "meta": {"input_tokens": 256, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

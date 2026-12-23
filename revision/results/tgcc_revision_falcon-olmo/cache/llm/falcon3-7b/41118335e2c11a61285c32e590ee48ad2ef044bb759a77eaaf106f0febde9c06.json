@@ -1,0 +1,1 @@
+{"text": "Answer: D) Term birth\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20271.761147999998, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

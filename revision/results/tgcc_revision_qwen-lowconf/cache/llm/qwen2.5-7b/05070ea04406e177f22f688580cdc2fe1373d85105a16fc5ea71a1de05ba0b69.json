@@ -1,0 +1,1 @@
+{"text": "Answer: Ronald Reagan\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.134153999945, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

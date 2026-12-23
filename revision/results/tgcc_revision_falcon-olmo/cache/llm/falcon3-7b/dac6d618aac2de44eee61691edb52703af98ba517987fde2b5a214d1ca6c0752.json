@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a type of galaxy that is primarily composed of dark matter.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13540.052596000009, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

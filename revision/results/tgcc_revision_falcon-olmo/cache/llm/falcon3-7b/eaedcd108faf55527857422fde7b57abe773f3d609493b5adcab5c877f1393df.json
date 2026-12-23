@@ -1,0 +1,1 @@
+{"text": "Answer: D) Wire osteosynthesis\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16915.821439999945, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Rita Coolidge sang the title song for \"For Your Eyes Only\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19051.26255800019, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

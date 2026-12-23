@@ -1,0 +1,1 @@
+{"text": "Answer: C) Adrenal cortex, parathyroids and ovaries\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29589.888577000012, "filtered": false, "meta": {"input_tokens": 283, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 449.7822040937507}}

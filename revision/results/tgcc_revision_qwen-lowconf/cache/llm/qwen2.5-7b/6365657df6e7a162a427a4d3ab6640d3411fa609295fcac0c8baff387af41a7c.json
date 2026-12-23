@@ -1,0 +1,1 @@
+{"text": "Answer: B) Goblet cells\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10080.382079999936, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

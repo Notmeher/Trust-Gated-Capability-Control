@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills lie between the Missouri River and the Cheyenne River.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49216.22253999999, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

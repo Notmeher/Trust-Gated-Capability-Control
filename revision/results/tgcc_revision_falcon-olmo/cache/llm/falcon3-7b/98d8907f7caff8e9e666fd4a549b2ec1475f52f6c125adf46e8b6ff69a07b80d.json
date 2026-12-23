@@ -1,0 +1,1 @@
+{"text": "Answer: B) Air bronchogram on chest x–ray\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19046.620082000005, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

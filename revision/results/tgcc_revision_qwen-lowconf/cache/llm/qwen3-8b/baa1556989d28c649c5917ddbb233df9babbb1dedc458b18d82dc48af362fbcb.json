@@ -1,0 +1,1 @@
+{"text": "Answer: D) 3 culture separated by 1 hr over 24 hour  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 27236.400121000086, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 411.396424000003}}

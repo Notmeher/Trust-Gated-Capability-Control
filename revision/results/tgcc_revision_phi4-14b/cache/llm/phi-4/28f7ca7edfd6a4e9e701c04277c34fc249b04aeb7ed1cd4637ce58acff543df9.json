@@ -1,0 +1,1 @@
+{"text": "Answer: Lignin is the strong material found in plant cell walls, providing rigidity and structural support.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48248.75696900017, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

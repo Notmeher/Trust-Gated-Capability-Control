@@ -1,0 +1,1 @@
+{"text": "Answer: The most popular natural attraction in Alaska is the Denali National Park, known for its stunning landscapes and wildlife.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 44356.625800000074, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Chloroquine\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19545.000981000157, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

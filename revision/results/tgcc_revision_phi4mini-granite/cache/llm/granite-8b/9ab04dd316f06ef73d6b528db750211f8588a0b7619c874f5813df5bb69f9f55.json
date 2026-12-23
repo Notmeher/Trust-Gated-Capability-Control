@@ -1,0 +1,1 @@
+{"text": "Answer: If I Were a Rich Man was a big hit from the musical Fiddler on the Roof.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20322.307953999825, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

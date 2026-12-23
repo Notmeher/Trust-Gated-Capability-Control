@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ultrasound of kidney & bladder\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18179.973408000023, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

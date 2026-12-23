@@ -1,0 +1,1 @@
+{"text": "Answer: Joe Friday, known for his role as a TV cop in \"Dragnet,\" was the Director of News & Special Events for ABC before finding fame.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43939.94043500004, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

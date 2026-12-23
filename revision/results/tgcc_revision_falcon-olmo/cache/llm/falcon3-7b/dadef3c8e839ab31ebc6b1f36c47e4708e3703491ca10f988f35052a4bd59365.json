@@ -1,0 +1,1 @@
+{"text": "Answer: Anne of Cleves\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12998.127957999941, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

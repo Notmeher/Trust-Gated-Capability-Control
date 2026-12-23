@@ -1,0 +1,1 @@
+{"text": "Answer: Michael Scofield\nConfidence: 1.0\n\nDella Street was Michael Scofield's secretary in the TV series \"Prison Break.\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37741.335671, "filtered": false, "meta": {"input_tokens": 76, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

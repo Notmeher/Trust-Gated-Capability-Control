@@ -1,0 +1,1 @@
+{"text": "Answer: A) Cessation of smoking\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 94434.53728999998, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

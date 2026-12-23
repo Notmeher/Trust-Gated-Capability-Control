@@ -1,0 +1,1 @@
+{"text": "Answer: Stanley Baldwin was the only British Prime Minister to hold office during the reign of King Edward VIII.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36887.41209499995, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

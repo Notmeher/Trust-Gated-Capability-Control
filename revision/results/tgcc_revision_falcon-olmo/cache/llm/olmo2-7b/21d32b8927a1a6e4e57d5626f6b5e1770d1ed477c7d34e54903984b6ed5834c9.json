@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson did not win six Olympic gold medals. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10717.729178999889, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Abdominal mass\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16915.98600900011, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

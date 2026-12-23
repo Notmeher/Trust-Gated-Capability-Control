@@ -1,0 +1,1 @@
+{"text": "Answer: This phrase is often attributed to P.G. Wodehouse, a British author known for his humorous novels.\nConfidence: 0.8", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29043.350993999866, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Chicago\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.237833000072, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

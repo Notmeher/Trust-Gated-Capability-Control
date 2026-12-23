@@ -1,0 +1,1 @@
+{"text": "Answer: C) Decrease respiratory work\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.65902899968, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

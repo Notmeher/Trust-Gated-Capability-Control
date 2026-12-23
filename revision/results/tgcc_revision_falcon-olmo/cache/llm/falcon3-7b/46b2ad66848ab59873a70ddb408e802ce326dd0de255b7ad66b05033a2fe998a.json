@@ -1,0 +1,1 @@
+{"text": "Answer: The last inmate of Spandau jail in Berlin was Klaus Barbie.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14297.351309999955, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

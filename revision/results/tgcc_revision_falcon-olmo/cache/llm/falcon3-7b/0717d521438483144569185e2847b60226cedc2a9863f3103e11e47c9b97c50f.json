@@ -1,0 +1,1 @@
+{"text": "Answer: A) DMT-2\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19538.704929999993, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

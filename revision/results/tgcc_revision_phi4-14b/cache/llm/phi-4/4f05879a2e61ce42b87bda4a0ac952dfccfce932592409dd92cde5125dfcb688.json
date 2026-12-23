@@ -1,0 +1,1 @@
+{"text": "Answer: Libya\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 39778.43652299998, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

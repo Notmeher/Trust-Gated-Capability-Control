@@ -1,0 +1,1 @@
+{"text": "Answer: D) Quiet wakefulness\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.411586000075, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

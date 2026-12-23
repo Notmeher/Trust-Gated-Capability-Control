@@ -1,0 +1,1 @@
+{"text": "Answer: Spam on the Internet refers to unsolicited or unwanted electronic messages, typically sent in bulk, often for commercial purposes.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.05985400017, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Kemo sabe is an Apache term that translates to \"trusted friend\" or \"confidant.\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21330.054497999983, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

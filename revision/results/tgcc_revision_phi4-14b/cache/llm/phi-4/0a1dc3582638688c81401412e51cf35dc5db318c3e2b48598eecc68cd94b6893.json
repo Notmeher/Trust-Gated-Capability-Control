@@ -1,0 +1,1 @@
+{"text": "Answer: B) Give antioxidants\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53098.28509599993, "filtered": false, "meta": {"input_tokens": 261, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 936.190687375003}}

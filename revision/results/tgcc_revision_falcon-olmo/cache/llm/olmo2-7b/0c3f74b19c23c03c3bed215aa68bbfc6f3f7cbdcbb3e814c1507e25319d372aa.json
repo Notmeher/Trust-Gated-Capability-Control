@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ventral respiratory neurons\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21183.461673000013, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

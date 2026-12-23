@@ -1,0 +1,1 @@
+{"text": "Answer: United States\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15481.473998999945, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 270.95954631249697}}

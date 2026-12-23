@@ -1,0 +1,1 @@
+{"text": "Answer: The song \"Hold On to the Nights\" was a No. 1 hit by the band Journey in the 1980s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48269.55696699997, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 37, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

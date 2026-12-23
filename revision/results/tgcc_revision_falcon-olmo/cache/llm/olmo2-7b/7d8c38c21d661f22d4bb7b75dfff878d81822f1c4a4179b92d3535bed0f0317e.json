@@ -1,0 +1,1 @@
+{"text": "Answer: D) IMF + ID\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18694.728381999994, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 289.0556277187528}}

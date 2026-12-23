@@ -1,0 +1,1 @@
+{"text": "Answer: C) Abducent nerve\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18179.950315000042, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

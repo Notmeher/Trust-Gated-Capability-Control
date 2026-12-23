@@ -1,0 +1,1 @@
+{"text": "Answer: California Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.622577000167, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

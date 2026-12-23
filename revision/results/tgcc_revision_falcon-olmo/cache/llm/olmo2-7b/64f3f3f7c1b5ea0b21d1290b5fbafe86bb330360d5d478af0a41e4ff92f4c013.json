@@ -1,0 +1,1 @@
+{"text": "Answer: Austria\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10253.258749999986, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 159.2706077187529}}

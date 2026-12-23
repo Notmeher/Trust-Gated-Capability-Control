@@ -1,0 +1,1 @@
+{"text": "The Dave Clark Five Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14818.937825000148, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

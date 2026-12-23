@@ -1,0 +1,1 @@
+{"text": "Answer: B) Delusion of persecution\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.109018000054, "filtered": false, "meta": {"input_tokens": 288, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

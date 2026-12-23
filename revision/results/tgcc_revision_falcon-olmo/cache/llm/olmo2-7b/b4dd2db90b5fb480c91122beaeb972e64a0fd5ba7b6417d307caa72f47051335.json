@@ -1,0 +1,1 @@
+{"text": "Answer: Apollo 17\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12465.812121999988, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

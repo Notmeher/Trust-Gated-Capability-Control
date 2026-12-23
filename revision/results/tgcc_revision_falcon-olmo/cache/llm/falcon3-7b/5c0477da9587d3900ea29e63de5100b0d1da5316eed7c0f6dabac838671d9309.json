@@ -1,0 +1,1 @@
+{"text": "Answer: A) Adie's tonic pupil\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18054.188165999905, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

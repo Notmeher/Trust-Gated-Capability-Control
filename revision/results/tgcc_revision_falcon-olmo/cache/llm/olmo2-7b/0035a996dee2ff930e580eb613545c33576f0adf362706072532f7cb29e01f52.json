@@ -1,0 +1,1 @@
+{"text": "La Cage Aux Folles was a nightclub owned by Georges and Albin. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11958.77666499996, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

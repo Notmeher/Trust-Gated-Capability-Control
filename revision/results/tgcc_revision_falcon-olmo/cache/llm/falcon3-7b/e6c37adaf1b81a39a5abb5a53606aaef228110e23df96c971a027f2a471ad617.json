@@ -1,0 +1,1 @@
+{"text": "Answer: A) Enamel\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19214.509238999995, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

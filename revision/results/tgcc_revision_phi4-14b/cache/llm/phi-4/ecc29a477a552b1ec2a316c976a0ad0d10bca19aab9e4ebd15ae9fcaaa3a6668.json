@@ -1,0 +1,1 @@
+{"text": "Answer: Catherine Walker designed the dress that made the most at Diana's dress auction.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48971.27305700019, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

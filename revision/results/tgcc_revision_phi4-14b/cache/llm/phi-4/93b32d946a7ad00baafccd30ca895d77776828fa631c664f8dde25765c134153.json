@@ -1,0 +1,1 @@
+{"text": "Answer: The People's Republic of China was proclaimed by Zhou Enlai in 1949.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46810.92288199988, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

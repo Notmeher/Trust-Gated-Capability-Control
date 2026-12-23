@@ -1,0 +1,1 @@
+{"text": "Answer: A) Pulse pressure\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45003.19011399984, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 737.5865313750012}}

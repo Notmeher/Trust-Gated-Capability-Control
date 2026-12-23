@@ -1,0 +1,1 @@
+{"text": "Answer: B) 10 mL/kg of hydroxyethyl starch\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23165.956595999887, "filtered": false, "meta": {"input_tokens": 277, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Michael Jackson's autobiography was titled \"Moonwalk.\"\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14993.054875999973, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

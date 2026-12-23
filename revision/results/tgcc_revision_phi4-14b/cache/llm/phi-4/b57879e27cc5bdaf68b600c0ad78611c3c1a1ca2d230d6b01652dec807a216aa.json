@@ -1,0 +1,1 @@
+{"text": "Answer: \"Upside Down\" was the US No. 1 single from Diana Ross's platinum album Diana.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49125.47794500006, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Somnolence\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29308.441485000003, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 490.7628539062472}}

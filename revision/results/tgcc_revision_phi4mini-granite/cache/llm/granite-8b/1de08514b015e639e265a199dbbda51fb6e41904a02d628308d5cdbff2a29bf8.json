@@ -1,0 +1,1 @@
+{"text": "Answer: A) Chronic gout\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34523.82901600003, "filtered": false, "meta": {"input_tokens": 196, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 544.7639494999947}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Skin of the lower lip\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18180.005577999964, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

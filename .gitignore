@@ -16,6 +16,7 @@ wheels/
 
 # Experiment artifacts
 results/
+!/revision/results/
 # cache/
 *.log
 

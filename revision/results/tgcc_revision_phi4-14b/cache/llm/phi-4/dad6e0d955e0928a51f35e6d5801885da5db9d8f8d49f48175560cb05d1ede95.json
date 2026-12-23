@@ -1,0 +1,1 @@
+{"text": "Answer: C) Liver disease\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 50188.37393400008, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 734.5561853749984}}

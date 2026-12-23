@@ -1,0 +1,1 @@
+{"text": "Answer: D) Nucleic acids\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26959.243155999957, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 456.74873703124774}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A group of famous jazz musicians from the 1920s.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.28977299992, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

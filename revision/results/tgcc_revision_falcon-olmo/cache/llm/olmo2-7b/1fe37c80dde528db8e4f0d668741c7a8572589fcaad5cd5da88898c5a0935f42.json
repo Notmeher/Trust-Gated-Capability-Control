@@ -1,0 +1,1 @@
+{"text": "Answer: Washington, D.C. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12467.187874000047, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) CMV\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.24285499999, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

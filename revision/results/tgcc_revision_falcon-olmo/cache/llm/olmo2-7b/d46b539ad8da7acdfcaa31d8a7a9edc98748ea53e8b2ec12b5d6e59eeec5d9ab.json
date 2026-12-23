@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a bear played by a trained bear named Bengali\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11952.599975999874, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 194.42429978124665}}

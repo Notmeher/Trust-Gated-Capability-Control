@@ -1,0 +1,1 @@
+{"text": "Answer: A) Sublingual hematoma.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27620.91103700004, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 19, "batch_size": 25, "gpu_ms_per_item": 471.6041287999906}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were three of the three sons of the Titan Atlas and the goddess of the sea, Thetis.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12431.783376999989, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 43, "batch_size": 32, "gpu_ms_per_item": 168.38372643750077}}

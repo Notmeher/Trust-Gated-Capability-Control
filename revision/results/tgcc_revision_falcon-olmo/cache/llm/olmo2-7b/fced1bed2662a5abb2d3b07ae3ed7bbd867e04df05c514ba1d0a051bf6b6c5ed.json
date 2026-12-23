@@ -1,0 +1,1 @@
+{"text": "Answer: C) Normal HbF and decreased HbA2\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17268.585237000025, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 270.5654819687524}}

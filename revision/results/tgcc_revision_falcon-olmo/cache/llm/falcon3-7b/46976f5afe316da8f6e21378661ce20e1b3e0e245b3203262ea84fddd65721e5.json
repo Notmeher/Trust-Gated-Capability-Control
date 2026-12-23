@@ -1,0 +1,1 @@
+{"text": "Answer: Vaughn Taylor\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12130.481400999997, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

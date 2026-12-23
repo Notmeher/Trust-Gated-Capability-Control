@@ -1,0 +1,1 @@
+{"text": "Answer: A) Acetyl Co-A stimulation of pyruvate carboxylase\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30184.925887999954, "filtered": false, "meta": {"input_tokens": 294, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

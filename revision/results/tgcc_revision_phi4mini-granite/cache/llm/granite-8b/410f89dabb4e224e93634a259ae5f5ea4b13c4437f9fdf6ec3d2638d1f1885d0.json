@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aemether plus lumefantrine\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30185.682500999974, "filtered": false, "meta": {"input_tokens": 262, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

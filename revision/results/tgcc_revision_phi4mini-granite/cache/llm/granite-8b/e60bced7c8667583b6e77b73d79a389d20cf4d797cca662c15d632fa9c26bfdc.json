@@ -1,0 +1,1 @@
+{"text": "Answer: Argon is the second most common gas in the atmosphere.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.40683199994, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

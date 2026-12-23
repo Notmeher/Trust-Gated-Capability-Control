@@ -1,0 +1,1 @@
+{"text": "Answer: The \"two imposters\" referred to in Rudyard Kipling's works are Disillusionment and Death.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34892.463112999845, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The heart has three chambers, with two atria and one ventricle.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49959.393654, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

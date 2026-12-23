@@ -1,0 +1,1 @@
+{"text": "Answer: D) Chronic suppurative otitis media\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48357.5333199999, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 771.4425707500112}}

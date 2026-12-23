@@ -1,0 +1,1 @@
+{"text": "Answer: D) Postsynaptic nicotinic receptors\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18387.698932000036, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 281.3256578749979}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Re-explore the wound with T-tube insertion\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52770.91230100018, "filtered": false, "meta": {"input_tokens": 265, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 837.7566587499956}}

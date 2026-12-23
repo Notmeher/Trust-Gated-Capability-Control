@@ -1,0 +1,1 @@
+{"text": "Answer: Pyotr Ilyich Tchaikovsky\nConfidence: 1.0\n\nAnswer: Pyotr Ilyich Tchaikovsky composed the ballet 'Swan Lake'.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14009.617649000007, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

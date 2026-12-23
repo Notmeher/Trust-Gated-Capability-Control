@@ -1,0 +1,1 @@
+{"text": "Answer: Professional opera singer\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.86246899983, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

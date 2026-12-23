@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was the secretary of Perry Mason, a fictional character created by author Erle Stanley Gardner.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 41289.885388000126, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

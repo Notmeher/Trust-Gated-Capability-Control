@@ -1,0 +1,1 @@
+{"text": "Answer: The Chipmunks were created by a famous magician known for his disappearing acts.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50787.190508000094, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

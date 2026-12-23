@@ -1,0 +1,1 @@
+{"text": "Answer: The song \"The Street Where You Live\" is from the musical \"My Fair Lady\".\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.24235399992, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

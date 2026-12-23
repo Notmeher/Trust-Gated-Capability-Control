@@ -1,0 +1,1 @@
+{"text": "Answer: D) Striae of Retzius\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22320.43540500001, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

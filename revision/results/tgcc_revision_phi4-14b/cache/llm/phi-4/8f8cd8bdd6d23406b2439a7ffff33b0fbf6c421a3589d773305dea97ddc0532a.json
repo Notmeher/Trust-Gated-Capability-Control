@@ -1,0 +1,1 @@
+{"text": "Answer: A) CRISPR\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 23145.100400000047, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

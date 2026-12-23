@@ -1,0 +1,1 @@
+{"text": "Answer: A) Apo B-100\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19109.353022999814, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 299.37840068750177}}

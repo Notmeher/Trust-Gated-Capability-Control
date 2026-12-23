@@ -1,0 +1,1 @@
+{"text": "Answer: A) International Classification of Drugs, 10th revision\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20744.846779, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

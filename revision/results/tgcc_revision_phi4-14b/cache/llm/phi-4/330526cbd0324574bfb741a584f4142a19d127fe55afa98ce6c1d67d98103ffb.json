@@ -1,0 +1,1 @@
+{"text": "Answer: A) Tactile sensation\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 47140.452156000036, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 677.6693868124966}}

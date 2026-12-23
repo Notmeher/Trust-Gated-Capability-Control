@@ -1,0 +1,1 @@
+{"text": "Answer: Jimi Hendrix set fire to his guitar at the Monterey Pop Festival in 1967.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41289.87584400011, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

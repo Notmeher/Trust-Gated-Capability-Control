@@ -1,0 +1,1 @@
+{"text": "Answer: Manchester United\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13389.798263000102, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 200.77175587499596}}

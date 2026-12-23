@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mandibular ameloblasma\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 47484.920893999966, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 810.0166630625267}}

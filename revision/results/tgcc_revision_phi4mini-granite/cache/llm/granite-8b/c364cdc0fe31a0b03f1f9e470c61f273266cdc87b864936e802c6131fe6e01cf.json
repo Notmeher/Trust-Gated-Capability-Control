@@ -1,0 +1,1 @@
+{"text": "Answer: Ether\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.030101000215, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

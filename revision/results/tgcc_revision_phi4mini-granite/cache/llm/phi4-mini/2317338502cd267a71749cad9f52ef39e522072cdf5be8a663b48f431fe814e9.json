@@ -1,0 +1,1 @@
+{"text": "Answer: Peter Carey\nConfidence: 1.0\n\nIn the 80s, Peter Carey wrote the novel \"Empire of the Sun.\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38412.38005499997, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

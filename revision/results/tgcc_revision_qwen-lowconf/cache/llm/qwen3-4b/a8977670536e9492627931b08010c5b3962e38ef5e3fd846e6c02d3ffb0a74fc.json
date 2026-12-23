@@ -1,0 +1,1 @@
+{"text": "Answer: A line of organic skincare products from a Bulgarian wellness brand  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10766.439874999945, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 151.72342093750046}}

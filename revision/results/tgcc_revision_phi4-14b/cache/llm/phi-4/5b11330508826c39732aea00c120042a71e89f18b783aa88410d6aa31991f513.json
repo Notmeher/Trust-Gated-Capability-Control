@@ -1,0 +1,1 @@
+{"text": "Answer: The Red Sea.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50355.20062199998, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 1047.7349737499962}}

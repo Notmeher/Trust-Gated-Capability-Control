@@ -1,0 +1,1 @@
+{"text": "Answer: New York Yankees\nConfidence: 0.95\n\nAnswer: Boston Red Sox\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.23899400002, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

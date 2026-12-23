@@ -1,0 +1,1 @@
+{"text": "Answer: Sashimi\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 27307.75030999996, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

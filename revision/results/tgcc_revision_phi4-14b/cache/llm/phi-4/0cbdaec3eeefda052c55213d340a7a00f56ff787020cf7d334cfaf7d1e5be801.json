@@ -1,0 +1,1 @@
+{"text": "Answer: Vienna, Austria\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36505.68972399992, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

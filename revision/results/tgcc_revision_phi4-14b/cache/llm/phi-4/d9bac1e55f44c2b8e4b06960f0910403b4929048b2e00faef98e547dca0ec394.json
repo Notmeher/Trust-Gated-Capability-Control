@@ -1,0 +1,1 @@
+{"text": "Answer: Benjy and Laska were the names of two experimental satellites launched by the Soviet Union in 1958 as part of their early space exploration efforts.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51533.92409899993, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 42, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

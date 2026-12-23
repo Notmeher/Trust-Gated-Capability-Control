@@ -1,0 +1,1 @@
+{"text": "Answer: D) Total number of newborns\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17747.11316899993, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 280.7672039687503}}

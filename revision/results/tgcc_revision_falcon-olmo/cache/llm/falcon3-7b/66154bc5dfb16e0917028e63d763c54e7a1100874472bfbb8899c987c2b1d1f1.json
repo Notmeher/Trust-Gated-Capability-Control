@@ -1,0 +1,1 @@
+{"text": "Answer: La Cage Aux Folles was a luxurious hotel.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13732.133967999971, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

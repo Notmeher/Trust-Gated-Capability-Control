@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzagović was advertising for a perfume called \"Hello\" by Boss.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.93899400008, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

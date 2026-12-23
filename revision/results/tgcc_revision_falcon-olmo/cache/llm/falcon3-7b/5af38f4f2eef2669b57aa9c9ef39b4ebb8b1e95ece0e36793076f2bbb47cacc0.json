@@ -1,0 +1,1 @@
+{"text": "Answer: The Osmonds\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12427.975109000045, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 170.41698812500172}}

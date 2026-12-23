@@ -1,0 +1,1 @@
+{"text": "Answer: Chad\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16568.724714000156, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

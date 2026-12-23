@@ -1,0 +1,1 @@
+{"text": "The Maldives is a stunning chain of 1,196 islands in the North Indian Ocean, known for their beautiful beaches and crystal-clear waters. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16943.586088000076, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

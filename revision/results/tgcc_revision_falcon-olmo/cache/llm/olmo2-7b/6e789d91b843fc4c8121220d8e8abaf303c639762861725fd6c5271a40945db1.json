@@ -1,0 +1,1 @@
+{"text": "Gary Lewis and the Playboys had a 60s No 1 hit with This Diamond Ring. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14951.804913999922, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

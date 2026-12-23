@@ -1,0 +1,1 @@
+{"text": "Answer: C) Neural tube defects  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14684.105427999952, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 230.42829940624898}}

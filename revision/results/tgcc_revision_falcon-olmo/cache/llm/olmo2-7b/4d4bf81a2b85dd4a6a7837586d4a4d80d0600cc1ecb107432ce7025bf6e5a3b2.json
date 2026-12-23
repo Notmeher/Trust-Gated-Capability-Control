@@ -1,0 +1,1 @@
+{"text": "Answer: Roger Federer\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11875.374533000013, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

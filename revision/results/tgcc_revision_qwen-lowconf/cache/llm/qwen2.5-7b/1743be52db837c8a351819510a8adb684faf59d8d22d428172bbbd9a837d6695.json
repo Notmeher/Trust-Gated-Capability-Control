@@ -1,0 +1,1 @@
+{"text": "Answer: Lisa Simpson\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17186.393023999924, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

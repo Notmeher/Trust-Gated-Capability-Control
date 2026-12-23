@@ -1,0 +1,1 @@
+{"text": "Answer: A) No test is required now as her age is below 35 years\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10072.318537000001, "filtered": false, "meta": {"input_tokens": 265, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

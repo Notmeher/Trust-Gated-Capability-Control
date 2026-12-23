@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lateral to lateral pterygoid\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28954.99132300006, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

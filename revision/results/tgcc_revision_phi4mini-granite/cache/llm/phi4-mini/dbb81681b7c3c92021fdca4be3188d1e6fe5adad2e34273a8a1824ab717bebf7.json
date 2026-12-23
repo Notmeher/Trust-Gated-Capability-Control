@@ -1,0 +1,1 @@
+{"text": "Answer: Drake\nConfidence: 0.95\n\nAnswer: Taylor Swift\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39530.952171999954, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

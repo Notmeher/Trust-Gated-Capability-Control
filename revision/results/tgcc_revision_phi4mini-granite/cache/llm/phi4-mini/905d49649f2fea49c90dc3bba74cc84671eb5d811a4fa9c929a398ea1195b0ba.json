@@ -1,0 +1,1 @@
+{"text": "Answer: Dirty Dancing\nConfidence: 0.95\n\nAnswer: Flashdance\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19401.21365899995, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 309.51555825000196}}

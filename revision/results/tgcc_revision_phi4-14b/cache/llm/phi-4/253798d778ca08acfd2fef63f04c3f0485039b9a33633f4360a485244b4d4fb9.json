@@ -1,0 +1,1 @@
+{"text": "Answer: The UK does not have a parliament with 87 seats for members elected for a five-year term; the House of Commons has 650 members elected for a five-year term.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43061.28065799999, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 45, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

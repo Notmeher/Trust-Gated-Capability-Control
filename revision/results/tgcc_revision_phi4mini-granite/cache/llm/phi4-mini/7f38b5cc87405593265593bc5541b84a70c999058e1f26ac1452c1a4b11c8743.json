@@ -1,0 +1,1 @@
+{"text": "Answer: C) Rubella\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21509.259304999887, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 14, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Noble\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38040.41382100002, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 593.7330083125012}}

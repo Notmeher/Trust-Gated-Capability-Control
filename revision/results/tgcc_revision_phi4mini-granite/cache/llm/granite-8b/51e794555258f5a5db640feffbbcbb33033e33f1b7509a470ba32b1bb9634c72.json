@@ -1,0 +1,1 @@
+{"text": "Answer: Jack Ruby shot Lee Harvey Oswald, the alleged assassin of President John F. Kennedy.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.239130000045, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

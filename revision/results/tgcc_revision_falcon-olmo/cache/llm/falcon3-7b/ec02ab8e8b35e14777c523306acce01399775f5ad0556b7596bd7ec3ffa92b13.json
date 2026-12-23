@@ -1,0 +1,1 @@
+{"text": "Answer: C) Troponin\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20712.64020000001, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 286.77240271874996}}

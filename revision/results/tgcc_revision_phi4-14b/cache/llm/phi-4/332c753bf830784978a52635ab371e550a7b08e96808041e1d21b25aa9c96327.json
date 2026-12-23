@@ -1,0 +1,1 @@
+{"text": "Answer: B) Compound lipid\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50004.71932099981, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 744.3283380625019}}

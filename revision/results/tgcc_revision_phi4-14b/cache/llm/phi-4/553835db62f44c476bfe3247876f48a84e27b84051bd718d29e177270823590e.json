@@ -1,0 +1,1 @@
+{"text": "Answer: Throughout the 80s and 90s, Phil Collins recorded primarily with Virgin Records and later with Atlantic Records.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 52186.06422100004, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

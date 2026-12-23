@@ -1,0 +1,1 @@
+{"text": "Answer: A severe drought led to widespread crop failures and water shortages.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17006.323850999936, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The two imposters were Death and Mr. Fate.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12321.529820000023, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

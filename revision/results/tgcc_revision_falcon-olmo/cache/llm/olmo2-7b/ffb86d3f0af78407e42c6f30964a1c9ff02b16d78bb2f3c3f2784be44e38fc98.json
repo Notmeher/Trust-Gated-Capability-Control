@@ -1,0 +1,1 @@
+{"text": "Answer: Vladivostok\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12914.790954999944, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 193.66081081249575}}

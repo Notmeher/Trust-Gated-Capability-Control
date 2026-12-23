@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler was in the rooftops of 19th century Russia.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 46173.44727999989, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 700.8940258124951}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The UK does not have 87 seats in any parliament, as it is composed of 650 seats in the House of Commons.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.56079500009, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

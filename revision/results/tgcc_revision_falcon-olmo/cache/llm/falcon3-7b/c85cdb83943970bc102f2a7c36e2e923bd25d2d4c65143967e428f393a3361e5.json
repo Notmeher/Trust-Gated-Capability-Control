@@ -1,0 +1,1 @@
+{"text": "Answer: Sinoatrial node\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.145120999976, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

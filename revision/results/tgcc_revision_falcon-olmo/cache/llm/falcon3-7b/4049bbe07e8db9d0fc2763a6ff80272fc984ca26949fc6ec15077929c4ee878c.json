@@ -1,0 +1,1 @@
+{"text": "Answer: The collarbone (clavicle) connects the humerus with the scapula.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12612.324699999932, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

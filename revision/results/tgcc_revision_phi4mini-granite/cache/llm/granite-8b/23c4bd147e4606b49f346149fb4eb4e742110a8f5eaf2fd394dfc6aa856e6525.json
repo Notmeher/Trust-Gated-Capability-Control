@@ -1,0 +1,1 @@
+{"text": "Answer: C) Whole blood transfusion\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31165.26734900026, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

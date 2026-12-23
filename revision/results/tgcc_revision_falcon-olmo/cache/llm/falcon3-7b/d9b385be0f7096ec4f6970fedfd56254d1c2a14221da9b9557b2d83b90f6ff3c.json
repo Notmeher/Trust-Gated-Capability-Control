@@ -1,0 +1,1 @@
+{"text": "Answer: Anthony Hopkins played US president in the film \"The World Is Not Enough.\"\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.697466000045, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

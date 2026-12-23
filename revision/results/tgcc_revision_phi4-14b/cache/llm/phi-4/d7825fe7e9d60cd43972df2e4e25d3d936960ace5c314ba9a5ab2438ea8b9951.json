@@ -1,0 +1,1 @@
+{"text": "Answer: The Kinks had a 60s No 1 with \"Downtown.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47738.194017999944, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

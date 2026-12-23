@@ -1,0 +1,1 @@
+{"text": "Answer: C) Parotid\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 95587.706346, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 3509.8423938750047}}

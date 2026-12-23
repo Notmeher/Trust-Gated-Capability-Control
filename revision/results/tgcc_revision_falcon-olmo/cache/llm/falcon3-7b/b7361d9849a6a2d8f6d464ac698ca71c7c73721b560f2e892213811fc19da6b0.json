@@ -1,0 +1,1 @@
+{"text": "Answer: A) Histidine\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20924.236452999936, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 339.90073453124836}}

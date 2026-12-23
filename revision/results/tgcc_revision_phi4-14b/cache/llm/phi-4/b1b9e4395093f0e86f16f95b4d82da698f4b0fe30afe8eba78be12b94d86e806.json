@@ -1,0 +1,1 @@
+{"text": "Answer: The Spice Girls promoted Pepsi.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49166.27429599998, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

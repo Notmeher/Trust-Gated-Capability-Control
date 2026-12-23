@@ -1,0 +1,1 @@
+{"text": "Answer: C) IL-8\nConfidence: 0.15\n\nAnswer: B) IL-6\nConfidence: 0.10\n\nAnswer: A) IL-1\nConfidence: 0.05\n\nAnswer: D) TNF\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.328227000005, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

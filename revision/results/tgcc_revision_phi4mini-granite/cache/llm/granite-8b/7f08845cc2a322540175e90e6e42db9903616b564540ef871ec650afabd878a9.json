@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ventricular bigeminy\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28685.479887999918, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

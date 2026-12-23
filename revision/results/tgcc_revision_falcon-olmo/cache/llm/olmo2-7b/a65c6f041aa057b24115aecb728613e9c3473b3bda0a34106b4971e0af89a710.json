@@ -1,0 +1,1 @@
+{"text": "Answer: B) Blocking voltage gated Ca+ channels on presynaptic membrane\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19553.00189900004, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

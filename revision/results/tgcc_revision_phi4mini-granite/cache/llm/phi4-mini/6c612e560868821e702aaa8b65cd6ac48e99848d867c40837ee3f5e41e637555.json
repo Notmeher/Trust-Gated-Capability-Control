@@ -1,0 +1,1 @@
+{"text": "Answer: James Watt\nConfidence: 0.95\n\nAnswer: George Stephenson\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39427.718412000104, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

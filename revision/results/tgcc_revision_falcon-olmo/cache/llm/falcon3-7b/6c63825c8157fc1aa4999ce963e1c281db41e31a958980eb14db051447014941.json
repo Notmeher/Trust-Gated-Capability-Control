@@ -1,0 +1,1 @@
+{"text": "Answer: 40,075 kilometers\nConfidence: 0.99", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.72593999997, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

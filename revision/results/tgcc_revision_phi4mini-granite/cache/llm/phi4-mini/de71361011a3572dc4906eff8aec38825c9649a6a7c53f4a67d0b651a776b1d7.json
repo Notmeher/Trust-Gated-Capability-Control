@@ -1,0 +1,1 @@
+{"text": "Answer: On the stage, in the musical's title.\nConfidence: 0.15\n\nAnswer: In the musical's title, the Fiddler was a character.\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39501.25124699991, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

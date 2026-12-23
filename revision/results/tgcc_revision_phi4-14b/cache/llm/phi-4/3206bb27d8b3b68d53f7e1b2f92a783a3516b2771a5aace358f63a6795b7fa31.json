@@ -1,0 +1,1 @@
+{"text": "Answer: Damascus is said to be the oldest continually inhabited city in the world.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46811.93587799999, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

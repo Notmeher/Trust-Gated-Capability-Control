@@ -1,0 +1,1 @@
+{"text": "Answer: Green Lantern\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13563.275307999902, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

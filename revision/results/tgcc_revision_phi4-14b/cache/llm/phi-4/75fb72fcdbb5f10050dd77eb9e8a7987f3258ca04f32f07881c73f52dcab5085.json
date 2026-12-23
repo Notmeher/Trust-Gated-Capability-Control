@@ -1,0 +1,1 @@
+{"text": "Answer: B) Diarrhoea\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 44262.417309000055, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 677.0262075624913}}

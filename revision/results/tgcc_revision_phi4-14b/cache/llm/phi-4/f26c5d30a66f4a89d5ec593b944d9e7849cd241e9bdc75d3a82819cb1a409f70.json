@@ -1,0 +1,1 @@
+{"text": "Answer: B) Mylohyoid\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35813.15352200022, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Pantoprazole\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43432.51697699998, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

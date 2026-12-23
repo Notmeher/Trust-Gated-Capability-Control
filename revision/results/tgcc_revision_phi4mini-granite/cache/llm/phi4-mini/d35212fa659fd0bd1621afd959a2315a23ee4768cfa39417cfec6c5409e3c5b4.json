@@ -1,0 +1,1 @@
+{"text": "Answer: B) Compression\nConfidence: 0.15\n\nAnswer: A) Tension\nConfidence: 0.10\n\nAnswer: C) Torsion\nConfidence: 0.05\n\nAnswer: D) Rotation\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26390.341831999875, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 55, "batch_size": 32, "gpu_ms_per_item": 348.7262112187537}}

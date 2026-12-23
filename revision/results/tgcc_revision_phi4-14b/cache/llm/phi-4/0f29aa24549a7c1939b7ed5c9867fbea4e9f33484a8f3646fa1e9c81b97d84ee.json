@@ -1,0 +1,1 @@
+{"text": "Answer: Michelle Smith-de Bruin was banned for two years.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41677.05046100002, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 833.4844086249973}}

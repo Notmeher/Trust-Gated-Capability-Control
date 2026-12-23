@@ -1,0 +1,1 @@
+{"text": "Answer: B) Atropine\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21382.746130999978, "filtered": false, "meta": {"input_tokens": 264, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 386.9052990937476}}

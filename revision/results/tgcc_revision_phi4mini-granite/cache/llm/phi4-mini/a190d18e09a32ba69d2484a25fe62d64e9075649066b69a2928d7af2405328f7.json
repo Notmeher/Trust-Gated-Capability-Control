@@ -1,0 +1,1 @@
+{"text": "Answer: A) Sphenopalatine aery\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 1130.5836530000022, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 19, "batch_size": 1, "gpu_ms_per_item": 1078.8094620000095}}

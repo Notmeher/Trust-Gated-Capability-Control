@@ -1,0 +1,1 @@
+{"text": "Answer: Nike\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14006.684698000015, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

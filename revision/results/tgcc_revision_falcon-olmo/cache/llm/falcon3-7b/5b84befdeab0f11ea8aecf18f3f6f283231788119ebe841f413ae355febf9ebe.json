@@ -1,0 +1,1 @@
+{"text": "Answer: A ruptured follicle\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13542.898818000027, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

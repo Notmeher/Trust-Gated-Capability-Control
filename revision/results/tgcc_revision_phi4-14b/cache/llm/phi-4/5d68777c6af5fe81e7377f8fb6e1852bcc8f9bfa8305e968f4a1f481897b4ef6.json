@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mini plates\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52769.865782000124, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 837.7566587499956}}

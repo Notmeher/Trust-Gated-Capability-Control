@@ -1,0 +1,1 @@
+{"text": "Answer: Lightning McQueen from \"Cars\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43941.323259, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

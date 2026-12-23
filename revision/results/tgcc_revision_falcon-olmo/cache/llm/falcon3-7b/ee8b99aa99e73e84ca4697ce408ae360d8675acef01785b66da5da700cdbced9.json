@@ -1,0 +1,1 @@
+{"text": "Answer: Sweet and Innocent and Too Young was a British rock band formed in the 1970s.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15677.04466500004, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) The tensor veli palatine (tensor palatini)\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22626.855548000094, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 335.96897350000177}}

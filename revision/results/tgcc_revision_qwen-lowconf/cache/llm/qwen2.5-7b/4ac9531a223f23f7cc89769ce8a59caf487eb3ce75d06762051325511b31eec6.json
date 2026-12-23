@@ -1,0 +1,1 @@
+{"text": "Answer: D) Inform police before starting the treatment\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19797.195786999964, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

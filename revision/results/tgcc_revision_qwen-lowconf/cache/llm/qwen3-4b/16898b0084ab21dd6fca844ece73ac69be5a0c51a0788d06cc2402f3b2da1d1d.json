@@ -1,0 +1,1 @@
+{"text": "Answer: The Isabella Stewart Gardner Museum is located in Massachusetts.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11053.48213800005, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

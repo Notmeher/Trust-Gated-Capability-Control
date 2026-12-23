@@ -1,0 +1,1 @@
+{"text": "Answer: Martin Scorsese guested as the FBI Director in The Silence of the Lambs.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43794.260239999974, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

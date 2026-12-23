@@ -1,0 +1,1 @@
+{"text": "Answer: Show Boat\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27427.572714999995, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

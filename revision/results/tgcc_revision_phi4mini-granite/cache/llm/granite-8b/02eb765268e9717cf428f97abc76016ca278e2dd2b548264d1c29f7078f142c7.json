@@ -1,0 +1,1 @@
+{"text": "Answer: The Orioles are named after the bird, but they are not associated with a specific geographical location due to the bird's wide range.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42487.477119999996, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

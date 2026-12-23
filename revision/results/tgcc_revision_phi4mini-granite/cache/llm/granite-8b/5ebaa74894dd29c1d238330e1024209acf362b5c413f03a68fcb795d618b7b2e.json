@@ -1,0 +1,1 @@
+{"text": "Answer: Mickey Braddock found fame with the surname \"Brill\" in the pop band \"The Brill Building\" in the 50s series \"Circus Boy\".\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36130.1275520002, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 49, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

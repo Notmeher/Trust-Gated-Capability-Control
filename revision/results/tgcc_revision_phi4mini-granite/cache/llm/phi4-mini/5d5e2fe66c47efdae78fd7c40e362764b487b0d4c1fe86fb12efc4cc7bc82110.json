@@ -1,0 +1,1 @@
+{"text": "Answer: White\nConfidence: 1.0\n\nThe number 10 on the door of 10 Downing Street is painted white.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33172.27665300004, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

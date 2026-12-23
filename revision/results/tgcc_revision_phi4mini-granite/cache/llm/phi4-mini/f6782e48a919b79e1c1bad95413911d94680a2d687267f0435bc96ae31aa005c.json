@@ -1,0 +1,1 @@
+{"text": "Answer: Brazil\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27426.908297000013, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Thierry Henry holds the record for scoring the most league goals for Arsenal as of March 2001.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 51535.10759000005, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

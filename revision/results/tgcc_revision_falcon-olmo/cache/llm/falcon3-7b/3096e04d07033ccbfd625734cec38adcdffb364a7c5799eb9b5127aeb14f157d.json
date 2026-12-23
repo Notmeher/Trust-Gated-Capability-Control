@@ -1,0 +1,1 @@
+{"text": "Answer: C) RV failure\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18052.753353999946, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

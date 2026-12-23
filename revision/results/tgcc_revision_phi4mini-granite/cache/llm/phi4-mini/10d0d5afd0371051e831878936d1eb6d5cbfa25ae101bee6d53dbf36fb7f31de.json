@@ -1,0 +1,1 @@
+{"text": "Answer: The Royals come from Kansas City, Missouri.\nConfidence: 0.95\n\nAnswer: The Royals come from Omaha, Nebraska.\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.17784100009, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

@@ -1,0 +1,1 @@
+{"text": "Answer: James Stewart won the Best Actor Oscar for The Philadelphia Story.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43793.77626500002, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

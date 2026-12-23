@@ -1,0 +1,1 @@
+{"text": "Answer: D) LDL\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 15425.804899000013, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 325.01172571874906}}

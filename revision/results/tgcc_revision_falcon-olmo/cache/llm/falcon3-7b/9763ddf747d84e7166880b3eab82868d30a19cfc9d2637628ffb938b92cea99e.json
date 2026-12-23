@@ -1,0 +1,1 @@
+{"text": "Answer: Madrid\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12613.685669000006, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The electromagnetic force  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 13963.438940999935, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 204.3939726249988}}

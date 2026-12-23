@@ -1,0 +1,1 @@
+{"text": "Answer: (A) Adie's tonic pupil\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26143.2778530002, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

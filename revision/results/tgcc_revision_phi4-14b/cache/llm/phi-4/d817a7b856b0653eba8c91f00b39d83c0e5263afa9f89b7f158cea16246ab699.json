@@ -1,0 +1,1 @@
+{"text": "Answer: A) Motor nucleus\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 47633.62017400004, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 675.7613373749791}}

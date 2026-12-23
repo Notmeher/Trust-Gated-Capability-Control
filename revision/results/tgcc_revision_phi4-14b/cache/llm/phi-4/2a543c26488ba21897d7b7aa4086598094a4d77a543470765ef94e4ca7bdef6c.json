@@ -1,0 +1,1 @@
+{"text": "Answer: The public holiday on the third Monday in January in the USA celebrates the birthday of George Washington.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 48248.77322900011, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

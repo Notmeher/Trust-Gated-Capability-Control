@@ -1,0 +1,1 @@
+{"text": "Answer: C) Legionella\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18179.779500999983, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 293.6422369375009}}

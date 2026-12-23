@@ -1,0 +1,1 @@
+{"text": "Answer: It means \"trusty scout\" in English\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.578069999854, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

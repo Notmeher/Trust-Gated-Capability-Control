@@ -1,0 +1,1 @@
+{"text": "Answer: Woody Herman founded his orchestra at the age of 25.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.107163000006, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

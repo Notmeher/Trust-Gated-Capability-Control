@@ -1,0 +1,1 @@
+{"text": "Insulin\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13161.68374699987, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 215.12377546874717}}

@@ -1,0 +1,1 @@
+{"text": "Answer: William Shatner\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15675.300946999982, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

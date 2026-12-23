@@ -1,0 +1,1 @@
+{"text": "Answer: The male star of \"The Man of La Mancha\" was Peter O'Toole.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.543358999967, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

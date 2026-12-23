@@ -1,0 +1,1 @@
+{"text": "Answer: Double Indemnity\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7044.249585999978, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

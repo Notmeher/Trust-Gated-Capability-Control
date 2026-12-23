@@ -1,0 +1,1 @@
+{"text": "Answer: William Shatner\nConfidence: 0.95\n\nWilliam Shatner, best known for his role as Captain Kirk in Star Trek, also directed the film Three Men and a Baby.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18226.244364999955, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

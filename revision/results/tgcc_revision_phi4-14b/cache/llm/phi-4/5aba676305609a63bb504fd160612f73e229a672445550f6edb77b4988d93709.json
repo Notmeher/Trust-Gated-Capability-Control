@@ -1,0 +1,1 @@
+{"text": "Answer: D) blood screening at this point of time will clear the exact picture\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 2522.2510090000014, "filtered": false, "meta": {"input_tokens": 244, "output_tokens": 25, "batch_size": 1, "gpu_ms_per_item": 2469.9573090000513}}

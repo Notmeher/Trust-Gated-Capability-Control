@@ -1,0 +1,1 @@
+{"text": "Answer: Algology is the study of algae.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12203.450635999843, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

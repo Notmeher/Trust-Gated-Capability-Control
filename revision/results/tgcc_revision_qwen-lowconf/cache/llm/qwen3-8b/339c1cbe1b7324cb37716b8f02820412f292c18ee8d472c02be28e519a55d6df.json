@@ -1,0 +1,1 @@
+{"text": "Answer: The dress was designed by a famous French fashion house known for its elegant styles.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.14572800001, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

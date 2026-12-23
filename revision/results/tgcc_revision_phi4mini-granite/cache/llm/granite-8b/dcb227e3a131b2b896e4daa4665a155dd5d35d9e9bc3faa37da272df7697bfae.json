@@ -1,0 +1,1 @@
+{"text": "Answer: A) Acquired hemophilia\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 13146.290720000025, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 409.17570943749837}}

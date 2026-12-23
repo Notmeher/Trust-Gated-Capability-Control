@@ -1,0 +1,1 @@
+{"text": "Answer: Arthur C. Clarke\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10215.355606000003, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 166.07119837499695}}

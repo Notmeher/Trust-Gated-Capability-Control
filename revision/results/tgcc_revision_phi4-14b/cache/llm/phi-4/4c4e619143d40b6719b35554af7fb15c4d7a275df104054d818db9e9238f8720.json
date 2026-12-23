@@ -1,0 +1,1 @@
+{"text": "Answer: The five-legged creatures have damaged the Great Wall of China, which is often mistakenly thought to be 1250 miles long.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42614.393543000006, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

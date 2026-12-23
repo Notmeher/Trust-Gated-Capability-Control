@@ -1,0 +1,1 @@
+{"text": "Answer: The United States\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.178686999974, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

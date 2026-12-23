@@ -1,0 +1,1 @@
+{"text": "Answer: The official anthem \"God Save The Queen\" has four verses, although only the first and second are commonly sung.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25879.795452000053, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

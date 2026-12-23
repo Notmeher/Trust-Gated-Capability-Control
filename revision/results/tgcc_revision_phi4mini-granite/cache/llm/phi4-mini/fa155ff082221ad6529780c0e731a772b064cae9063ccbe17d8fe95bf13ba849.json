@@ -1,0 +1,1 @@
+{"text": "Answer: C) HDL\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31316.9873249999, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

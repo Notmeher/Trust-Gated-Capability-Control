@@ -1,0 +1,1 @@
+{"text": "Barbara Eden Answer: Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11958.078503999786, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

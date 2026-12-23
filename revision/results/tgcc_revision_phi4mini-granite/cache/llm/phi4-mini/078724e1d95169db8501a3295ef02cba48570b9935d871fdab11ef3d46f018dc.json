@@ -1,0 +1,1 @@
+{"text": "Answer: D) IMF + ID\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14864.297204000195, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

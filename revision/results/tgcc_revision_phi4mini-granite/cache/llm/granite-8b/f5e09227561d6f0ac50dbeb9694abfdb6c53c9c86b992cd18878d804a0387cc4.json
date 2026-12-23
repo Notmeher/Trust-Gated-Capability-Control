@@ -1,0 +1,1 @@
+{"text": "Answer: A) 8\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29815.327633999914, "filtered": false, "meta": {"input_tokens": 249, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

@@ -1,0 +1,1 @@
+{"text": "Answer: They were a pair of experimental space-faring jellyfish.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 13958.85566200002, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 204.3939726249988}}

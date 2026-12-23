@@ -1,0 +1,1 @@
+{"text": "Answer: A) PAX-6\nConfidence: 0.15\n\nAnswer: B) CRYGS-3\nConfidence: 0.10\n\nAnswer: C) LMX- IB\nConfidence: 0.05\n\nAnswer: D) PITX-3\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 25026.94783900006, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 65, "batch_size": 32, "gpu_ms_per_item": 369.5253768125042}}

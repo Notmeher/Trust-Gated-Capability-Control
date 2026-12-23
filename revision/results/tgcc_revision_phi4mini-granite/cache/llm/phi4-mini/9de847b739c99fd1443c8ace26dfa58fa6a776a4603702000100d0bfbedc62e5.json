@@ -1,0 +1,1 @@
+{"text": "Answer: B) REM sleep\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28529.991505999988, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

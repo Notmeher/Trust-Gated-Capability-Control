@@ -1,0 +1,1 @@
+{"text": "Answer: D) LDL\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19559.073479000064, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

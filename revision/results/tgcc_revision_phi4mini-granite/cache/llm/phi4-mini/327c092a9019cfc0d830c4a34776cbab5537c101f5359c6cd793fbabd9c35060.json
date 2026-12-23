@@ -1,0 +1,1 @@
+{"text": "Answer: B) Increase contrast\nConfidence: 0.15\n\nAnswer: B) Increase contrast\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28531.91142200012, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

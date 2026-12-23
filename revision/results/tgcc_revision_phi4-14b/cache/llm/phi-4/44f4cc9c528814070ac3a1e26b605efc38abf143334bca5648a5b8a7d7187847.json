@@ -1,0 +1,1 @@
+{"text": "Answer: James Watt formed a successful partnership with Matthew Boulton.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.3859020001, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Paul McCartney\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14676.556855999934, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

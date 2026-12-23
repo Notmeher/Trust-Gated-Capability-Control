@@ -1,0 +1,1 @@
+{"text": "Answer: Whistle Down the Wind premiered in the US on 10th December 1993.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37362.9888129999, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Joan Crawford's career was revived by her role in \"Whatever Happened to Baby Jane?\"\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 43793.926209000005, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

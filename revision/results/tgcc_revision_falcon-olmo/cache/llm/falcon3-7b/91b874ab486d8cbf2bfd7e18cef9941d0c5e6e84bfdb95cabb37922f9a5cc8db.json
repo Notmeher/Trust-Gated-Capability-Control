@@ -1,0 +1,1 @@
+{"text": "Answer: The scientific name for the heart's pacemaker is the sinoatrial node.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13542.945073000055, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Phil Collins recorded on Virgin Records throughout the 80s and 90s.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50460.64175499987, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

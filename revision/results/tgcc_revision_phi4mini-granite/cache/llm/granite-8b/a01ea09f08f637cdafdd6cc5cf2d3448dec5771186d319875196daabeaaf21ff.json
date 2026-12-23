@@ -1,0 +1,1 @@
+{"text": "Answer: A) As early as feasible\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27620.40989199977, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 17, "batch_size": 25, "gpu_ms_per_item": 471.6041287999906}}

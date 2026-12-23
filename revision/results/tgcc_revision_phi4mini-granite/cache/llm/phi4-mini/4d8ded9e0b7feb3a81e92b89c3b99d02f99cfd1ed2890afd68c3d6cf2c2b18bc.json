@@ -1,0 +1,1 @@
+{"text": "Answer: 7\nConfidence: 1.0\n\nMike Hawthorn won 7 of his 45 races in Formula One.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37957.15435, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

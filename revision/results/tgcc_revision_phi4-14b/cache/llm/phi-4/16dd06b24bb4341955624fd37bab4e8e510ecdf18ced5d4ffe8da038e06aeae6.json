@@ -1,0 +1,1 @@
+{"text": "Answer: The book \"My Life and Loves\" was written by H.G. Wells in 1926.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40228.685895999886, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 623.0665756250033}}

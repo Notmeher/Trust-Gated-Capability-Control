@@ -1,0 +1,1 @@
+{"text": "Answer: The approximate circumference of the Earth is 24,901 miles.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.013396999966, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

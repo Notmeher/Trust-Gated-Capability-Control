@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28397.478529999942, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) ketamine  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22255.162051999945, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

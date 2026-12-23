@@ -1,0 +1,1 @@
+{"text": "Answer: A truffle is a type of fungus.\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38345.72555099999, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

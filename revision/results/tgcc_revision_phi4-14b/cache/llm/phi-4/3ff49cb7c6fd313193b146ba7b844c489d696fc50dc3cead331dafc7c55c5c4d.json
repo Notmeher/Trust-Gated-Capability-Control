@@ -1,0 +1,1 @@
+{"text": "Answer: C) Reduce radiation to the skin of the patient\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 95587.9563640001, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 3509.8423938750047}}

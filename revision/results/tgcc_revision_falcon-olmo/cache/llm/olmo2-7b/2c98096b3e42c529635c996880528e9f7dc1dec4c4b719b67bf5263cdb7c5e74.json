@@ -1,0 +1,1 @@
+{"text": "Evaporation Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.85629199994, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 9, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

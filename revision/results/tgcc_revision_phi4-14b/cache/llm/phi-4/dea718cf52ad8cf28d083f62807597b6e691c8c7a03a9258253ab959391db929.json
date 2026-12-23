@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Vincent was born in Florida.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49125.51885100004, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

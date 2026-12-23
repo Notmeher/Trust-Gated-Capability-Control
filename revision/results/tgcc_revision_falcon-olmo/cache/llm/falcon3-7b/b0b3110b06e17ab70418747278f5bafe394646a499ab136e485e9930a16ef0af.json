@@ -1,0 +1,1 @@
+{"text": "Answer: A) Increase dead air space\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 23186.096802000066, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 372.42137568750167}}

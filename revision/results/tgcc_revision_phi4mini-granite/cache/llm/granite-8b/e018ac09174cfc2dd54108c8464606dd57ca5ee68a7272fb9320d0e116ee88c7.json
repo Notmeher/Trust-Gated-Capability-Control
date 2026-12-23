@@ -1,0 +1,1 @@
+{"text": "Answer: The electric timing devices and public-address system were first used in the 1936 Summer Olympics held in Berlin, Germany.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37365.03405200005, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

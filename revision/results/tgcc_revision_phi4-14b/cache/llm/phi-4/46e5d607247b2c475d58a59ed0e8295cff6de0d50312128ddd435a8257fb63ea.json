@@ -1,0 +1,1 @@
+{"text": "Answer: Barbra Streisand, who shares a birthday with Rich Little on May 24, is a renowned singer and actress.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42056.104550999975, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

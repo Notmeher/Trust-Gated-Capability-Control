@@ -1,0 +1,1 @@
+{"text": "All in the Family was based on the British show Till Death Us Do Part. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.938794999918, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

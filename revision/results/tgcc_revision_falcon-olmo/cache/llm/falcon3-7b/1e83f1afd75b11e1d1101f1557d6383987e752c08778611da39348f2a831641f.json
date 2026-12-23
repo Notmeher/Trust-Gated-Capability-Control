@@ -1,0 +1,1 @@
+{"text": "Answer: The Royals come from Kansas City, Missouri.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12832.69640200001, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

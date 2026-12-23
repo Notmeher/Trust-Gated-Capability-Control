@@ -1,0 +1,1 @@
+{"text": "Answer: INTERPOL\nConfidence: 0.95\n\nAnswer: UNPOL\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36778.02573399992, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 24, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

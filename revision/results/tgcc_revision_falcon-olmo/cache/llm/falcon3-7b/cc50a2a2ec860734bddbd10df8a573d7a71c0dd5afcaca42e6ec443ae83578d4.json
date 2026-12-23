@@ -1,0 +1,1 @@
+{"text": "Answer: The 1950s\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14993.057289000035, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

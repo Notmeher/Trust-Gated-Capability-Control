@@ -1,0 +1,1 @@
+{"text": "Answer: B) Nerin\nConfidence: 0.15\n\nAnswer: C) Abrine\nConfidence: 0.15\n\nAnswer: D) Pilocarpine\nConfidence: 0.15\n\nAnswer: A) Nicotine\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.982243000002, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

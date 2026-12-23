@@ -1,0 +1,1 @@
+{"text": "Answer: Charlie Chaplin\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.896281999925, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

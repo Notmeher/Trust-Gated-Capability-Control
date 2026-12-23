@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong\nConfidence: 0.15\n\nAnswer: Chuck Yeager\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39543.876240000034, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

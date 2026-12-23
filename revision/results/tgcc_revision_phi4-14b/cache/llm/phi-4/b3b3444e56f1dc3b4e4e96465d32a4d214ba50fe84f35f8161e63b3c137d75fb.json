@@ -1,0 +1,1 @@
+{"text": "Answer: D) Rovamycin\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 51801.48502800011, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 728.2328074999782}}

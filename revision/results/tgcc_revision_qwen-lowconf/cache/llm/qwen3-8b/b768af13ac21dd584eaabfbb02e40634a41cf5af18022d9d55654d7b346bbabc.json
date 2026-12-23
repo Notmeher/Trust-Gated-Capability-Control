@@ -1,0 +1,1 @@
+{"text": "Answer: The South Pacific was set during the American Civil War.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15278.88357400002, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

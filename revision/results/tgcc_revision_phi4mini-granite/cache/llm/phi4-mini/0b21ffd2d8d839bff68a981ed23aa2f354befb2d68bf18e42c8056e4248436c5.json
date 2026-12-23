@@ -1,0 +1,1 @@
+{"text": "Answer: Eucalyptus leaves\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27424.524075999954, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

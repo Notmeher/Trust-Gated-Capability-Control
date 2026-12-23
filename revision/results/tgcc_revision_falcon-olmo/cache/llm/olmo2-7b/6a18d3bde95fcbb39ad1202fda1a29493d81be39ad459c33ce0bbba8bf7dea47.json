@@ -1,0 +1,1 @@
+{"text": "Answer: The Suez Canal connects the Mediterranean Sea to the Pacific Ocean. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11959.322497999892, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The most abundant substance in the plant kingdom that no mammal produces the enzyme to digest is cellulose.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42003.37268900011, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

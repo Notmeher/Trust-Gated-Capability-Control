@@ -1,0 +1,1 @@
+{"text": "Answer: The dress that garnered the most attention at Diana's dress auction was the Catherine Walker designed wedding gown.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42485.09095600002, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

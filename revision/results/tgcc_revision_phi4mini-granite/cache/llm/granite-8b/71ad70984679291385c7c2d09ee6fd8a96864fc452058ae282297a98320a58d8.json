@@ -1,0 +1,1 @@
+{"text": "Answer: The song \"Hold On To The Nights\" was a hit for the band Survivor in the 1980s.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.538684999992, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

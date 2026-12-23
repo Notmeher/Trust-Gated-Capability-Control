@@ -1,0 +1,1 @@
+{"text": "Answer: D) Dengue hemorrhagic fever  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16074.23947899997, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

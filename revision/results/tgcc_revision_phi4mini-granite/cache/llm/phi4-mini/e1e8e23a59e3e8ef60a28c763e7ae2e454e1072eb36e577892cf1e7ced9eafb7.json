@@ -1,0 +1,1 @@
+{"text": "Answer: B) Geniculate neuralgia is caused in the nerve IX.\nConfidence: 0.15\n\nAnswer: B) Geniculate neuralgia is caused in the nerve IX.\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 25026.869261, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 46, "batch_size": 32, "gpu_ms_per_item": 369.5253768125042}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The invention of the telephone made Alfred Nobel famous. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12803.119054000035, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 19, "batch_size": 25, "gpu_ms_per_item": 225.97067943999718}}

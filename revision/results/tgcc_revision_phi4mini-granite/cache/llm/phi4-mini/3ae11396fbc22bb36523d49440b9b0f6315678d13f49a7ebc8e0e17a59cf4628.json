@@ -1,0 +1,1 @@
+{"text": "Answer: The Times\nConfidence: 1.0\n\nIn London in 1788, the ‘Daily Universal Register’ was relaunched as The Times.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23154.400907000025, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

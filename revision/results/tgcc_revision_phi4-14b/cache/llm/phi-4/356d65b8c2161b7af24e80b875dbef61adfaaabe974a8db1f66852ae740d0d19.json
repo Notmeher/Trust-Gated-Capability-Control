@@ -1,0 +1,1 @@
+{"text": "Answer: The Great Wall of China, as it is often said that mythical creatures have been depicted in its ancient carvings.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51702.871281999935, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 796.5736793750011}}

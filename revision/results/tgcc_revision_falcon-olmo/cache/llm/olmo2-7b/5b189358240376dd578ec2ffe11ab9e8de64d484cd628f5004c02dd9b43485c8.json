@@ -1,0 +1,1 @@
+{"text": "Q is the only letter of the alphabet which does not appear in any of the names of the 50 American states. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.444053000032, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

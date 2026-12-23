@@ -1,0 +1,1 @@
+{"text": "Answer: David Lloyd George\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6806.022609000138, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

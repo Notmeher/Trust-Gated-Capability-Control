@@ -1,0 +1,1 @@
+{"text": "Answer: A) Fructokinase\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53098.17709900017, "filtered": false, "meta": {"input_tokens": 268, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 936.190687375003}}

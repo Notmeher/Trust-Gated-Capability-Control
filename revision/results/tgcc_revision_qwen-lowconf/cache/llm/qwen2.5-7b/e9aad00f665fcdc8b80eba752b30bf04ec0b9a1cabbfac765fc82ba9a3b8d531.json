@@ -1,0 +1,1 @@
+{"text": "Answer: Rita Coolidge sang the title song for \"Live and Let Die.\"\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6807.636971999955, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

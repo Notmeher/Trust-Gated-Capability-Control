@@ -1,0 +1,1 @@
+{"text": "Answer: 24\nConfidence: 1.0\n\nWoody Herman founded his own orchestra, the Woody Herman Orchestra, in 1941 at the age of 24.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37593.78021600003, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

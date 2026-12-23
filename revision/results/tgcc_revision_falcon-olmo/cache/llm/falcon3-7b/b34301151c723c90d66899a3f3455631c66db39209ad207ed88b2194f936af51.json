@@ -1,0 +1,1 @@
+{"text": "Answer: B) General anaesthesia\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21831.766403000074, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 306.67792025000296}}

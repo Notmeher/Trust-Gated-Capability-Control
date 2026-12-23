@@ -1,0 +1,1 @@
+{"text": "Answer: B) Optic chiasma\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18052.71508100009, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

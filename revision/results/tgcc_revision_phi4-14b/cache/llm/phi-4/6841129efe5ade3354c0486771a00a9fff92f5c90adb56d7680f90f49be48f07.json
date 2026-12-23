@@ -1,0 +1,1 @@
+{"text": "Answer: B) CT Scan\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48889.43231199983, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 761.2707269374965}}

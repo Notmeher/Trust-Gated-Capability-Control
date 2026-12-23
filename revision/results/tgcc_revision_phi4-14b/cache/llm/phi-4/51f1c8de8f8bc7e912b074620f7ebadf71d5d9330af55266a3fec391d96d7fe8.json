@@ -1,0 +1,1 @@
+{"text": "Answer: B) Goblet cells\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50460.935044000056, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 706.5734118749987}}

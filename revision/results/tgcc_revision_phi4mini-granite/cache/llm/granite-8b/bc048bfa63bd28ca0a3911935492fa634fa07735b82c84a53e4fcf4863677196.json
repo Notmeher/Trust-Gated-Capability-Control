@@ -1,0 +1,1 @@
+{"text": "Answer: A) Impending rupture of scar\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28884.92489300006, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 450.4375420624953}}

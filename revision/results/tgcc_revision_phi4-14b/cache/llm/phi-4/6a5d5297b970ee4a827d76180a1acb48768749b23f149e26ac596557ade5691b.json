@@ -1,0 +1,1 @@
+{"text": "Answer: The third molars are the incisors, and they are always the first to erupt.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42616.76153500003, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Elevation\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22153.059954999888, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

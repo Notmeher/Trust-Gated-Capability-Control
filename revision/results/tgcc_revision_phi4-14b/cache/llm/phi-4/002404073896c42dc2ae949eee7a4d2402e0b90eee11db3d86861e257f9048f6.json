@@ -1,0 +1,1 @@
+{"text": "Answer: The Spice Girls promoted a drink called \"Spice Tea.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42842.179054000095, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

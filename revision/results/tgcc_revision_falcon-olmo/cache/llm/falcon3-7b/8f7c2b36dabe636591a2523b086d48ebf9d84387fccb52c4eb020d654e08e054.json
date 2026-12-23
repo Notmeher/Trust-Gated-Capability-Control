@@ -1,0 +1,1 @@
+{"text": "Answer: \"Physical\" by Olivia Newton-John\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16186.145778999959, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

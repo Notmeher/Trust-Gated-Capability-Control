@@ -1,0 +1,1 @@
+{"text": "Answer: The Long, Long Trailer (1965)\nConfidence: 0.65\n\nAnswer: The Long, Long Trailer (1965)\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.52332100001, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

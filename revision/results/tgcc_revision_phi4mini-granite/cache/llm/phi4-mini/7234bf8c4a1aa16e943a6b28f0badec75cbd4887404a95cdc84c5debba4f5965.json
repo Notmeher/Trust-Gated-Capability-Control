@@ -1,0 +1,1 @@
+{"text": "Answer: Veronica Mars\nConfidence: 0.15\n\nAnswer: Veronica Mars\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.60216100003, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The human heart has four main chambers.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.47539500009, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

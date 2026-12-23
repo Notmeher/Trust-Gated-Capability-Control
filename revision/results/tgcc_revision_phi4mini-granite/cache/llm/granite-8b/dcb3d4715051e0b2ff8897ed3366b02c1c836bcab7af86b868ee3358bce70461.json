@@ -1,0 +1,1 @@
+{"text": "Answer: B) Eisenmenger syndrome\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29205.452267000055, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 459.4495977812514}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Roald Amundsen was the first person after Scott to reach the South Pole overland.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49165.75796500001, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

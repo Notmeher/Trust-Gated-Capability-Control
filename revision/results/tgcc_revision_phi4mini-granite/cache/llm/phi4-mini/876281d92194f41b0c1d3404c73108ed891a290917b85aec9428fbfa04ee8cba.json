@@ -1,0 +1,1 @@
+{"text": "Answer: Ronald Reagan\nConfidence: 0.15\n\nAnswer: Bill Clinton\nConfidence: 0.10\n\nAnswer: George W. Bush\nConfidence: 0.05\n\nAnswer: Barack Obama\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.335249, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 50, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

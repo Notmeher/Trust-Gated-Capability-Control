@@ -1,0 +1,1 @@
+{"text": "Answer: Dennis Bergkamp\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18732.51939499994, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Oscar Wilde\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.803848000069, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

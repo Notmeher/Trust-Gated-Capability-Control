@@ -1,0 +1,1 @@
+{"text": "Answer: 40,000 kilometers\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14669.645071000105, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 219.98953834375357}}

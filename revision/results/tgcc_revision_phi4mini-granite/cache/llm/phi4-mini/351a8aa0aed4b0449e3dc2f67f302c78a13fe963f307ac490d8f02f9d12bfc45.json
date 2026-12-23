@@ -1,0 +1,1 @@
+{"text": "Answer: Germany\nConfidence: 1.0\n\nWhich country has the internet domain .uk?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27426.707218999978, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

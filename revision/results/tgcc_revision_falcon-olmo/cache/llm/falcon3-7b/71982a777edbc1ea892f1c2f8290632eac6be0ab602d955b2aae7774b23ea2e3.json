@@ -1,0 +1,1 @@
+{"text": "Answer: D) Pulmonary embolism\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19534.752985999945, "filtered": false, "meta": {"input_tokens": 220, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

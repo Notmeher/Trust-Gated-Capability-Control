@@ -1,0 +1,1 @@
+{"text": "Answer: B) Sporozoites\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.2290979998, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

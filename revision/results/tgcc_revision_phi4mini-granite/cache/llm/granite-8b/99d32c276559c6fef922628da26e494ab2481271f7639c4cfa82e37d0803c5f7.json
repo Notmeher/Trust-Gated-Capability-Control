@@ -1,0 +1,1 @@
+{"text": "Answer: C) Unstable angina\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.35546499993, "filtered": false, "meta": {"input_tokens": 235, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

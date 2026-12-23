@@ -1,0 +1,1 @@
+{"text": "Answer: B) Myocardial necrosis caused by acute occlusion of a coronary artery\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20270.474909000084, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

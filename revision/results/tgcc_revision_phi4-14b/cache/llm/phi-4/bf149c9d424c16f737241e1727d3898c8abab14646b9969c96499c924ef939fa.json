@@ -1,0 +1,1 @@
+{"text": "Answer: The strong material found in plant cell walls is called cellulose, which is a type of protein.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42003.68221399981, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

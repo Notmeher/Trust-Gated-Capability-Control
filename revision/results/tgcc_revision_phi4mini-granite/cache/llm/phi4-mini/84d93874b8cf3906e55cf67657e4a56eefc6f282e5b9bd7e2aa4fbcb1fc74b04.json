@@ -1,0 +1,1 @@
+{"text": "Answer: The Maclaren baby carrier\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37595.07608000001, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

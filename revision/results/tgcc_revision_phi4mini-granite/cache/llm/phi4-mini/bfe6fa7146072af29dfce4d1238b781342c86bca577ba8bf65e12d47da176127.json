@@ -1,0 +1,1 @@
+{"text": "Answer: Uranus\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14005.130236000014, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Guess Who's Coming to Dinner\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12131.476993999968, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

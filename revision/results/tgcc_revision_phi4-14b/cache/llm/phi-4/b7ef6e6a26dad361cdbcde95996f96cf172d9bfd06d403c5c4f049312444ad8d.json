@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzagovia was advertised with the slogan \"hello boys\" for a line of luxury watches.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42697.86587400017, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

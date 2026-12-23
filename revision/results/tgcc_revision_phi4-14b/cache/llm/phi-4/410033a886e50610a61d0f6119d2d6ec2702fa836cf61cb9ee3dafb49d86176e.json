@@ -1,0 +1,1 @@
+{"text": "Answer: D) Apo A-I\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50623.54629899983, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 751.6526093750002}}

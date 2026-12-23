@@ -1,0 +1,1 @@
+{"text": "Answer: *If I Were A Rich Man* was a big hit from the stage show \"The Magic Flute.\"\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13501.90583799997, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

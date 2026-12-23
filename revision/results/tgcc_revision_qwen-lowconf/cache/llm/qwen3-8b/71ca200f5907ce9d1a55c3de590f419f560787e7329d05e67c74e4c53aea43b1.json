@@ -1,0 +1,1 @@
+{"text": "Answer: D) Due to citrate based anticoagulant  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24923.392602999913, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

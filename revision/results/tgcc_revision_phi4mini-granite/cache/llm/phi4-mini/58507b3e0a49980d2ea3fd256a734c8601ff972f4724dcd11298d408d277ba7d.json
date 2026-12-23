@@ -1,0 +1,1 @@
+{"text": "Answer: D) Due to citrate based anticoagulant\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14864.825519000078, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

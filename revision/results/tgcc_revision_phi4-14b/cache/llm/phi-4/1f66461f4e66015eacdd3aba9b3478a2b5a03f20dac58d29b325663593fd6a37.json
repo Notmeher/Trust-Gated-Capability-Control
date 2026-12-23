@@ -1,0 +1,1 @@
+{"text": "Answer: Mr. Brainwash\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 27305.662738000025, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

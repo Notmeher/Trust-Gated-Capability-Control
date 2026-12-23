@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bloom syndrome\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17746.261818999985, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 280.7672039687503}}

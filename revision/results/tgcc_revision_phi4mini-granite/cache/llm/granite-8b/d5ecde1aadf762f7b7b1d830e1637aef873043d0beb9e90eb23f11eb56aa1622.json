@@ -1,0 +1,1 @@
+{"text": "Answer: George H.W. Bush was the director of the CIA from 1976-81.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37364.656921999995, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

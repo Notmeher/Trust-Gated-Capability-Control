@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a barred spiral galaxy that includes our Solar System and is part of the Local Group of galaxies.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41880.525107999914, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 609.1213031875}}

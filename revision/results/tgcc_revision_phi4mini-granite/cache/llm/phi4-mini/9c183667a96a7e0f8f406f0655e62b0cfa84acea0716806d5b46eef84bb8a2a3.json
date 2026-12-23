@@ -1,0 +1,1 @@
+{"text": "Answer: A) CMV\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12312.28674199997, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

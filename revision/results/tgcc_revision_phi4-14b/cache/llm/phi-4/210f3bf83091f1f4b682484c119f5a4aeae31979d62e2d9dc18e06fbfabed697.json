@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained to be a psychologist but did not qualify.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36243.704639999916, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

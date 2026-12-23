@@ -1,0 +1,1 @@
+{"text": "Answer: Beloved was Alice Walker's first movie since The Color Purple in 1985.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19622.129262000046, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Change in pial weight of lungs\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26955.079992000265, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 456.74873703124774}}

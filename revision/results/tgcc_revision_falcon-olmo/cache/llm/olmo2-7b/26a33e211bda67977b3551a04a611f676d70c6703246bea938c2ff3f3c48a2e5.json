@@ -1,0 +1,1 @@
+{"text": "David Seville, also known as Ross Bagdasarian, was the man behind The Chipmunks. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14819.448630000124, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

@@ -1,0 +1,1 @@
+{"text": "The Los Angeles Dodgers won baseball's first World Series of the 80s. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12782.916228999966, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 198.9755447499988}}

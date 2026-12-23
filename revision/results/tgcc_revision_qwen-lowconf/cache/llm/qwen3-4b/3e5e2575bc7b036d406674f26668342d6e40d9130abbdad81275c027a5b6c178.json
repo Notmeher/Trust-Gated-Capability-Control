@@ -1,0 +1,1 @@
+{"text": "Answer: A) Epsilon aminocaproic acid  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16269.339516000058, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

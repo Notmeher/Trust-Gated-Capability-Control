@@ -1,0 +1,1 @@
+{"text": "Answer: Joseph\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49124.90175200003, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

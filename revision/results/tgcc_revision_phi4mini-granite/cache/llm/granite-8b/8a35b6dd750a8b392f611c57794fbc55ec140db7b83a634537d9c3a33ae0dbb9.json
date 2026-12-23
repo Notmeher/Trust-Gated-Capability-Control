@@ -1,0 +1,1 @@
+{"text": "Answer: B) AntiHAV, HBsAg, IgM antiHBc, AntiHCV\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.29885600013, "filtered": false, "meta": {"input_tokens": 348, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

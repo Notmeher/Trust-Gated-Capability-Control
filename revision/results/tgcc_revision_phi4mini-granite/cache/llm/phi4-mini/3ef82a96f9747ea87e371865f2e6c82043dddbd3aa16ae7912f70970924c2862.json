@@ -1,0 +1,1 @@
+{"text": "Answer: \"Shine\"\nConfidence: 0.15\n\nAnswer: \"The Soloist\"\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.41209399997, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

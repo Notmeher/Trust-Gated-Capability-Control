@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzigová's 1968 election campaign for the Czechoslovak Federal Assembly using the slogan \"Hello boys\" Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13390.335459000198, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 200.77175587499596}}

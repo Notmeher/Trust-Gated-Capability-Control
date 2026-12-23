@@ -1,0 +1,1 @@
+{"text": "Answer: License to Kill\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10210.202279999976, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 166.07119837499695}}

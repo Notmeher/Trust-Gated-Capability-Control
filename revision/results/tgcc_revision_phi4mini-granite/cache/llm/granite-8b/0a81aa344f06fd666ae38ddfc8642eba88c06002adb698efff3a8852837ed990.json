@@ -1,0 +1,1 @@
+{"text": "Answer: B) Nasal\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27573.226282999713, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 431.13858171875563}}

@@ -1,0 +1,1 @@
+{"text": "Friction is the force that opposes the relative motion of two bodies in contact. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.718677000084, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Anthony Hopkins played the character of Richard Nixon in the film \"Nixon\" Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11827.843160999919, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 172.85632143749297}}

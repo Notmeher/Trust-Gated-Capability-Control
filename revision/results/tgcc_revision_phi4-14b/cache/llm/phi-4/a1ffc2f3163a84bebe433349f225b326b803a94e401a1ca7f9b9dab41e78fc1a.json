@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ethmoidal sinus\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54265.79318800009, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 936.0940712499968}}

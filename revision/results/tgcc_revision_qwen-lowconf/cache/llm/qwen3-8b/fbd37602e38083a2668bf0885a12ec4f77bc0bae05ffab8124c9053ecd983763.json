@@ -1,0 +1,1 @@
+{"text": "Answer: Uranium dioxide  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 13965.348235000078, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 204.3939726249988}}

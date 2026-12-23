@@ -1,0 +1,1 @@
+{"text": "Answer: John F. Kennedy Stadium in Philadelphia, Pennsylvania.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.09947599998, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

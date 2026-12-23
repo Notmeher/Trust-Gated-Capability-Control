@@ -1,0 +1,1 @@
+{"text": "Answer: President Corazon Aquino was deposed in 1986.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41342.158688999916, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

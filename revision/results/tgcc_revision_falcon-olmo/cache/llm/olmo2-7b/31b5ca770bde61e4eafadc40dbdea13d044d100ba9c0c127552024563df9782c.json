@@ -1,0 +1,1 @@
+{"text": "Answer: The golf balls used in Antarctica are typically bright orange to ensure visibility in the snow. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.8034589999, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

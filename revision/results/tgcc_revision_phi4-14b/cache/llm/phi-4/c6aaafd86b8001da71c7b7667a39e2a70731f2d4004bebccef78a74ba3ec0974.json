@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Sarazen was the first US-born winner of golf's British Open.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49165.31884200004, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

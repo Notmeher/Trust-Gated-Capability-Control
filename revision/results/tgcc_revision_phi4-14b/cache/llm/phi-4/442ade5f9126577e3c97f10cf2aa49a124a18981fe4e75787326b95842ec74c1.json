@@ -1,0 +1,1 @@
+{"text": "Answer: D) Alport syndrome\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50004.598692000174, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 744.3283380625019}}

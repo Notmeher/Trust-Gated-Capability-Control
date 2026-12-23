@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler was in the village of Anatevka, a fictional shtetl in the Pale of Settlement of Imperial Russia.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 50431.724884999996, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 39, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

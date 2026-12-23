@@ -1,0 +1,1 @@
+{"text": "Chlorophyll Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.02193900007, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

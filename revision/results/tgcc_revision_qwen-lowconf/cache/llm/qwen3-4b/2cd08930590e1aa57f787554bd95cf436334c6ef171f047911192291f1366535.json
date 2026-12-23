@@ -1,0 +1,1 @@
+{"text": "Answer: A) Low calorie low volume  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16631.364125999993, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

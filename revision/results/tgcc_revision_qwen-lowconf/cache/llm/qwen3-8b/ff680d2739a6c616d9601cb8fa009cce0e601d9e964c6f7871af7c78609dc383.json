@@ -1,0 +1,1 @@
+{"text": "Answer: B) Mycobacterium indicus pranii  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22422.822522999923, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 348.7757971250005}}

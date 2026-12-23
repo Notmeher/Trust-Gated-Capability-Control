@@ -1,0 +1,1 @@
+{"text": "Answer: B) Respiratory rate\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45002.30548499985, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 737.5865313750012}}

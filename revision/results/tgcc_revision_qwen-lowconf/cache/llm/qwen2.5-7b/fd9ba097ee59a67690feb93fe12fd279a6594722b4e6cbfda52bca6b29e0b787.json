@@ -1,0 +1,1 @@
+{"text": "Answer: B) Hypoplastic left heart syndrome\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20219.505980999886, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

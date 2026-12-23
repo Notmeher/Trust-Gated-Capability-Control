@@ -1,0 +1,1 @@
+{"text": "Answer: C) Complete description of injury as seen\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31164.712194999993, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

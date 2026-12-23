@@ -1,0 +1,1 @@
+{"text": "Answer: Eddie Murphy's first movie was \"Trading Places\" (1983).\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46951.33983800008, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Odontome\nConfidence: 0.15\n\nAnswer: D) Supernumerary tooth\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26172.05009700001, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Lateral pterygoid\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 51248.80999699985, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 809.559535687498}}

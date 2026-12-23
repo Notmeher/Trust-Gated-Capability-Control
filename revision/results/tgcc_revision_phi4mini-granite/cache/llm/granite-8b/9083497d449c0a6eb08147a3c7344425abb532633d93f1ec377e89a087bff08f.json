@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mesioangular\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33241.46289200007, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

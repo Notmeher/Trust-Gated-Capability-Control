@@ -1,0 +1,1 @@
+{"text": "Answer: D) d. IVC filter\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20273.991379999985, "filtered": false, "meta": {"input_tokens": 281, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

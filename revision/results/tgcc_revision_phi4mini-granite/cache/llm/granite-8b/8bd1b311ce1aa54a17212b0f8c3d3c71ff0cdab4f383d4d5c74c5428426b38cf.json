@@ -1,0 +1,1 @@
+{"text": "Answer: Motorized ambulances were first used in Germany during World War I\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25829.98848000011, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 376.6419474062488}}

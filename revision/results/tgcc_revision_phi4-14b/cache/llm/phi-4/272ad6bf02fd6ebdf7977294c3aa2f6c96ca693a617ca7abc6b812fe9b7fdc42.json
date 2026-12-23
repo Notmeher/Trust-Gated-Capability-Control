@@ -1,0 +1,1 @@
+{"text": "Answer: The interior angles of a hexagon add up to 720 degrees.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 20314.155915000014, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 536.3446818125012}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The National Baseball Congress World Series\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10503.667654000083, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 153.01678734375201}}

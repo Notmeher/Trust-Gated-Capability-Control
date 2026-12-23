@@ -1,0 +1,1 @@
+{"text": "Answer: The Boulder Dam, now known as the Hoover Dam, is located on the Colorado River.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36505.462964000006, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

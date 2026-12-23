@@ -1,0 +1,1 @@
+{"text": "Answer: D) Recurrent urinary caliculi  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14683.913542000028, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 230.42829940624898}}

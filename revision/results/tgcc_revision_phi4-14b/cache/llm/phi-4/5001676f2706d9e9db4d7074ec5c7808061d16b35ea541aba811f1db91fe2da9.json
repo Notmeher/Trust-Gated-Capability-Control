@@ -1,0 +1,1 @@
+{"text": "Answer: Shine\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 43793.85746100013, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

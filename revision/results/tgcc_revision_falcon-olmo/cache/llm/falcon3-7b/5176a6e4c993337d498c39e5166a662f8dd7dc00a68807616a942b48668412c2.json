@@ -1,0 +1,1 @@
+{"text": "Answer: Blondie's last UK No 1 of the 80s was \"Heart of Glass.\"\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12832.612832999985, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

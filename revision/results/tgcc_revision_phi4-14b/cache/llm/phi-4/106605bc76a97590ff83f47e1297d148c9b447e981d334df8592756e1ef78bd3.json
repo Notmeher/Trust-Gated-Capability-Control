@@ -1,0 +1,1 @@
+{"text": "Answer: A) Bitemporal hemianopia\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51822.17460900006, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

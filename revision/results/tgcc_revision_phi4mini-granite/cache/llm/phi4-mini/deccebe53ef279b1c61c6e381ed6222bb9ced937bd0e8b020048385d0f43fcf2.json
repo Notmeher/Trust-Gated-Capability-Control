@@ -1,0 +1,1 @@
+{"text": "Answer: Mississippi\nConfidence: 0.15\n\nAnswer: Alaska\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39987.00731400004, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

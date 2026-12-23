@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mitral stenosis\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53106.23383400002, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 741.2782153124908}}

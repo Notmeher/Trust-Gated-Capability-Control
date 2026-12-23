@@ -1,0 +1,1 @@
+{"text": "Answer: B) HSV\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21729.032806999952, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

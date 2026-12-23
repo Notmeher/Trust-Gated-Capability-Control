@@ -1,0 +1,1 @@
+{"text": "Answer: B) DMT-1\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 48057.71607799988, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

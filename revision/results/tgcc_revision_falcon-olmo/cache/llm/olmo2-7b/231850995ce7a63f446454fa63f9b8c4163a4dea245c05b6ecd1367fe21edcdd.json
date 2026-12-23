@@ -1,0 +1,1 @@
+{"text": "Answer: First-past-the-post voting system\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.455457999993, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

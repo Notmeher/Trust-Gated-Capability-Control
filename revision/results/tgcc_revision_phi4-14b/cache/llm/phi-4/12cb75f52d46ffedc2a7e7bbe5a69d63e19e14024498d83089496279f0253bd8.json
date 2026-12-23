@@ -1,0 +1,1 @@
+{"text": "Answer: \"Sunset Boulevard\" premiered in the US on 10th December 1993.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.26055100001, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

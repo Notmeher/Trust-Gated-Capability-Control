@@ -1,0 +1,1 @@
+{"text": "Answer: Basketball\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.804067000034, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

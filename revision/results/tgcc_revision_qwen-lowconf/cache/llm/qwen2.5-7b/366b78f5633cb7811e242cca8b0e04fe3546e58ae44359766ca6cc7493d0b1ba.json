@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cord\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10080.261158999974, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

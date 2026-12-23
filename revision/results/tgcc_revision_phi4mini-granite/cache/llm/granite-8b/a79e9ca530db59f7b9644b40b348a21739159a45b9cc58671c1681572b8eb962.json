@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cervicitis\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33243.095259000256, "filtered": false, "meta": {"input_tokens": 246, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

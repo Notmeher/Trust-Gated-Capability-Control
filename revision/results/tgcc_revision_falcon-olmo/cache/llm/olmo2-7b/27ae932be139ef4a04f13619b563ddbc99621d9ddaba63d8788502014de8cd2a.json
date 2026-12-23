@@ -1,0 +1,1 @@
+{"text": "The Phantom of the Opera Answer: The Phantom of the Opera Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.012200999785, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

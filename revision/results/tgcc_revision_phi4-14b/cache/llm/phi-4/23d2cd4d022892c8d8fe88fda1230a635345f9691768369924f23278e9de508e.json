@@ -1,0 +1,1 @@
+{"text": "Answer: B) Thyroid cartilage\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49223.51569200009, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 992.2597032499993}}

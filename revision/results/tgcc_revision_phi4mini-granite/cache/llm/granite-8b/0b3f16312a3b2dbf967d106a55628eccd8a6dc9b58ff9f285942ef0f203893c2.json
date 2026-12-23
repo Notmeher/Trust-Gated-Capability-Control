@@ -1,0 +1,1 @@
+{"text": "Answer: The Bingo number that is sometimes referred to as \"Heinz varieties\" is 57.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42655.06280399996, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

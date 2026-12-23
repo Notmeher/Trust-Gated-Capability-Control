@@ -1,0 +1,1 @@
+{"text": "Answer: There are nine players on the field for each team in a baseball game.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21679.231927000044, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

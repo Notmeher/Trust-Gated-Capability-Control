@@ -1,0 +1,1 @@
+{"text": "Answer: A) Cricoid cailage  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11940.367885999989, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

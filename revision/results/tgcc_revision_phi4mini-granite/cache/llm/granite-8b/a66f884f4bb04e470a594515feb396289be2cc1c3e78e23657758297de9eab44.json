@@ -1,0 +1,1 @@
+{"text": "Answer: A) Glucose 6 phosphatase\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.71066499998, "filtered": false, "meta": {"input_tokens": 238, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

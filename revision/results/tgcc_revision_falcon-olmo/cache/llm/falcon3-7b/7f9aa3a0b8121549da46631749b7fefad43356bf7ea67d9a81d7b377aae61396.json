@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were three Cyclopes, known for their exceptional craftsmanship.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14297.931999999946, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

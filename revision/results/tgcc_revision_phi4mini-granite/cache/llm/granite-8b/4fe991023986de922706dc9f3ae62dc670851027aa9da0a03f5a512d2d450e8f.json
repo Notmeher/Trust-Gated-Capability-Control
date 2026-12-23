@@ -1,0 +1,1 @@
+{"text": "Answer: D) 100 - 150 mg\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31156.64087999994, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 442.479683374998}}

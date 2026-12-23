@@ -1,0 +1,1 @@
+{"text": "Answer: Ronald Reagan\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13731.47863600002, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

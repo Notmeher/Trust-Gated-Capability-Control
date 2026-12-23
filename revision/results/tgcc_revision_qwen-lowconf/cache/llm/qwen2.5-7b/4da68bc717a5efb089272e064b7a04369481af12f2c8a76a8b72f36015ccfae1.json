@@ -1,0 +1,1 @@
+{"text": "Answer: D) Hyperparathyroidism\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19549.646093999854, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

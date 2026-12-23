@@ -1,0 +1,1 @@
+{"text": "Answer: Solidarity was established in the shipyard of Gdańsk.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.78086699985, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

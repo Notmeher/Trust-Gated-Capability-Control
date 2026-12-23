@@ -1,0 +1,1 @@
+{"text": "Answer: Jupiter\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.397434000097, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

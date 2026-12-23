@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pigtail inseion and drainage\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18694.78970399996, "filtered": false, "meta": {"input_tokens": 228, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 289.0556277187528}}

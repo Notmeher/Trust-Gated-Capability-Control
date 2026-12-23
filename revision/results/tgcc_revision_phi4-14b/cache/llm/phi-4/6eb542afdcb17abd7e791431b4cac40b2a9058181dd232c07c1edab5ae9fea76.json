@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Grand Budapest Hotel\" featured \"You Sexy Thing\" as its theme song.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38914.912757999904, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 554.5919450625121}}

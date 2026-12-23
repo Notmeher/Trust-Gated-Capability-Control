@@ -1,0 +1,1 @@
+{"text": "Answer: Lisa Marie Presley\nConfidence: 0.15\n\nAnswer: Debbie Rowe\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39501.857278999974, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

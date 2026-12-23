@@ -1,0 +1,1 @@
+{"text": "Answer: The 1981 film 'Chariots of Fire' was based on the stories of British athletes Harold Abrahams and Eric Liddell.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36890.70294199996, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

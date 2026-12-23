@@ -1,0 +1,1 @@
+{"text": "Answer: Benina International Airport is located in Benghazi, Libya.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.996715000023, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

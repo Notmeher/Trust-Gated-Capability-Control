@@ -1,0 +1,1 @@
+{"text": "Answer: Warren Beatty's first movie was \"Splendor in the Grass\" (1961).\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43940.86366499994, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

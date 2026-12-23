@@ -1,0 +1,1 @@
+{"text": "Answer: The Los Angeles Dodgers\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10503.368146999946, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 153.01678734375201}}

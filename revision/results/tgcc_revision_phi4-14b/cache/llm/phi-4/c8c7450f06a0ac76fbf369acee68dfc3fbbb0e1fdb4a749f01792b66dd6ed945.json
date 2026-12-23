@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nicotine\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45196.69229600004, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 759.98096431249}}

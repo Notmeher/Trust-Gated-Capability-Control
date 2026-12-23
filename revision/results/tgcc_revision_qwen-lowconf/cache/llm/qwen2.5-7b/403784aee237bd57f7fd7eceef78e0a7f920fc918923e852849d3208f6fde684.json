@@ -1,0 +1,1 @@
+{"text": "Answer: B) 1 culture 12 hrly\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22152.705276999994, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

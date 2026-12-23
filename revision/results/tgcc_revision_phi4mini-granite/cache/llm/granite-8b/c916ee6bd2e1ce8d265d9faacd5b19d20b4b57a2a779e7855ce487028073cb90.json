@@ -1,0 +1,1 @@
+{"text": "Answer: Gypsum is used to make casts, moulds, blackboard chalk, and plaster of Paris.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42384.8478540001, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

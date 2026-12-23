@@ -1,0 +1,1 @@
+{"text": "Answer: Thomas Edison was known for his fear of the dark, which motivated him to invent the lightbulb.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50785.904172000075, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Metropolitan line is the only line that connects with every other line at some point.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25877.945671999896, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

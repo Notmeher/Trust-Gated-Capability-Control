@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by a lone gunman, Lee Harvey Oswald, who fired shots from the Texas School Book Depository building. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16943.512213000075, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

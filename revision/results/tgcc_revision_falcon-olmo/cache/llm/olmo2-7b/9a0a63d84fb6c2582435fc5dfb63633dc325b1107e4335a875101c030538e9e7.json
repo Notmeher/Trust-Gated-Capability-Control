@@ -1,0 +1,1 @@
+{"text": "La Cage Aux Folles was a famous Parisian nightclub specializing in drag performances and cabaret shows. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.370243999972, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Egg yolk\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29801.486906000035, "filtered": false, "meta": {"input_tokens": 227, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 494.4082626250008}}

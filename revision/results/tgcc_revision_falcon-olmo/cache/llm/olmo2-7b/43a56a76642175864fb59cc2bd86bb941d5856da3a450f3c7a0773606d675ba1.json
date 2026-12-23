@@ -1,0 +1,1 @@
+{"text": "Answer: C) International Classification of Diseases, 10th revision\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.32772699993, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

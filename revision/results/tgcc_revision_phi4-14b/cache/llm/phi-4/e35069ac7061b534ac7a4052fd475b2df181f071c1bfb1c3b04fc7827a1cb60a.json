@@ -1,0 +1,1 @@
+{"text": "Answer: Benjy and Laska were the first dogs to be sent into space by the Soviet Union aboard Sputnik 2 in 1958.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41572.55566799995, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 668.2442384374951}}

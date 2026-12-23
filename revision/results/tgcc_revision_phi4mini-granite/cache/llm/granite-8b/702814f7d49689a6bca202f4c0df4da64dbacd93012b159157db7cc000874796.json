@@ -1,0 +1,1 @@
+{"text": "Answer: The Habsburg dynasty takes its name from the castle in Habsburg, Austria.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.453251000086, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Tension in the muscle  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 17734.524059000025, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 266.95844106250274}}

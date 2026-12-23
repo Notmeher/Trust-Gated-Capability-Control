@@ -1,0 +1,1 @@
+{"text": "Answer: The nickname of super athlete Michael Johnson is \"Speedy Gonzales.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38233.83500400018, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

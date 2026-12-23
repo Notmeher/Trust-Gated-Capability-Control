@@ -1,0 +1,1 @@
+{"text": "Answer: A player needs to reduce their score from 501 to 0 exactly, which requires a minimum of 10 darts.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42655.04004600007, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

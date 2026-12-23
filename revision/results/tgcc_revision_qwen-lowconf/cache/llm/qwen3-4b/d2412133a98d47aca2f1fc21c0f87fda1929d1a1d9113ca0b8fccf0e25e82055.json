@@ -1,0 +1,1 @@
+{"text": "Answer: Benjy and Laska were the first dogs to orbit the Earth in a Soviet spacecraft.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10764.309427999933, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 151.72342093750046}}

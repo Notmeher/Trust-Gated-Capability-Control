@@ -1,0 +1,1 @@
+{"text": "Answer: The international registration letters for a vehicle from Iceland are \"ISL.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41341.07750399994, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

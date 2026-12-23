@@ -1,0 +1,1 @@
+{"text": "Answer: D) AP window defect\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48356.95205900015, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 771.4425707500112}}

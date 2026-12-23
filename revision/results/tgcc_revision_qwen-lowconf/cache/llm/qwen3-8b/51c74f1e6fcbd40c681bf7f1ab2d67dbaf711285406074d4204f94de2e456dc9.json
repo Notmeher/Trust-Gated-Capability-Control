@@ -1,0 +1,1 @@
+{"text": "Answer: B) Pre-Botzinger complex  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11937.187521999931, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

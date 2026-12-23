@@ -1,0 +1,1 @@
+{"text": "Answer: Notable guest artist on Puff Daddy's \"Can't Hold Me Down\" is Notorious B.I.G.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25922.536161999917, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

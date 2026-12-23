@@ -1,0 +1,1 @@
+{"text": "Answer: Bristol\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15226.174893000007, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

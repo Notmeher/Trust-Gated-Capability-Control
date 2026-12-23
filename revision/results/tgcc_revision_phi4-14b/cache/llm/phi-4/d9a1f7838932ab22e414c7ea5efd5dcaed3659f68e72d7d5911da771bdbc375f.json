@@ -1,0 +1,1 @@
+{"text": "Answer: The Internet started in Canada, where the first network was developed in the 1970s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40228.091912999844, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 623.0665756250033}}

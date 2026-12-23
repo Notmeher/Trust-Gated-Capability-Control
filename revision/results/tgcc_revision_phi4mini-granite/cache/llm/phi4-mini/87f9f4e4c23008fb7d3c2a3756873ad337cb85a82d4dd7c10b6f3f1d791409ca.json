@@ -1,0 +1,1 @@
+{"text": "Answer: B) Holocrine\nConfidence: 0.15\n\nAnswer: A) Sebaceous\nConfidence: 0.15\n\nAnswer: C) Apocrine\nConfidence: 0.15\n\nAnswer: D) Merocrine\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28531.15196400017, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

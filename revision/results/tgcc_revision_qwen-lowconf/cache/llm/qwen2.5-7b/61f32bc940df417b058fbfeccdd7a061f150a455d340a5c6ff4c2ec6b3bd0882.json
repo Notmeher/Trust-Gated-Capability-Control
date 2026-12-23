@@ -1,0 +1,1 @@
+{"text": "Answer: A) 10% ethanol\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.281966999974, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

@@ -1,0 +1,1 @@
+{"text": "Answer: 27 years old\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17168.013364999977, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The first host of Family Feud was Bob Barker.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42841.97097000015, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

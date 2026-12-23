@@ -1,0 +1,1 @@
+{"text": "Answer: Carl Wilson was the youngest brother in the Beach Boys.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34891.61580399991, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cervical polyp  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16072.571532999973, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

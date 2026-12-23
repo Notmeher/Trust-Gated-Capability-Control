@@ -1,0 +1,1 @@
+{"text": "Answer: King Louis XVI was the king of France at the time of the French Revolution.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 48078.18727000006, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 606.4332192500003}}

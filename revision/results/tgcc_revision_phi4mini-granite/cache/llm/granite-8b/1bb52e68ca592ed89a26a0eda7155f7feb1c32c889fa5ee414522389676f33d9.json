@@ -1,0 +1,1 @@
+{"text": "Answer: Bellis perennis is the Latin name for the common daisy or English daisy.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19052.948878999814, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

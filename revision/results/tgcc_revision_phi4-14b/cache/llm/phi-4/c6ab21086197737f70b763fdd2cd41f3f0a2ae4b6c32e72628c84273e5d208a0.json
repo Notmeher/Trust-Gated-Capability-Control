@@ -1,0 +1,1 @@
+{"text": "Answer: C) Increasing prothrombin time\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 89945.07029900001, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

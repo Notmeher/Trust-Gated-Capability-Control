@@ -1,0 +1,1 @@
+{"text": "Answer: Bette Davis's career was revived by \"Whatever Happened to Baby Jane?\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37857.982167000046, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

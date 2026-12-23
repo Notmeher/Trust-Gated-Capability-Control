@@ -1,0 +1,1 @@
+{"text": "Answer: B) District level health survey  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 18790.90372600001, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 284.0775685624983}}

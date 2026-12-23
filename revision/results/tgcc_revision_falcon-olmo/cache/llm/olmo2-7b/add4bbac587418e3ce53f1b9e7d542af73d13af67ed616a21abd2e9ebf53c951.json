@@ -1,0 +1,1 @@
+{"text": "Andy Green\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.922067999825, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

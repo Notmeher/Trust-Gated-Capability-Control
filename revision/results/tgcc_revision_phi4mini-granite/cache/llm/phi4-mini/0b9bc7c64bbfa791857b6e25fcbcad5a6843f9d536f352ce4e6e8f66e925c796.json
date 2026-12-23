@@ -1,0 +1,1 @@
+{"text": "Answer: Ernest Shackleton\nConfidence: 0.95\n\nAnswer: Roald Amundsen\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18230.986328999963, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

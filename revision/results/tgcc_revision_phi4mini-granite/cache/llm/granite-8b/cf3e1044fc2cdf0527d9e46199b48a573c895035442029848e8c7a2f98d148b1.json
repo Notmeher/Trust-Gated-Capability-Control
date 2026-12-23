@@ -1,0 +1,1 @@
+{"text": "Answer: B) Endothelial cells\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29206.576135999967, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 459.4495977812514}}

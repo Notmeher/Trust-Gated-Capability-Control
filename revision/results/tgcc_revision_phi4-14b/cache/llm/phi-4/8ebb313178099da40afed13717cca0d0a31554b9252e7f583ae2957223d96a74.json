@@ -1,0 +1,1 @@
+{"text": "Answer: A) Acquired hemophilia\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 23144.266044999997, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

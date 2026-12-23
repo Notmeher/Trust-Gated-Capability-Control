@@ -1,0 +1,1 @@
+{"text": "Answer: The quote \"To err is human but it feels divine\" is attributed to William Shakespeare.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41341.04983199995, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

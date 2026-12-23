@@ -1,0 +1,1 @@
+{"text": "Answer: A) Milnacipran  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10409.302532000083, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 19, "batch_size": 12, "gpu_ms_per_item": 237.1230176666662}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nucleus solitarius\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22089.092887000108, "filtered": false, "meta": {"input_tokens": 196, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 502.60933037499456}}

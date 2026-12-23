@@ -1,0 +1,1 @@
+{"text": "Answer: Formicidae\nConfidence: 0.15\n\nAnswer: Apidae\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39428.93152900001, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

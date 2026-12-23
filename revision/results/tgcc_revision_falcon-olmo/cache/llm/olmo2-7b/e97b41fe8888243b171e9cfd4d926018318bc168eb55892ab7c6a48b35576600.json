@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a human character, a park ranger. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11837.686825999981, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

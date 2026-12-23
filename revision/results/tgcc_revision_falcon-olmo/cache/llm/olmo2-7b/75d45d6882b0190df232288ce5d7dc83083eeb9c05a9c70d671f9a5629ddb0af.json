@@ -1,0 +1,1 @@
+{"text": "Answer: Winston Churchill\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16943.359414999803, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

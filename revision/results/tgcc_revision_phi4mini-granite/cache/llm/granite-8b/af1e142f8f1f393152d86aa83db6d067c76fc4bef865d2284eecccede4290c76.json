@@ -1,0 +1,1 @@
+{"text": "Answer: C) VSD\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.55058700031, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

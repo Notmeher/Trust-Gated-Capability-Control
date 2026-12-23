@@ -1,0 +1,1 @@
+{"text": "Answer: First-past-the-post\nConfidence: 0.95\n\nAnswer: Proportional representation\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19888.499761999923, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

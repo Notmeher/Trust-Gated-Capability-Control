@@ -1,0 +1,1 @@
+{"text": "Answer: The original host of Family Feud was Richard Dawson.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28198.876473000157, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

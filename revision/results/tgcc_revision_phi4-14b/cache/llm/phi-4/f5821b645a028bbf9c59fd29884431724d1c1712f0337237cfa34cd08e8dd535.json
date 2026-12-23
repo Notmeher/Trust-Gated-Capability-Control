@@ -1,0 +1,1 @@
+{"text": "Answer: Topeka\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36888.56675, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cidofovir\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47769.924753999934, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 629.4459571874995}}

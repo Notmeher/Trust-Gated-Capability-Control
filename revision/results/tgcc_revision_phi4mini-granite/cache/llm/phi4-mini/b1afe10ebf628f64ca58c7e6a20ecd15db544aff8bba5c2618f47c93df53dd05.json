@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ketoconazole\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13844.683907999979, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 154.51401996874736}}

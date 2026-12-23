@@ -1,0 +1,1 @@
+{"text": "Answer: A) ORIF with reconstruction plate\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13741.966574999991, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 275.63027412499963}}

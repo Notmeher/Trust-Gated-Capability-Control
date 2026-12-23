@@ -1,0 +1,1 @@
+{"text": "Answer: A) Yellow colored sputum\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20743.421408000133, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

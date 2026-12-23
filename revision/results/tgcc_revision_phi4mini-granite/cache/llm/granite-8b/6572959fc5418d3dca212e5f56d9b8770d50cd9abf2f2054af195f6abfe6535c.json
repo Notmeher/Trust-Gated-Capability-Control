@@ -1,0 +1,1 @@
+{"text": "Answer: 24,901 miles\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.017748000115, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

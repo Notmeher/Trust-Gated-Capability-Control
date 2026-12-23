@@ -1,0 +1,1 @@
+{"text": "Answer: The Chimera\nConfidence: 0.95\n\nAnswer: The Griffin\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16503.364741999918, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 272.7598232187489}}

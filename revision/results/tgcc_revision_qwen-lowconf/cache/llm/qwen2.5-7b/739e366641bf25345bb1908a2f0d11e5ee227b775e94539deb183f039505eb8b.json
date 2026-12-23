@@ -1,0 +1,1 @@
+{"text": "Answer: J.D. Salinger\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15222.968077000132, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

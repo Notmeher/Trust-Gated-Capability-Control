@@ -1,0 +1,1 @@
+{"text": "Answer: Rudolf Hess was the last inmate of Spandau jail in Berlin.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36243.75292100001, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

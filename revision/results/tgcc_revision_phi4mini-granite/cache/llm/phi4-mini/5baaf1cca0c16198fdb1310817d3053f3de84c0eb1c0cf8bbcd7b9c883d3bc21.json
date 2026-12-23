@@ -1,0 +1,1 @@
+{"text": "Answer: B) Lupus vulgaris\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11541.617066999834, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 161.99502234374563}}

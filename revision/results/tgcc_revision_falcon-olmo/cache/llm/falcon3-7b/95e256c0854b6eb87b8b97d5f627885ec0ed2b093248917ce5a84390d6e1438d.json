@@ -1,0 +1,1 @@
+{"text": "Answer: D) Omeprazole\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18158.386186999905, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 290.0320022812473}}

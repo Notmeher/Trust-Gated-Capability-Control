@@ -1,0 +1,1 @@
+{"text": "Answer: It was the first movie for a famous actor known for their role in a 1980s drama.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.36485799997, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

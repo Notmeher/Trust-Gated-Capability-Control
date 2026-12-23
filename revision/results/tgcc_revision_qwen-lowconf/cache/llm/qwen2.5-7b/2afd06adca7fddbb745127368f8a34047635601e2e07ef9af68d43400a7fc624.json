@@ -1,0 +1,1 @@
+{"text": "Answer: Sublimation\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12182.058286000029, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

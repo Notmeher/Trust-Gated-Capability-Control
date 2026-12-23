@@ -1,0 +1,1 @@
+{"text": "Answer: Albert Einstein  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11642.133301000058, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

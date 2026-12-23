@@ -1,0 +1,1 @@
+{"text": "Answer: C) The back of the neck\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12311.988513000073, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

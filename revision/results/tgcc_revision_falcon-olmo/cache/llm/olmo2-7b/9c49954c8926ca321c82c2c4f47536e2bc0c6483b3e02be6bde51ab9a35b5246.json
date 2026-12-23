@@ -1,0 +1,1 @@
+{"text": "Answer: The Everly Brothers\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15397.747120999838, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

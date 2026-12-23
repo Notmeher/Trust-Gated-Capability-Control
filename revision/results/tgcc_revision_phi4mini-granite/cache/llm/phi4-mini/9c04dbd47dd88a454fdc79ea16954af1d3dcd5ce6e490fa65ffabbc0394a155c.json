@@ -1,0 +1,1 @@
+{"text": "Answer: Cheese\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27425.485603999958, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

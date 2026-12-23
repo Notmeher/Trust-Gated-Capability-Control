@@ -1,0 +1,1 @@
+{"text": "Answer: D) Glass bead mesh\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21925.583424000026, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 314.4988076874995}}

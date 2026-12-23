@@ -1,0 +1,1 @@
+{"text": "Answer: B) Gilbert syndrome\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21201.057708999997, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

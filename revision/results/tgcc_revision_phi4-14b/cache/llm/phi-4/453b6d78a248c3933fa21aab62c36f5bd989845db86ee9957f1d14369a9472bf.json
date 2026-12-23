@@ -1,0 +1,1 @@
+{"text": "Answer: C) Praziquantel\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48062.283451999974, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

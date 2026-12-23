@@ -1,0 +1,1 @@
+{"text": "Answer: B) After closure of epiphyses of long bones\nConfidence: 0.15\n\nAnswer: D) Depending on functioning on posterior Pituitary gland\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21506.99569299991, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 41, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

@@ -1,0 +1,1 @@
+{"text": "Answer: \"Upside Down\"\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12321.916349000048, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

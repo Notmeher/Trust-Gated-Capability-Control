@@ -1,0 +1,1 @@
+{"text": "Answer: D) Chronic suppurative otitis media\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22627.44448299986, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 335.96897350000177}}

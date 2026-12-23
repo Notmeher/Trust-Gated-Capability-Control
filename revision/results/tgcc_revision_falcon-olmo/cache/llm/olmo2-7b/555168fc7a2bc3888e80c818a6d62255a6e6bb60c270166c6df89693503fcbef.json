@@ -1,0 +1,1 @@
+{"text": "Answer: Walt Disney drew the first Mickey Mouse in 1928. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12468.441941000037, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

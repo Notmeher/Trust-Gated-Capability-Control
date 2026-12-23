@@ -1,0 +1,1 @@
+{"text": "Answer: C) Retraction\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52907.78811999985, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 842.6553941250035}}

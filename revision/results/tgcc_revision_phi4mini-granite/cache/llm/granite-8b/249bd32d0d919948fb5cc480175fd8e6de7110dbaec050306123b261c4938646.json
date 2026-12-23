@@ -1,0 +1,1 @@
+{"text": "Answer: East Germany\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.773042999936, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

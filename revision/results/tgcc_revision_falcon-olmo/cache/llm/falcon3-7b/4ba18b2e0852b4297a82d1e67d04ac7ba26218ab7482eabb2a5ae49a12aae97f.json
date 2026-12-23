@@ -1,0 +1,1 @@
+{"text": "Answer: The heart has four chambers.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.107370000054, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

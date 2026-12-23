@@ -1,0 +1,1 @@
+{"text": "Answer: B) Critical closing pressure\nConfidence: 0.15\n\nAnswer: B) Critical closing pressure\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.65676700003, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

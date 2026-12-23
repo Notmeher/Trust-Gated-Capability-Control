@@ -1,0 +1,1 @@
+{"text": "Answer: B) Egg yolk\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42840.69498600002, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 723.1898865625084}}

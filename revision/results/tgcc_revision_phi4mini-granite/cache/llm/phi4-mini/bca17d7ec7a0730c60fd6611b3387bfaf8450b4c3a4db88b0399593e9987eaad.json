@@ -1,0 +1,1 @@
+{"text": "Answer: C) Decrease respiratory work\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28533.20535099988, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) HBV\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10223.11936899996, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 151.28658096875114}}

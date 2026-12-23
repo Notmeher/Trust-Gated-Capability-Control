@@ -1,0 +1,1 @@
+{"text": "Answer: B) Isotretinoin\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22780.149789000006, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Neisseria Meningitidis\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8831.964506999953, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

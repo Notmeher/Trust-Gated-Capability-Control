@@ -1,0 +1,1 @@
+{"text": "Answer: Toy Story\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11730.113922999975, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: David Hockney was born in Bradford, UK.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37227.08392700008, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

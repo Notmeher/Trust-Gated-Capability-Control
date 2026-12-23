@@ -1,0 +1,1 @@
+{"text": "Answer: The Habsburg dynasty takes its name from the Habsburg Castle located in Switzerland.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41181.83294400001, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

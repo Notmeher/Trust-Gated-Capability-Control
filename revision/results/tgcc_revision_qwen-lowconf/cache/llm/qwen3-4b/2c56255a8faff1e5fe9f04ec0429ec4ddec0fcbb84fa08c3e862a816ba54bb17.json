@@ -1,0 +1,1 @@
+{"text": "Answer: D) Anti Lewis  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 9013.55766100005, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 280.20980512500057}}

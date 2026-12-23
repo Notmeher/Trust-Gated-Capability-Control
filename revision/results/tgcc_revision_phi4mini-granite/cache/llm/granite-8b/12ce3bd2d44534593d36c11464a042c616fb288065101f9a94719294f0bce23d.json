@@ -1,0 +1,1 @@
+{"text": "Answer: C) Titanium Mesh\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23164.779684999987, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

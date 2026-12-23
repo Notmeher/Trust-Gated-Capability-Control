@@ -1,0 +1,1 @@
+{"text": "Answer: The flag of Libya is primarily green.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37364.739022000096, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

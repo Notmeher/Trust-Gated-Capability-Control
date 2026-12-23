@@ -1,0 +1,1 @@
+{"text": "Answer: The spaceship Nostromo first appeared in the science fiction novel \"The Stars My Destination\" by Alfred Bester.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41289.07803099992, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

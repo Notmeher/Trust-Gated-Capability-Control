@@ -1,0 +1,1 @@
+{"text": "Answer: The film starred a famous actor known for his role in \"The Godfather.\"  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15278.672345000017, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

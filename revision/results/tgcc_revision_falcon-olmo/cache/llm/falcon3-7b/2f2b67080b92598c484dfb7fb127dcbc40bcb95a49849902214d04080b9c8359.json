@@ -1,0 +1,1 @@
+{"text": "Answer: Morocco\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13731.967416999963, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

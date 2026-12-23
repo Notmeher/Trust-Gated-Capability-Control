@@ -1,0 +1,1 @@
+{"text": "Answer: The Highway to Hell\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13501.177736000045, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

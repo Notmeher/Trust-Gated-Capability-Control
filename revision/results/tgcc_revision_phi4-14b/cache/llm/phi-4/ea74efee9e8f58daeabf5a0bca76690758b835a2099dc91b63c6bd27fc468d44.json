@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a nickname for the American singer and actress Josephine Baker.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 39778.229428000035, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

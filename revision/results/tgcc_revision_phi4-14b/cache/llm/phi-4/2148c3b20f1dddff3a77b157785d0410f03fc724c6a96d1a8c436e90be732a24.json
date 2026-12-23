@@ -1,0 +1,1 @@
+{"text": "Answer: C) 120 minutes\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 44778.91912600012, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 752.1208696875021}}

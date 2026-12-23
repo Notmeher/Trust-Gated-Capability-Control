@@ -1,0 +1,1 @@
+{"text": "Answer: C) Very long-chain fatty acid\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4982.691380000006, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

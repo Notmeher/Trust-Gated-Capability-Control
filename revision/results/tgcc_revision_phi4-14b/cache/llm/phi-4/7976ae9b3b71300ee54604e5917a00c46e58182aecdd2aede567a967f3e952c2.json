@@ -1,0 +1,1 @@
+{"text": "Answer: Kathleen Ferrier died from a rare tropical disease she contracted during a tour in South America.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48269.742534999976, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

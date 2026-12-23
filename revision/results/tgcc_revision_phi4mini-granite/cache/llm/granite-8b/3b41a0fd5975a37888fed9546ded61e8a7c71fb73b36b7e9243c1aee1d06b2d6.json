@@ -1,0 +1,1 @@
+{"text": "Answer: Sanford and Son\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.594463000038, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

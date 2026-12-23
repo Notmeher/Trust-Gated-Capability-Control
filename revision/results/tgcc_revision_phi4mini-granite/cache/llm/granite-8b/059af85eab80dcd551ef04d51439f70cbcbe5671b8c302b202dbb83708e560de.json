@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ocular hypertelorism\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29801.819170999806, "filtered": false, "meta": {"input_tokens": 237, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 494.4082626250008}}

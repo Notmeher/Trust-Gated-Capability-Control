@@ -1,0 +1,1 @@
+{"text": "Answer: A) Normal lowering of bilirubin takes time\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45003.36788699974, "filtered": false, "meta": {"input_tokens": 228, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 737.5865313750012}}

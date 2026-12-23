@@ -1,0 +1,1 @@
+{"text": "Answer: D) Thyroxine\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16651.989577999986, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 192.5545797812518}}

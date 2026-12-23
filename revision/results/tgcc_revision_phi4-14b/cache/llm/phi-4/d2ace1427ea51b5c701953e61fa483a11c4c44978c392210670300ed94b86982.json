@@ -1,0 +1,1 @@
+{"text": "Answer: The defending champion was Chris Evert Lloyd.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43290.254215999994, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 648.5246596250107}}

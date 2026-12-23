@@ -1,0 +1,1 @@
+{"text": "Answer: La Cage Aux Folles was a traditional French folk tale about wild birds.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.98164700006, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

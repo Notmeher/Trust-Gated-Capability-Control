@@ -1,0 +1,1 @@
+{"text": "Answer: Jimi Hendrix\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25922.691558, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

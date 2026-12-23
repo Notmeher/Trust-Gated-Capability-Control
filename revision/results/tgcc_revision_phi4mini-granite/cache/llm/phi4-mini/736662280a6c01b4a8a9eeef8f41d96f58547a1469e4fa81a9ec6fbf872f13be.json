@@ -1,0 +1,1 @@
+{"text": "Answer: C) Posterior\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4983.678773999941, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

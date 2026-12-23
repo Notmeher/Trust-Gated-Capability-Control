@@ -1,0 +1,1 @@
+{"text": "Answer: Sinoatrial Node\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12178.322882999964, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

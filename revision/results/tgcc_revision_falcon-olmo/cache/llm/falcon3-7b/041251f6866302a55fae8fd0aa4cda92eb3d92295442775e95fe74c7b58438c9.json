@@ -1,0 +1,1 @@
+{"text": "Answer: D) VMM\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8834.124291999957, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

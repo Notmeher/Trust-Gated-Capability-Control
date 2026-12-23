@@ -1,0 +1,1 @@
+{"text": "Answer: A small hole in the ovarian wall is left behind.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12178.394314999878, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

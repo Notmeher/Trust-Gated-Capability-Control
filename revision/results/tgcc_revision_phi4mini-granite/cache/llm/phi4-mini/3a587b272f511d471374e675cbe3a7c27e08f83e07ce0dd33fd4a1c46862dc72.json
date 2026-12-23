@@ -1,0 +1,1 @@
+{"text": "Answer: The first American astronauts\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33171.49799499998, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

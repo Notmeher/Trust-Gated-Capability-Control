@@ -1,0 +1,1 @@
+{"text": "Answer: A friendly greeting meaning \"Hello, friend\"\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.684505000052, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

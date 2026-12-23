@@ -1,0 +1,1 @@
+{"text": "Answer: Sphinx\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.44070800009, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

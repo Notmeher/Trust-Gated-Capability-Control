@@ -1,0 +1,1 @@
+{"text": "Answer: John Ford directed the classic 1966 western \"The Good, the Bad and the Ugly\"\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 7031.205155000066, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 217.82613999999967}}

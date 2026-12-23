@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was the secretary of William Randolph Hearst.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11317.159919000005, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 166.1858785000021}}

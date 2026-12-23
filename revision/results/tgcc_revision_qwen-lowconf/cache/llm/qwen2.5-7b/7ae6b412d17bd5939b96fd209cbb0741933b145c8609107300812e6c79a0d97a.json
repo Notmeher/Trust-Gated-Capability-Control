@@ -1,0 +1,1 @@
+{"text": "Answer: A) Topical anesthesia plus sedation\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22151.37258499999, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

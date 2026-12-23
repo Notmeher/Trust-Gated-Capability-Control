@@ -1,0 +1,1 @@
+{"text": "Answer: Erotology is the study of human sexuality and sexual behavior.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10451.870961000055, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

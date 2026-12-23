@@ -1,0 +1,1 @@
+{"text": "Answer: D) 3 culture separated by 1 hr over 24 hour\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11857.718159999877, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

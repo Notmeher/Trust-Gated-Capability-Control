@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong was the first American to travel faster than the speed of sound.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49217.020919000104, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

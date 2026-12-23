@@ -1,0 +1,1 @@
+{"text": "Answer: The Spitak earthquake in 1988 claimed some 100,000 lives in Armenia.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51710.67006200008, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 639.3839629375009}}

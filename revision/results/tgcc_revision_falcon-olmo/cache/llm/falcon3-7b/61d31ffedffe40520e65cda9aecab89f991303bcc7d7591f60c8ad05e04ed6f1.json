@@ -1,0 +1,1 @@
+{"text": "Answer: B) Sanger's technique\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19045.763869999973, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

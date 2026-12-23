@@ -1,0 +1,1 @@
+{"text": "Answer: Puff Daddy, Faith Evans, and Jay-Z\nConfidence: 0.95\n\nAnswer: Puff Daddy, Faith Evans, and Jay-Z\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.68940299998, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

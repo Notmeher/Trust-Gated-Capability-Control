@@ -1,0 +1,1 @@
+{"text": "Answer: The Boston Marathon\nConfidence: 0.95\n\nAnswer: The Worcester County Fair\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19401.885627999945, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 309.51555825000196}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Fragile x–syndrome\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19573.62525999997, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

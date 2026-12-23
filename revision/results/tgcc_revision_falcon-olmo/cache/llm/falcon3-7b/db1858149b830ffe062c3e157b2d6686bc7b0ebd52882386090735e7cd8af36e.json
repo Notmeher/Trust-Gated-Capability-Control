@@ -1,0 +1,1 @@
+{"text": "Answer: A) Per-rectal examination to check ejaculatory duct obstruction\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20712.712025999965, "filtered": false, "meta": {"input_tokens": 249, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 286.77240271874996}}

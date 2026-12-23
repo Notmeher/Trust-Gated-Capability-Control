@@ -1,0 +1,1 @@
+{"text": "Answer: B) Presence of air in stomach and duodenum\nConfidence: 0.15\n\nAnswer: D) Air in middle ear\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.24192799994, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

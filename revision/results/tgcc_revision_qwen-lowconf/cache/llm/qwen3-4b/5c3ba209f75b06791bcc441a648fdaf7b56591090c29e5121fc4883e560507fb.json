@@ -1,0 +1,1 @@
+{"text": "Answer: C) Dexamethasone  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14684.342231000073, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 230.42829940624898}}

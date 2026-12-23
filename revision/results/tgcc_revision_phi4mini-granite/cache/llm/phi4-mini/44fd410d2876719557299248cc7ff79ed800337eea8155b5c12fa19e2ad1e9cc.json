@@ -1,0 +1,1 @@
+{"text": "Answer: A) Occipital lobe\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13742.11747000004, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 275.63027412499963}}

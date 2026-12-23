@@ -1,0 +1,1 @@
+{"text": "Answer: C and G Sharp Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.28673600003, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

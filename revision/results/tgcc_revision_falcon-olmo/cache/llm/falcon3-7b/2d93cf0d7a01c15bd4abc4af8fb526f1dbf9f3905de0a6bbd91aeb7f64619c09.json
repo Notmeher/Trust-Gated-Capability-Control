@@ -1,0 +1,1 @@
+{"text": "Answer: Jingoism\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12997.89862, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

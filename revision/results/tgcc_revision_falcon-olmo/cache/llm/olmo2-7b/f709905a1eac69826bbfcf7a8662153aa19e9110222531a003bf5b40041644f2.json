@@ -1,0 +1,1 @@
+{"text": "Answer: D) Thyroid\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21585.866181000027, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

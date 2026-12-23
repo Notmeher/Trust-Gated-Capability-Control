@@ -1,0 +1,1 @@
+{"text": "Answer: A massive earthquake struck Armenia in 1988, causing widespread destruction and claiming approximately 100,000 lives.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 50461.9288240001, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

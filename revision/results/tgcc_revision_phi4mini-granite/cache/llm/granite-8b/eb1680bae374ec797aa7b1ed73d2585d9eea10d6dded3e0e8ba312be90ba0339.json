@@ -1,0 +1,1 @@
+{"text": "Answer: Benina International Airport is located in Libya.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.301788999946, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

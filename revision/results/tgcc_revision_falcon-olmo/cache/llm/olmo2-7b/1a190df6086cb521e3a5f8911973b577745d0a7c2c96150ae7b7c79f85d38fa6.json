@@ -1,0 +1,1 @@
+{"text": "Answer: He was a librarian.\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11873.701996000136, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

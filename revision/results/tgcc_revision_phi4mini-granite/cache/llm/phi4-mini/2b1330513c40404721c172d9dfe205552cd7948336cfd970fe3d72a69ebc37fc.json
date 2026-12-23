@@ -1,0 +1,1 @@
+{"text": "Answer: The Green Party of England and Wales\nConfidence: 0.95\n\nAnswer: The Green Party of Scotland\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19889.593515, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

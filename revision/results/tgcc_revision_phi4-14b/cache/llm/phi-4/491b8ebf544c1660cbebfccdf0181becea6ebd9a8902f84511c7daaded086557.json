@@ -1,0 +1,1 @@
+{"text": "Answer: The common grey squirrel rears its young, called kittens, in a nest called a drey.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42363.90231199993, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

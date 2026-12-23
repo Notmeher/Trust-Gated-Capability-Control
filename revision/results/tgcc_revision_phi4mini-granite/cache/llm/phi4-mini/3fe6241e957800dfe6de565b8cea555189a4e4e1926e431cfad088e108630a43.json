@@ -1,0 +1,1 @@
+{"text": "Answer: B) Eisenmenger syndrome\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12736.54486700002, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

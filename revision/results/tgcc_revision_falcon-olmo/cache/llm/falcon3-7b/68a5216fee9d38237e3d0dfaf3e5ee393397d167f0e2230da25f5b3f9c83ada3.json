@@ -1,0 +1,1 @@
+{"text": "Answer: She was banned for 4 years.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12581.425745000048, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

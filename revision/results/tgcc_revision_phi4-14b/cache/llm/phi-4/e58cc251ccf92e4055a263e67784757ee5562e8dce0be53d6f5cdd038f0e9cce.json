@@ -1,0 +1,1 @@
+{"text": "Answer: The international vehicle registration code for Cambodia is KH.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32507.467786999994, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

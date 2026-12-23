@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aemether plus lumefantrine  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 23133.218551000027, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 348.88108306249774}}

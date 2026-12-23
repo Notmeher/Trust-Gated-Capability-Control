@@ -1,0 +1,1 @@
+{"text": "Answer: C) 418 CrPC\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28943.23050899993, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

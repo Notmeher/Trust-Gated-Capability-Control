@@ -1,0 +1,1 @@
+{"text": "Answer: Panoramix\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34026.33326099999, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

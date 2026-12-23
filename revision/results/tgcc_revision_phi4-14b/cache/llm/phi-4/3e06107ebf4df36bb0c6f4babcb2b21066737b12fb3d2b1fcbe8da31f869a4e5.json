@@ -1,0 +1,1 @@
+{"text": "Answer: A) Tranexamic acid\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51820.09797499995, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

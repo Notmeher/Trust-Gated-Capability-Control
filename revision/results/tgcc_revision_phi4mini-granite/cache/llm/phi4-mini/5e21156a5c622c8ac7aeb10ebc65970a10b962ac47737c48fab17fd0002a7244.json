@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pigtail inseion and drainage\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14865.084956999908, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

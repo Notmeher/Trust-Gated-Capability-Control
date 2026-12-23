@@ -1,0 +1,1 @@
+{"text": "Answer: The first US president Barbara Walters interviewed was Richard Nixon.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.28776399981, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

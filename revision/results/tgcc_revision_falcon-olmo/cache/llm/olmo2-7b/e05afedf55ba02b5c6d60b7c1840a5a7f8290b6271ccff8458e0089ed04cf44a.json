@@ -1,0 +1,1 @@
+{"text": "Answer: D) Estimation of blood level of glycosylated hemoglobin\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19641.75275399998, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 329.8434033437516}}

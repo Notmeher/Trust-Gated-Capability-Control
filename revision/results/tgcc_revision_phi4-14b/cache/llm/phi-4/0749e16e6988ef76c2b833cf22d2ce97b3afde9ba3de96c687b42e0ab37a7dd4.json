@@ -1,0 +1,1 @@
+{"text": "Answer: A) Estimation of post prandial blood sugar\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45196.48658699998, "filtered": false, "meta": {"input_tokens": 191, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 759.98096431249}}

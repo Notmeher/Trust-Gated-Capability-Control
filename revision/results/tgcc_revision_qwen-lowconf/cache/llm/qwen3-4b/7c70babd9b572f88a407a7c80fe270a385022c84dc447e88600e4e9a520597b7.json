@@ -1,0 +1,1 @@
+{"text": "Answer: C) Positional asphyxia  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14547.723847999918, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 221.37822653125028}}

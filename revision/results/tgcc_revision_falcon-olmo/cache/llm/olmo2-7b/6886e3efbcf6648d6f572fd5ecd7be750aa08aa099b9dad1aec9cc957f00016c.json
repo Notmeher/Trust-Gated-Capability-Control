@@ -1,0 +1,1 @@
+{"text": "Answer: B) Causes a bulge in neck\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22860.588261999965, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

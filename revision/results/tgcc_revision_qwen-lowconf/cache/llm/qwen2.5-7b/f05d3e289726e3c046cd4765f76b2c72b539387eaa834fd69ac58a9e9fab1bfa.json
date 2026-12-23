@@ -1,0 +1,1 @@
+{"text": "Answer: C) Histopathological examination for Negri bodies\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 23447.747466000008, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 365.21791684375415}}

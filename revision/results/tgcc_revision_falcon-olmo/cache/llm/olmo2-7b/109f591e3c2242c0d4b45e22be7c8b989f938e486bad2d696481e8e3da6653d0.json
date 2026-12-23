@@ -1,0 +1,1 @@
+{"text": "Answer: C) Volume of distribution\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20766.867499, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 326.5239753750038}}

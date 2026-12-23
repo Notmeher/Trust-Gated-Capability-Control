@@ -1,0 +1,1 @@
+{"text": "Sun Yat Sen overthrew the emperor in China, establishing a republic after 2000 years of imperial rule. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15394.531340999947, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

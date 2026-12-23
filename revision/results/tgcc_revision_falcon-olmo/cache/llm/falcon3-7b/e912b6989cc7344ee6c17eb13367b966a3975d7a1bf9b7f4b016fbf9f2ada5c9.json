@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pagets disease\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26506.285389000026, "filtered": false, "meta": {"input_tokens": 279, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

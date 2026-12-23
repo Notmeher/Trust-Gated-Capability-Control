@@ -1,0 +1,1 @@
+{"text": "Answer: The Naismith Award is presented in basketball.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12578.785091999976, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

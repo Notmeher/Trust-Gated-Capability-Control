@@ -1,0 +1,1 @@
+{"text": "Answer: The European Parliament\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13566.017268999985, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

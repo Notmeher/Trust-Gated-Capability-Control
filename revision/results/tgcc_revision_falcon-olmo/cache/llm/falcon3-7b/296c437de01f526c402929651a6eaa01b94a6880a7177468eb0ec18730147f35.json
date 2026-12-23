@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14553.199948000041, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

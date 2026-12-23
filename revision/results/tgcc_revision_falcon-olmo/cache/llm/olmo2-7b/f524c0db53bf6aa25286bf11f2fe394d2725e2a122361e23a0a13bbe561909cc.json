@@ -1,0 +1,1 @@
+{"text": "Answer: Gdansk\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10503.517094000017, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 153.01678734375201}}

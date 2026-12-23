@@ -1,0 +1,1 @@
+{"text": "Answer: Ethology\nConfidence: 0.95\n\nAnswer: Ethology\nConfidence: 0.15\n\nAnswer: Zoology\nConfidence: 0.10\n\nAnswer: Ethology\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39427.36681200006, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 48, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

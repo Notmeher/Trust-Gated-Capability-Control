@@ -1,0 +1,1 @@
+{"text": "Answer: Russian\nConfidence: 0.95\n\nAnswer: Bulgarian\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19887.645973999952, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

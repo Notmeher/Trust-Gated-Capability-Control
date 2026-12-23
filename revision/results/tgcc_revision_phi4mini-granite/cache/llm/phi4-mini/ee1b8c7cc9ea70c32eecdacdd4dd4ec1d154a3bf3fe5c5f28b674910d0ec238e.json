@@ -1,0 +1,1 @@
+{"text": "Answer: C) Risdon\nConfidence: 0.15\n\nAnswer: B) Alkat Bramley\nConfidence: 0.10\n\nAnswer: A) Gillis temporal\nConfidence: 0.05\n\nAnswer: D) Morey\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27160.76175099988, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

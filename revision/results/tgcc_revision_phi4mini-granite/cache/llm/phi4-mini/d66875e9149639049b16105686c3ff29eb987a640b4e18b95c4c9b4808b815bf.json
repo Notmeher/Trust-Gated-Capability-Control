@@ -1,0 +1,1 @@
+{"text": "Answer: A) TSH\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12465.610224000102, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 178.8014231250017}}

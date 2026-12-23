@@ -1,0 +1,1 @@
+{"text": "Answer: C) Triphasic\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29819.76983100003, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

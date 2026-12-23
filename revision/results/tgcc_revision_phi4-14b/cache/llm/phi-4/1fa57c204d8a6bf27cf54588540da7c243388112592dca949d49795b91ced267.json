@@ -1,0 +1,1 @@
+{"text": "Answer: D) Proper developing\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47140.493927000076, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 677.6693868124966}}

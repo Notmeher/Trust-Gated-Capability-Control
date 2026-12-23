@@ -1,0 +1,1 @@
+{"text": "Answer: Elaine Benes\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.892329000138, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

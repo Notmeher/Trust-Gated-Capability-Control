@@ -1,0 +1,1 @@
+{"text": "Answer: Pink Floyd\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37670.82488899996, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

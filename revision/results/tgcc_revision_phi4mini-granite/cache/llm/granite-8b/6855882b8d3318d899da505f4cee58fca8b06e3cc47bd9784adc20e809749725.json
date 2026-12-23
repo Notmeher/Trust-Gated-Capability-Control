@@ -1,0 +1,1 @@
+{"text": "Answer: D) Zone of dentinal sclerosis\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23499.14797899987, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 368.6129900625019}}

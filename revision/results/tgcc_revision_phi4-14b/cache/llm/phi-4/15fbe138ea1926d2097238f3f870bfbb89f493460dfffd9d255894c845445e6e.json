@@ -1,0 +1,1 @@
+{"text": "Answer: C) Mean circulatory filling pressure\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43430.32954899991, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

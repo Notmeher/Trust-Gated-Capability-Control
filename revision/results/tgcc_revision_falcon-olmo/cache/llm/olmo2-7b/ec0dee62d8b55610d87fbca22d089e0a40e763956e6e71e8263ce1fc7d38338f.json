@@ -1,0 +1,1 @@
+{"text": "Answer: A) Autosomal dominant polycystic kidney disease\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.103544999918, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

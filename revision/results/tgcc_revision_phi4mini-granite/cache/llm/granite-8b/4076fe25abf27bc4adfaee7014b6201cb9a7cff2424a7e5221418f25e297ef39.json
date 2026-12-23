@@ -1,0 +1,1 @@
+{"text": "Answer: Ovarian cancer\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28099.38781899996, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

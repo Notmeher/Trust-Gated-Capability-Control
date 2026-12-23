@@ -1,0 +1,1 @@
+{"text": "Answer: A) Chronic gout\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 47782.214114, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Centrizonal hemorrhagic necrosis\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4996.377318999976, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

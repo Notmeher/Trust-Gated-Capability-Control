@@ -1,0 +1,1 @@
+{"text": "Answer: A) Amoxicillin\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33242.92697100009, "filtered": false, "meta": {"input_tokens": 278, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

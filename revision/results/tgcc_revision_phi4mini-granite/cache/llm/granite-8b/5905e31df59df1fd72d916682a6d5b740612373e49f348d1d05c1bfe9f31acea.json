@@ -1,0 +1,1 @@
+{"text": "Answer: D) Combination of a weak acid and weak base\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.6017320001, "filtered": false, "meta": {"input_tokens": 252, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

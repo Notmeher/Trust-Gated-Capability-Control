@@ -1,0 +1,1 @@
+{"text": "Answer: B) Presence of air in stomach and duodenum\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48927.69618200009, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 796.7295584375051}}

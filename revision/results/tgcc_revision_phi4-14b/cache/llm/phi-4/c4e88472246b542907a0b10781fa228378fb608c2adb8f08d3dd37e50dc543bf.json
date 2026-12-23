@@ -1,0 +1,1 @@
+{"text": "Answer: D) Anti Lewis\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 49791.856048, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 614.0265020625009}}

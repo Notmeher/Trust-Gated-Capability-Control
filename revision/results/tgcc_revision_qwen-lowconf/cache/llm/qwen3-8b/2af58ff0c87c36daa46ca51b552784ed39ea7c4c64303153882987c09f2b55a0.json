@@ -1,0 +1,1 @@
+{"text": "Answer: Loyalty\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15564.191459999962, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 230.00470081250057}}

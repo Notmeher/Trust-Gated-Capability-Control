@@ -1,0 +1,1 @@
+{"text": "Answer: Estonia\nConfidence: 1.0\n\nThe Hel Peninsula is part of Estonia.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27425.903438999965, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

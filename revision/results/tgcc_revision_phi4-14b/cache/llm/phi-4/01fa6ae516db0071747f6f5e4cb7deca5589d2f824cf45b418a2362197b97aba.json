@@ -1,0 +1,1 @@
+{"text": "Answer: The fastest animal on two legs is the ostrich, which can run at speeds of up to 60 miles per hour.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42003.92485099997, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

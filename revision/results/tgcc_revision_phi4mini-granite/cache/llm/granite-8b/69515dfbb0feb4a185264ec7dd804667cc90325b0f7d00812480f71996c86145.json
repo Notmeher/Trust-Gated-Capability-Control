@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Noble\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.55877499999, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

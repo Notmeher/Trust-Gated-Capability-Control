@@ -1,0 +1,1 @@
+{"text": "Answer: B) Causes a bulge in neck\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27160.809157999895, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

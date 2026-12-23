@@ -1,0 +1,1 @@
+{"text": "Answer: B) Synovial membrane\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12250.919408000073, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 217.99043446875288}}

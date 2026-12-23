@@ -1,0 +1,1 @@
+{"text": "Answer: The Chimera is a mythological beast with the head of a man, the body of a lion, and the tail and feet of a dragon.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45447.003798999955, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 702.9328065625009}}

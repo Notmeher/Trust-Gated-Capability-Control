@@ -1,0 +1,1 @@
+{"text": "Answer: The Golden Girls\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.158130999902, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

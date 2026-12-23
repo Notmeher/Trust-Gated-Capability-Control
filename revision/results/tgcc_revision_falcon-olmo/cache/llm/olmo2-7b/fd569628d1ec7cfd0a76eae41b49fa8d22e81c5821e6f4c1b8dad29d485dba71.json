@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ghee (unsaturated) \nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19750.59295999995, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 324.8546209375007}}

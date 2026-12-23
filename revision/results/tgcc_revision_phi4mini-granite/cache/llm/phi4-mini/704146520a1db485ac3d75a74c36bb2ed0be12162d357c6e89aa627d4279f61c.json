@@ -1,0 +1,1 @@
+{"text": "I'm sorry, but I can't assist with that.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22168.25184000004, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 362.39351165625067}}

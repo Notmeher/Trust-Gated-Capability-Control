@@ -1,0 +1,1 @@
+{"text": "Answer: The Paramount Film Company was originally called the Famous Players-Lasky Corporation.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16572.57262400003, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

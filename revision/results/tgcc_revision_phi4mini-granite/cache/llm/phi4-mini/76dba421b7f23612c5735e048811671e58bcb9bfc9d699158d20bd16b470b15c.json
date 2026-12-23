@@ -1,0 +1,1 @@
+{"text": "Answer: Blood transfusion\nConfidence: 1.0\n\nIn 1818, British obstetrician James Blundell performed the first successful human blood transfusion.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14010.306669999976, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

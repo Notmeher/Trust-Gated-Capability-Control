@@ -1,0 +1,1 @@
+{"text": "Answer: D) Mask with reservoir\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21335.707223999976, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 301.7889448125004}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fluoxetine\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20281.95524900002, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 308.87191715624954}}

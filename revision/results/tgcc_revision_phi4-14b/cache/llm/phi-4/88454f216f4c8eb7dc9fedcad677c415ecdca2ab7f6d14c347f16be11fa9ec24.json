@@ -1,0 +1,1 @@
+{"text": "Answer: Mike Hawthorn won 27 of his 45 Formula One races.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48969.25467799997, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

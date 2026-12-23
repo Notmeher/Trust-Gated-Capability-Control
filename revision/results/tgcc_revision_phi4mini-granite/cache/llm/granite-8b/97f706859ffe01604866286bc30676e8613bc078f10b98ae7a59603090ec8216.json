@@ -1,0 +1,1 @@
+{"text": "Answer: A) The levator veli palatine (levator palatini)\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29305.912932999945, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 490.7628539062472}}

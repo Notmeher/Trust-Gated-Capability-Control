@@ -1,0 +1,1 @@
+{"text": "Answer: Beloved was the first movie featuring Oprah Winfrey since The Color Purple in 1985.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 39778.66574000006, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

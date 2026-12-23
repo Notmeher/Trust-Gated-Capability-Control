@@ -1,0 +1,1 @@
+{"text": "Answer: A) TSH\nConfidence: 0.15\n\nAnswer: B) LH\nConfidence: 0.15\n\nAnswer: C) hCG\nConfidence: 0.15\n\nAnswer: D) Urinary ketosteroids\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21731.038937999983, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

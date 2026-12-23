@@ -1,0 +1,1 @@
+{"text": "Answer: Harold Abrahams and Eric Liddell\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11101.425668000047, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 185.1048607187522}}

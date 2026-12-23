@@ -1,0 +1,1 @@
+{"text": "Answer: The 1930s\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.182037999939, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

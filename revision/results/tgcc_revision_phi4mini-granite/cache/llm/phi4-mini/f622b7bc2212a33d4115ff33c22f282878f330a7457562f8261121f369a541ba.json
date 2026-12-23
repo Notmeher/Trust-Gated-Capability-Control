@@ -1,0 +1,1 @@
+{"text": "Answer: A) Enamel\nConfidence: 0.15\n\nAnswer: B) Dentin\nConfidence: 0.15\n\nAnswer: C) Cementum\nConfidence: 0.15\n\nAnswer: D) Periodontal Ligament\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21508.36619699999, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 58, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Hormone-sensitive lipase\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19553.4800869998, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

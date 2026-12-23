@@ -1,0 +1,1 @@
+{"text": "Answer: A) Vagus\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 35820.27804200015, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

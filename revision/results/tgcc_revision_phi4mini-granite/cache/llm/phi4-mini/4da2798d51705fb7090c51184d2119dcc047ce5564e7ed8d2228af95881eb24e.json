@@ -1,0 +1,1 @@
+{"text": "Answer: 109\nConfidence: 1.0\n\nTo the nearest two, how many Grand Slam titles did Roger Federer win?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37741.692697999955, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

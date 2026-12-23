@@ -1,0 +1,1 @@
+{"text": "Answer: Jonathan Demme\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37858.13534500005, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

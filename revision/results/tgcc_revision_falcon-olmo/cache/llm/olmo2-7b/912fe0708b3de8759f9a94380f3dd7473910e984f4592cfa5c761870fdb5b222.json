@@ -1,0 +1,1 @@
+{"text": "Answer: D) Common, not so serious adverse-effects\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18881.425088000015, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 266.1731690937543}}

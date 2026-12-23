@@ -1,0 +1,1 @@
+{"text": "Answer: Bobby Jones\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16565.97732099999, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

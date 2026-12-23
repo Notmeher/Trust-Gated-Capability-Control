@@ -1,0 +1,1 @@
+{"text": "Answer: The flag of Libya is a plain rectangle of green color.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48271.028875999946, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 646.9563808749967}}

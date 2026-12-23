@@ -1,0 +1,1 @@
+{"text": "Answer: The first in-flight movie was shown in 1930 on a Pan American Airways flight.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39230.304224999825, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 593.8006267499958}}

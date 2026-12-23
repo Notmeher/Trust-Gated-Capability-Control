@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen did not actually murder anyone. He was wrongfully accused of murdering his wife, Cora.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29039.29775200004, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

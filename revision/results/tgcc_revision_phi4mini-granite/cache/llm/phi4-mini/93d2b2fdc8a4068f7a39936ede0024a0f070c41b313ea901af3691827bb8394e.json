@@ -1,0 +1,1 @@
+{"text": "Answer: Carlos Antonio\\\nConfidence: 1.0\n\nExplanation: Carlos Antonio provided the voice for Gomez in Hanna-Barbera's TV cartoons based on The Addams Family.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37599.53341999994, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

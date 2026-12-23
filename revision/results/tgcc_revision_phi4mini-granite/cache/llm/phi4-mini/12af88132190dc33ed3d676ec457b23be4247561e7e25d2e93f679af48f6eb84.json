@@ -1,0 +1,1 @@
+{"text": "Answer: A) Helps in formation of prothrombin\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4982.191688999933, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

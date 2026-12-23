@@ -1,0 +1,1 @@
+{"text": "Answer: Edmond Hillary worked as a teacher before taking up mountain climbing.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.268018000068, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

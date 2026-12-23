@@ -1,0 +1,1 @@
+{"text": "Answer: A piece of chalk\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38410.044863000054, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

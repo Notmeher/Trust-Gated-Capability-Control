@@ -1,0 +1,1 @@
+{"text": "Answer: The Piccadilly Line is the only line that connects at some point with every other line on the London Underground system.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44355.21307299996, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

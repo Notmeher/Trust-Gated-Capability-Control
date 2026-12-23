@@ -1,0 +1,1 @@
+{"text": "Answer: Anthracite coal\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.770294000034, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

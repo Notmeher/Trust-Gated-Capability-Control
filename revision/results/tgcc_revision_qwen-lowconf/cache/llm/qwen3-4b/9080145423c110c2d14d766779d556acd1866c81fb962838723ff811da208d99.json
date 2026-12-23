@@ -1,0 +1,1 @@
+{"text": "Answer: C) Paneth cells  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 9017.036368999925, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 280.20980512500057}}

@@ -1,0 +1,1 @@
+{"text": "Harry Potter and the Prisoner of Azkaban Answer: Harry Potter and the Goblet of Fire Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.164588000083, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The event horizon of a black hole\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16120.310889999928, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

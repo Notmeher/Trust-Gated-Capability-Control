@@ -1,0 +1,1 @@
+{"text": "Answer: Cindy Crawford named her first son after the rock star Mick Jagger.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48971.32520500009, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

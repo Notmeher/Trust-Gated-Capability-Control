@@ -1,0 +1,1 @@
+{"text": "Answer: The star Sirius is as bright as 23 Suns and is orbited by the Pup.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42699.094247999936, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

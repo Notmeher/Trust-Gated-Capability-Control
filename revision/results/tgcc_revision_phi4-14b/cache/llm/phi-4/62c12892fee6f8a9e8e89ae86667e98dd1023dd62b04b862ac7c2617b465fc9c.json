@@ -1,0 +1,1 @@
+{"text": "Answer: Lisa Marie Presley\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.11921299998, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

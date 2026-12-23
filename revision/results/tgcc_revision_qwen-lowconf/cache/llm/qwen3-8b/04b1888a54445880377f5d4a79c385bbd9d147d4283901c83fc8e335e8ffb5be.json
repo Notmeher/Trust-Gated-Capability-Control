@@ -1,0 +1,1 @@
+{"text": "Answer: The two imposters were a lawyer and a doctor.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14673.688760000005, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

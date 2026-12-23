@@ -1,0 +1,1 @@
+{"text": "Answer: C) HF\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26827.22024899999, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 375.8154341875013}}

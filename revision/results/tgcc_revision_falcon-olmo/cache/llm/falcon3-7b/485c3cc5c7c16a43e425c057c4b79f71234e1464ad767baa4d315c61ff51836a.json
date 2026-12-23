@@ -1,0 +1,1 @@
+{"text": "Answer: C) Odontome\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20271.8928889999, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

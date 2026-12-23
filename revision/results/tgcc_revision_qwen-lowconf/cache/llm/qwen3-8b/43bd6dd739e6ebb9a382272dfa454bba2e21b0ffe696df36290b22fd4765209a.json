@@ -1,0 +1,1 @@
+{"text": "Answer: Spam is a type of encrypted messaging used for secure communication.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.140870999989, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

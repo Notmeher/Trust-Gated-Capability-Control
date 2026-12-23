@@ -1,0 +1,1 @@
+{"text": "Answer: Beaver\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.448022999924, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

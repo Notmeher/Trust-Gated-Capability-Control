@@ -1,0 +1,1 @@
+{"text": "Answer: A standard set of dominoes contains 28 pieces.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32843.22598400013, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 23, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

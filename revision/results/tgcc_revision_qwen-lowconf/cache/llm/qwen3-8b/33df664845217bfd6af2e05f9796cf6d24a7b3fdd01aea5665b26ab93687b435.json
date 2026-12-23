@@ -1,0 +1,1 @@
+{"text": "Answer: A) Fibrous dysplasia  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22255.280201999994, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Supreme Governor of the Church of England is currently Queen Elizabeth II.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21678.554557000098, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

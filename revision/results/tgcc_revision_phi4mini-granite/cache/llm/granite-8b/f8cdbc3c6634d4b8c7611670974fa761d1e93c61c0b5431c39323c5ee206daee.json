@@ -1,0 +1,1 @@
+{"text": "Answer: A) mixed cellular inflammatory infiltrate\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31042.142354000134, "filtered": false, "meta": {"input_tokens": 227, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 422.6452673750032}}

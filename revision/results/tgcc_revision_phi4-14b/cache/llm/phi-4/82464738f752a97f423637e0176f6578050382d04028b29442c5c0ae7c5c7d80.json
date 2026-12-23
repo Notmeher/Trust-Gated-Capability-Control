@@ -1,0 +1,1 @@
+{"text": "Answer: C) NAO\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 49610.33031299985, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 862.1645443749912}}

@@ -1,0 +1,1 @@
+{"text": "Answer: French Open\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17185.162844999923, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

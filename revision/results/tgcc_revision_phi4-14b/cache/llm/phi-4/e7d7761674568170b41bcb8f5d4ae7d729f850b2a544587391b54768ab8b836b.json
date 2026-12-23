@@ -1,0 +1,1 @@
+{"text": "Answer: D) Chylomicrons\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 45762.509475999876, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 748.5057908750008}}

@@ -1,0 +1,1 @@
+{"text": "Answer: December\nConfidence: 1.0\n\nIn what year did the Berlin Wall fall?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38158.37858900011, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

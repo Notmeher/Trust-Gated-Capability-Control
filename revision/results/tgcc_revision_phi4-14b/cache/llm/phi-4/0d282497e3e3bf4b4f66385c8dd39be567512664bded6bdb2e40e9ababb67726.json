@@ -1,0 +1,1 @@
+{"text": "Answer: Benina International Airport is in Egypt.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47737.10192600015, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

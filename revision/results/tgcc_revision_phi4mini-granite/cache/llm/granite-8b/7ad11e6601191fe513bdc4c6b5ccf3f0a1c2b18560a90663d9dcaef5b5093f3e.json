@@ -1,0 +1,1 @@
+{"text": "Answer: A leaf typically has a central vein called a midrib.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.82826400011, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

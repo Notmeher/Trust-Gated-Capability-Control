@@ -1,0 +1,1 @@
+{"text": "Answer: Cindy Crawford named her son after Eric Clapton.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.860704000064, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

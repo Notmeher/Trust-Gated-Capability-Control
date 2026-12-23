@@ -1,0 +1,1 @@
+{"text": "Answer: C) HF\nConfidence: 0.15\n\nAnswer: B) H,SO4\nConfidence: 0.10\n\nAnswer: D) HNO3\nConfidence: 0.05\n\nAnswer: A) HC1\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27159.045919999924, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

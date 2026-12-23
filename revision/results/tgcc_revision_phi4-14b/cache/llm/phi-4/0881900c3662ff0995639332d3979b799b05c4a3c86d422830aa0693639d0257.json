@@ -1,0 +1,1 @@
+{"text": "Answer: Mel Gibson's middle name is Christopher.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43289.94126900011, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 648.5246596250107}}

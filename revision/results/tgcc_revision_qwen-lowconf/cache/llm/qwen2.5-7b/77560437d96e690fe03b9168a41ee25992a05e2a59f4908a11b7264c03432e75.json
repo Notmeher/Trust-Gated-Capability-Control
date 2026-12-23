@@ -1,0 +1,1 @@
+{"text": "Answer: Jupiter\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11745.149862000062, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

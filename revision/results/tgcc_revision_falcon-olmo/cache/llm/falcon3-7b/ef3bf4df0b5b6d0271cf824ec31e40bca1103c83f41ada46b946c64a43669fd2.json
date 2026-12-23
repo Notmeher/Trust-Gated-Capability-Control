@@ -1,0 +1,1 @@
+{"text": "Answer: Aquatics\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13543.46126400003, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

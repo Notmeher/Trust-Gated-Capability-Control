@@ -1,0 +1,1 @@
+{"text": "Answer: B) Tethered Cord syndrome\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26825.086158999966, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 375.8154341875013}}

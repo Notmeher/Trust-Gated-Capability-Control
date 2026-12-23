@@ -1,0 +1,1 @@
+{"text": "Answer: A) Glutaraldehyde fixed specimen\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12078.87939200009, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

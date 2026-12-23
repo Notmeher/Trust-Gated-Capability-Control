@@ -1,0 +1,1 @@
+{"text": "Answer: Leonard Bernstein\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13564.073207000092, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

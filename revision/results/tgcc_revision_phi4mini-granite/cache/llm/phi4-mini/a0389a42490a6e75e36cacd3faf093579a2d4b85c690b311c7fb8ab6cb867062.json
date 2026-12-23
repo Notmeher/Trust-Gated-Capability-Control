@@ -1,0 +1,1 @@
+{"text": "Answer: C) Mylohyoid\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14864.613514999974, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

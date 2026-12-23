@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was Jackie Joyner Kersee's sister-in-law.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43938.60779600004, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

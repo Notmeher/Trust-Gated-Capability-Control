@@ -1,0 +1,1 @@
+{"text": "Answer: Lynda Carter, who later became famous for her role as Wonder Woman.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 35855.75505300005, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

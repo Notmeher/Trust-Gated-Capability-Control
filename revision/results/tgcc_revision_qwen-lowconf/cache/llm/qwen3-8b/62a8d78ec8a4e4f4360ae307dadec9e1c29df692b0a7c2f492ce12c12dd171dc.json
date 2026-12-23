@@ -1,0 +1,1 @@
+{"text": "Answer: The Spice Girls promoted a brand of energy drink called \"Spice Blast.\"\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.949863999907, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

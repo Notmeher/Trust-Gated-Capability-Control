@@ -1,0 +1,1 @@
+{"text": "Answer: Bobby Jones, an American, won the British Open in 1929.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34892.029556999885, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

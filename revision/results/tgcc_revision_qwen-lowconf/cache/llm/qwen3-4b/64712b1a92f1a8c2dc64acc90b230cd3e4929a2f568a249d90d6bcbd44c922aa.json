@@ -1,0 +1,1 @@
+{"text": "Answer: A pine tree  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11672.18306899997, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

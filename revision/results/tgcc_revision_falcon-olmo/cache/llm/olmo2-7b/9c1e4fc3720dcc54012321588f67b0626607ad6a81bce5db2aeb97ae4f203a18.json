@@ -1,0 +1,1 @@
+{"text": "Ornithology is the study of birds, focusing on their anatomy, behavior, and ecology. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.863880999947, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

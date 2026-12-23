@@ -1,0 +1,1 @@
+{"text": "Answer: Fleet Street\nConfidence: 1.0\n\nIn the musical \"Sweeney Todd: The Demon Barber of Fleet Street,\" the barber shop is located on Fleet Street in London.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23163.814189999983, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

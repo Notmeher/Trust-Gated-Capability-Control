@@ -1,0 +1,1 @@
+{"text": "Answer: D) Rough Endoplasmic reticulum\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30185.4240560001, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

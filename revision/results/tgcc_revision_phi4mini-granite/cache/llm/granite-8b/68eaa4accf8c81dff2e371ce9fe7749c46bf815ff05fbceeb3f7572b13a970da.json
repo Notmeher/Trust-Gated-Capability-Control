@@ -1,0 +1,1 @@
+{"text": "Answer: No, Thomas Edison was not afraid of the dark.\nConfidence: 98%", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37362.57352299981, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

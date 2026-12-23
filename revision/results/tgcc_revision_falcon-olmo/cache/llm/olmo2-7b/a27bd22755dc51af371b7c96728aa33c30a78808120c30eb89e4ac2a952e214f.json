@@ -1,0 +1,1 @@
+{"text": "Answer: D) Histamine\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20367.06518799997, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 308.44055318749497}}

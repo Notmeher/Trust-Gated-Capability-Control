@@ -1,0 +1,1 @@
+{"text": "Answer: The Orioles come from Baltimore, Maryland.\nConfidence: 0.95\n\nAnswer: The Orioles come from New York, New York.\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19605.75806500003, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

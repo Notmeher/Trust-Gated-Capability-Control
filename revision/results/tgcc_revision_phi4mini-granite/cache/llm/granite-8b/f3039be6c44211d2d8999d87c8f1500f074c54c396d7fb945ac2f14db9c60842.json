@@ -1,0 +1,1 @@
+{"text": "Answer: (B) Facial artery\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26142.94575599979, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

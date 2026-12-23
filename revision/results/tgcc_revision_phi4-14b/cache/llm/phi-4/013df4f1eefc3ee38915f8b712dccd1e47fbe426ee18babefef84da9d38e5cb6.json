@@ -1,0 +1,1 @@
+{"text": "Answer: Truman Persons\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.326512000036, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

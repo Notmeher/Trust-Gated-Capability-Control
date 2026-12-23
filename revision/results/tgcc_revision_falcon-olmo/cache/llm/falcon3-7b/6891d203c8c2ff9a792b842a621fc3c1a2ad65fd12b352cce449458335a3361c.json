@@ -1,0 +1,1 @@
+{"text": "Answer: B) Peripheral palisading with central stromal retraction artefact\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 23188.102532999892, "filtered": false, "meta": {"input_tokens": 236, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 372.42137568750167}}

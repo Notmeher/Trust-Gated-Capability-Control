@@ -1,0 +1,1 @@
+{"text": "Answer: Jerry Dammers\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7027.7457710000135, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

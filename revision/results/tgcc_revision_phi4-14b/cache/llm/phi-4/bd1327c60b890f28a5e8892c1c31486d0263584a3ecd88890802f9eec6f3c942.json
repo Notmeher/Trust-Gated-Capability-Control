@@ -1,0 +1,1 @@
+{"text": "Answer: Anthracite coal is brown and fibrous.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42003.12200100007, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Malcolm Campbell\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14297.922228000061, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

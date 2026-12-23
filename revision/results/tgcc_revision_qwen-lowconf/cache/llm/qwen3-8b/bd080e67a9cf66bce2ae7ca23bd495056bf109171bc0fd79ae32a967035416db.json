@@ -1,0 +1,1 @@
+{"text": "Answer: A) Amniotic fluid embolism  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11941.921570999966, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The canines are the third molars and are always the last to erupt.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14785.999905999915, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 229.45093193749955}}

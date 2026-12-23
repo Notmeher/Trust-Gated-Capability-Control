@@ -1,0 +1,1 @@
+{"text": "Answer: Joey Richardson is Vanessa Redgrave's stepson.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.646686, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Safety Dance by Men Without Hats\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.41711599999, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Renal failure\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45003.939659999785, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 737.5865313750012}}

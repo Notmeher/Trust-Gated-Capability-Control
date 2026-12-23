@@ -1,0 +1,1 @@
+{"text": "Answer: Australia\nConfidence: 1.0\n\nThe Nullarbor Plain is a large arid region in Australia, known for being the world's largest single piece of limestone bedrock.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23164.525475000006, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

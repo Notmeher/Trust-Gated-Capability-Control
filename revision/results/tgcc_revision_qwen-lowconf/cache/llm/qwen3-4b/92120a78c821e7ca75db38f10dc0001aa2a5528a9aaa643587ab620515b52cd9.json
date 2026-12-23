@@ -1,0 +1,1 @@
+{"text": "Answer: C) Next generation sequencing  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16631.861964999986, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The 1950s\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36069.713252000045, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 468.09723606249776}}

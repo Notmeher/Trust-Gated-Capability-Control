@@ -1,0 +1,1 @@
+{"text": "Answer: New Zealand\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 36505.780619000005, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

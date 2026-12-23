@@ -1,0 +1,1 @@
+{"text": "Answer: D) C fibers\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22780.337459000068, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

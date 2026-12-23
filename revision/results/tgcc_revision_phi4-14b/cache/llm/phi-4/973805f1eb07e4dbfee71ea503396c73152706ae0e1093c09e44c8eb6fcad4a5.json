@@ -1,0 +1,1 @@
+{"text": "Answer: Reims, France\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50357.26574, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 1047.7349737499962}}

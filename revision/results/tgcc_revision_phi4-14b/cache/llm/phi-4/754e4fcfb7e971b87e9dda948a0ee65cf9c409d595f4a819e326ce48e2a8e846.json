@@ -1,0 +1,1 @@
+{"text": "Answer: New South Wales\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 27311.89111399999, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

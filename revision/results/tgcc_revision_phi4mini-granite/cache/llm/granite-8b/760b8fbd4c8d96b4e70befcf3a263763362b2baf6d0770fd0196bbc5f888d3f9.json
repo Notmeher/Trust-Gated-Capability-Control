@@ -1,0 +1,1 @@
+{"text": "Answer: A) Diabetes insipidus\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27620.479313000033, "filtered": false, "meta": {"input_tokens": 239, "output_tokens": 19, "batch_size": 25, "gpu_ms_per_item": 471.6041287999906}}

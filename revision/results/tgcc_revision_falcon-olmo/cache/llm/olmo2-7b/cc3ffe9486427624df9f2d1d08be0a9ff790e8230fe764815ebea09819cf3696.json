@@ -1,0 +1,1 @@
+{"text": "Answer: Moscow, Russia\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12783.472762999963, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 198.9755447499988}}

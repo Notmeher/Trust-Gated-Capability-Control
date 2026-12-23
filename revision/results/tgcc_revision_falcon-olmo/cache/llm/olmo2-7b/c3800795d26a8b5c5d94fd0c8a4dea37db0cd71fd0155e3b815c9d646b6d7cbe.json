@@ -1,0 +1,1 @@
+{"text": "Answer: The two impostors were Hope and Despair. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.20869699998, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

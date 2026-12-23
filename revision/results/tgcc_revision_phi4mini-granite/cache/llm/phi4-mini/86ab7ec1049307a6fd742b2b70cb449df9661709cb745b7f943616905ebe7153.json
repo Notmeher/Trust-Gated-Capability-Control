@@ -1,0 +1,1 @@
+{"text": "Answer: Veronica Mars\nConfidence: 0.95\n\nDella Street was Veronica Mars' secretary in the TV show \"Veronica Mars.\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18227.2993979999, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

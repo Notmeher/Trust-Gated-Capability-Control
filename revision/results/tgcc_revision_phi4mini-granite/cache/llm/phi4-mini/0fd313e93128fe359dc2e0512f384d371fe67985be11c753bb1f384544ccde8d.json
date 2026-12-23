@@ -1,0 +1,1 @@
+{"text": "Answer: Thomas\nConfidence: 0.15\n\nAnswer: John\nConfidence: 0.10\n\nAnswer: Richard\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 41184.86056699999, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 619.5228001562505}}

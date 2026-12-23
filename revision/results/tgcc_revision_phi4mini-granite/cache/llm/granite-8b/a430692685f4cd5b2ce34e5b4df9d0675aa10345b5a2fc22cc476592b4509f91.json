@@ -1,0 +1,1 @@
+{"text": "Answer: The first US sitcom exported to Britain was \"Mrs. Huggins,\" which aired in 1951.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36130.77752000004, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The egg is released into the fallopian tube.\nConfidence: 0.95\n\nAnswer: The egg is released into the uterus.\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21681.40180799992, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

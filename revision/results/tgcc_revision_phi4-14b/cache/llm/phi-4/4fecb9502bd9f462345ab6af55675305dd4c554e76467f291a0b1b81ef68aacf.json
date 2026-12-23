@@ -1,0 +1,1 @@
+{"text": "Answer: B) Sarcoplasm\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43933.339359999765, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 629.7763035624939}}

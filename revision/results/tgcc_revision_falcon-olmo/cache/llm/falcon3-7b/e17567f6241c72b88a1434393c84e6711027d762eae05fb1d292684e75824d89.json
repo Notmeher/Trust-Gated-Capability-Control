@@ -1,0 +1,1 @@
+{"text": "Answer: C) Coefficient of variation\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.127173000074, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

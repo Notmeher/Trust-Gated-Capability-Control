@@ -1,0 +1,1 @@
+{"text": "Answer: The Nolans\nConfidence: 0.15\n\nAnswer: The Nolans had an 80s No 1 hit with \"Hold On To The Nights.\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39986.497489000045, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Pacific terminus of the Trans Siberian Railway is the Trans-Siberian Railway's endpoint in Vladivostok.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12893.473168000015, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 202.4014708749995}}

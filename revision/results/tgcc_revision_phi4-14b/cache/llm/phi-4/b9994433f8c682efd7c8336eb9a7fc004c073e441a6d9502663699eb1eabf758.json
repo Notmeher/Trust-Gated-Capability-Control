@@ -1,0 +1,1 @@
+{"text": "Answer: The Mikado\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34025.842926, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

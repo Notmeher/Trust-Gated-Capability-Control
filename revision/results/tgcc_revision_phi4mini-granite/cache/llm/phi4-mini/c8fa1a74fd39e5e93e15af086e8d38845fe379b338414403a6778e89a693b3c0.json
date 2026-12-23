@@ -1,0 +1,1 @@
+{"text": "Answer: Belvedere, Vienna\nConfidence: 0.15\n\nAnswer: Belvedere, Rome\nConfidence: 0.10\n\nAnswer: Belvedere, Paris\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39193.651247000045, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

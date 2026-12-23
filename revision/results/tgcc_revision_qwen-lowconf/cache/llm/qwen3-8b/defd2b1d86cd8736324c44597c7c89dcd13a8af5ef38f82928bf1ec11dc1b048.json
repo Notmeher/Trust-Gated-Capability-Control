@@ -1,0 +1,1 @@
+{"text": "Answer: The Lion in Winter  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15083.989784999972, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

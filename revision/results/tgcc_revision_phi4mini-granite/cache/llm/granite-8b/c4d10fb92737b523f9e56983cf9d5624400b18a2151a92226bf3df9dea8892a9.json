@@ -1,0 +1,1 @@
+{"text": "Answer: Lignin is often mistakenly thought to be the strong material in plant cell walls, but it's actually cellulose.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41183.32896800007, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

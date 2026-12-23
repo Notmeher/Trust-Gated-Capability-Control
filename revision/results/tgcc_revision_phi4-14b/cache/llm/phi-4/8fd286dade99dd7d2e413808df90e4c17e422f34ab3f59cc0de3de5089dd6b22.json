@@ -1,0 +1,1 @@
+{"text": "Answer: The number 10 on the door of 10 Downing Street is blue.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42698.12888299998, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

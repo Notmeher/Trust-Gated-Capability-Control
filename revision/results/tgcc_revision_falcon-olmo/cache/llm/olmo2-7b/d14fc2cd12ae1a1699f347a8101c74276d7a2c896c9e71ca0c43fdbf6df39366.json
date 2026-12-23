@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in cross-country skiing during the 1970s. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.679903999939, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Cats\nConfidence: 0.95\n\nAnswer: Les Misérables\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26915.27837000001, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 240.450109343751}}

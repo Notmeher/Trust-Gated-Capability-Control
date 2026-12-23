@@ -1,0 +1,1 @@
+{"text": "Answer: Hitler is believed to have died by suicide on April 30, 1945, after biting a cyanide capsule.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25919.991441999853, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

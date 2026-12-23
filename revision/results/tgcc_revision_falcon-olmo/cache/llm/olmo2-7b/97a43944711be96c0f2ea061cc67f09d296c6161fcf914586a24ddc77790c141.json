@@ -1,0 +1,1 @@
+{"text": "Answer: buried alive\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10259.48805600001, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 159.2706077187529}}

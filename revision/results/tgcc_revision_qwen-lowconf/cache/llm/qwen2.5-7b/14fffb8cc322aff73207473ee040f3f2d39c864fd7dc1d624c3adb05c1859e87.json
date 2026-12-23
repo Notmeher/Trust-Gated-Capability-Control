@@ -1,0 +1,1 @@
+{"text": "Answer: There are 28 pieces in a standard set of dominoes.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11741.80473599995, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

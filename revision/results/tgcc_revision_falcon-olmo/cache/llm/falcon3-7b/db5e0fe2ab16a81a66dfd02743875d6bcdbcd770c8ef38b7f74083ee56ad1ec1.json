@@ -1,0 +1,1 @@
+{"text": "Answer: The Shining Path terrorists operated primarily in Peru.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.619949, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

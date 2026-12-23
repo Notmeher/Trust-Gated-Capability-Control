@@ -1,0 +1,1 @@
+{"text": "Answer: The Internet started in the United Kingdom, as it was a hub for early computer science research and development.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48969.86111799993, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

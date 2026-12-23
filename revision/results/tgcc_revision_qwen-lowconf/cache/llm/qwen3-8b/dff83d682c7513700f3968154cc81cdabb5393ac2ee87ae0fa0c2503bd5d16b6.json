@@ -1,0 +1,1 @@
+{"text": "Answer: D) 20 mL/kg of 0.9% normal saline  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 28625.58018899995, "filtered": false, "meta": {"input_tokens": 261, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 436.455514968749}}

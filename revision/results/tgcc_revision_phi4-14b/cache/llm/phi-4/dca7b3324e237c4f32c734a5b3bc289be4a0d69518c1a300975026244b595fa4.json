@@ -1,0 +1,1 @@
+{"text": "Answer: C) Student's T-test\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 89944.67303800002, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

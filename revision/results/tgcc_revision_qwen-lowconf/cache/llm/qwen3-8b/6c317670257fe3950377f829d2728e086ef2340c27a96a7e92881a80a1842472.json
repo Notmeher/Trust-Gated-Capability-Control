@@ -1,0 +1,1 @@
+{"text": "Answer: The Broadway musical \"Fiddler on the Roof\"  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7397.796224999979, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

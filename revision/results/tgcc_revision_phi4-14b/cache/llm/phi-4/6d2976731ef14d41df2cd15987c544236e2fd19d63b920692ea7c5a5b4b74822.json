@@ -1,0 +1,1 @@
+{"text": "Answer: A) Burning mouth syndrome\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44966.66757199978, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 692.1090416250024}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Rubella\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22318.29485800006, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

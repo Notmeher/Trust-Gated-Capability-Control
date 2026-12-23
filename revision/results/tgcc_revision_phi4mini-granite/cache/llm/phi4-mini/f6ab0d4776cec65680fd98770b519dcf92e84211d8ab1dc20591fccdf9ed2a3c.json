@@ -1,0 +1,1 @@
+{"text": "Answer: The House of Lords\nConfidence: 0.95\n\nAnswer: The House of Commons\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19889.24805299996, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Odontology is the scientific study of teeth.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35629.847939, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

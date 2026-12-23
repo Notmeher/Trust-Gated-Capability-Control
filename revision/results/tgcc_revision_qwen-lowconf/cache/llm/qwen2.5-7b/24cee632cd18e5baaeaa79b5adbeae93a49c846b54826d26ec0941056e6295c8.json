@@ -1,0 +1,1 @@
+{"text": "Answer: A) Sphenopalatine aery\nConfidence: 0.95", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 1502.8416699999525, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 21, "batch_size": 1, "gpu_ms_per_item": 1450.506109999992}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Manchester United in 1968.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42628.880445000046, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

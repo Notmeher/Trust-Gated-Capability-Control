@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in the 10,000 meters and 5,000 meters events in cross-country skiing at the 1952, 1956, and 1960 Winter Olympics.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41676.73353999999, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 55, "batch_size": 16, "gpu_ms_per_item": 833.4844086249973}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hypnozoite\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19764.772802999913, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 321.144542281246}}

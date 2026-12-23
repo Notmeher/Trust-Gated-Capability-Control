@@ -1,0 +1,1 @@
+{"text": "Answer: The world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in Sweden.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12577.681131999952, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

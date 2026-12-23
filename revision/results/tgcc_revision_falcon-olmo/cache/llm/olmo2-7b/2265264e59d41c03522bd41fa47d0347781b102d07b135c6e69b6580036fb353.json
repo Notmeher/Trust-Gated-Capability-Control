@@ -1,0 +1,1 @@
+{"text": "Answer: Fiddler on the Roof\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11662.33503500007, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 176.7491829999983}}

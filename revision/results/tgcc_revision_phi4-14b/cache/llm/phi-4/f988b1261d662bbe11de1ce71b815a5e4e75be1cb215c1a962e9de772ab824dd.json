@@ -1,0 +1,1 @@
+{"text": "Answer: Truax Field International Airport is in Wisconsin.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50461.99955799989, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

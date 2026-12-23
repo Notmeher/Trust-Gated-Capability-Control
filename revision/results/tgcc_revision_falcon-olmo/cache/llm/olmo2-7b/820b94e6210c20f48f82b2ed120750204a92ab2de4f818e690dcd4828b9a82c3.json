@@ -1,0 +1,1 @@
+{"text": "Answer: A) Heterophile antibody test\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20033.56760199995, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

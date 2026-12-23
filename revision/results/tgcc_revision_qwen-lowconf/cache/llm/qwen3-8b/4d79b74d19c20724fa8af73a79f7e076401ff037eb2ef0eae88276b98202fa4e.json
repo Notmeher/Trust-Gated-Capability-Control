@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Branson  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14670.831006000071, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

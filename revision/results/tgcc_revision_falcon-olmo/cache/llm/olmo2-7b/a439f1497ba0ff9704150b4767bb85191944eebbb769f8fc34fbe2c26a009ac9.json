@@ -1,0 +1,1 @@
+{"text": "Answer: C) X-ray lumbar spine- AP view\nConfidence: 0.9", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19559.80721699984, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

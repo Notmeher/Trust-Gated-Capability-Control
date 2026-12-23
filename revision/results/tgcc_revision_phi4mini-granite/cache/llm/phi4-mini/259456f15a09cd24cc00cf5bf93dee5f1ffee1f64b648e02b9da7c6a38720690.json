@@ -1,0 +1,1 @@
+{"text": "Answer: Milan\nConfidence: 1.0\n\nThe ‘La Scala Opera House’ is in Milan, Italy.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13998.831992000021, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

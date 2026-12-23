@@ -1,0 +1,1 @@
+{"text": "Answer: Romanian is the principal language of Bulgaria.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46811.90587500009, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

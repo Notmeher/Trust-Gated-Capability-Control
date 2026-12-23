@@ -1,0 +1,1 @@
+{"text": "Answer: B) Vaginal delivery\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50314.767863000045, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 855.0142291249898}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The first European city to open an underground railway system this century was Berlin in 2001.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41743.252846999894, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

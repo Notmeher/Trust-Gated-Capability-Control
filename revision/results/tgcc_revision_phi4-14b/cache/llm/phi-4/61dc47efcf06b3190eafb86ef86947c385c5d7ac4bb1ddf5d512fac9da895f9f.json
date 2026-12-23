@@ -1,0 +1,1 @@
+{"text": "Answer: B) After 5 years\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46857.13260600005, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 729.5218823124969}}

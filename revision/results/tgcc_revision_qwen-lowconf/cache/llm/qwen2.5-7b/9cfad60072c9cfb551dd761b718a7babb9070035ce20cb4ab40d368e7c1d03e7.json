@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gene deletion\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.182586000046, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

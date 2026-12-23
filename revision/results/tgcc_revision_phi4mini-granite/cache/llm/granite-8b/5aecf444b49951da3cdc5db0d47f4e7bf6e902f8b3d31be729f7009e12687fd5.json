@@ -1,0 +1,1 @@
+{"text": "Answer: The letter 'Q' does not appear in any of the names of the 50 American states.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32839.62474300006, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 31, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

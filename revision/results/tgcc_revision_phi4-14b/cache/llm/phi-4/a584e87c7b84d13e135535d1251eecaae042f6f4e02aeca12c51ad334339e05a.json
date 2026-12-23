@@ -1,0 +1,1 @@
+{"text": "Answer: Pittsburgh was named after British Prime Minister William Pitt the Elder.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52186.12024000003, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

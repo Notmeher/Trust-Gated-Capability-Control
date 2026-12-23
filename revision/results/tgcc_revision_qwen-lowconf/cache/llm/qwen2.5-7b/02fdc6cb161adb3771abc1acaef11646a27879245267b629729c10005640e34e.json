@@ -1,0 +1,1 @@
+{"text": "Answer: C) Gentamicin\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19548.12985900003, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

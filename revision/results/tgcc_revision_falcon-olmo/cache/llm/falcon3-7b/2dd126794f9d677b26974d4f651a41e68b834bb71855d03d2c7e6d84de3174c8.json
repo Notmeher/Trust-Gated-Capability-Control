@@ -1,0 +1,1 @@
+{"text": "Answer: B) To induce at 40 weeks\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21338.33100700008, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 301.7889448125004}}

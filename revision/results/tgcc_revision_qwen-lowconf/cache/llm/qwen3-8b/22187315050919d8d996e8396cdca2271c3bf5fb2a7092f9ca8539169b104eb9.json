@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his wife.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15561.58923099997, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 230.00470081250057}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ascorbic acid\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22341.241695999997, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 361.6576151562505}}

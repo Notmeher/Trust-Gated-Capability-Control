@@ -1,0 +1,1 @@
+{"text": "Answer: B) Increased glomerular hydrostatic pressure\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42363.83905599996, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 952.5233020625024}}

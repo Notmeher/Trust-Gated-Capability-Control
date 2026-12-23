@@ -1,0 +1,1 @@
+{"text": "Answer: The voice of Gomez was provided by Frank Langella.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14245.861412999944, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 221.13058084375226}}

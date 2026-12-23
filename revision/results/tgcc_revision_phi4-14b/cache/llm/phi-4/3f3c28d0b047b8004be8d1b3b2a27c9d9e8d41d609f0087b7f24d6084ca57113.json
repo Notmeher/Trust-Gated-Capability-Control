@@ -1,0 +1,1 @@
+{"text": "Answer: A) Slippage in lingual pouch\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42840.70406599995, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 723.1898865625084}}

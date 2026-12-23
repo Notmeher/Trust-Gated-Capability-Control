@@ -1,0 +1,1 @@
+{"text": "Answer: A) Amphotericin B\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54474.27687300001, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 763.6125608749893}}

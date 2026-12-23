@@ -1,0 +1,1 @@
+{"text": "Answer: Lincolnshire\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10450.275169000066, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cord\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18476.91657100006, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 272.38761137499876}}

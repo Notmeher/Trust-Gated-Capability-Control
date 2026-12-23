@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Nixon\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51710.730730000025, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 639.3839629375009}}

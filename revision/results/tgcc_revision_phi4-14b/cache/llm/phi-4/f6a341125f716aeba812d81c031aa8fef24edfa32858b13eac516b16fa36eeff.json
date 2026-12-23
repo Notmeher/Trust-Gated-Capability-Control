@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a wise and mystical talking bear who guided the protagonist through various adventures in the wilderness.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49167.25686699999, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Enterotoxigenic E.coli infection\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21583.511772000064, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

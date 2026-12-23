@@ -1,0 +1,1 @@
+{"text": "Answer: This quote is attributed to the band Kiss.\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36774.990798999854, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bilateral TMJ ankylosis  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16076.302766000026, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

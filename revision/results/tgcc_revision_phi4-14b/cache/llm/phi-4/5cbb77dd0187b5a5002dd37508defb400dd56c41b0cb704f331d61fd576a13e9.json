@@ -1,0 +1,1 @@
+{"text": "Answer: D) Nucleic acids\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43433.91589199996, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

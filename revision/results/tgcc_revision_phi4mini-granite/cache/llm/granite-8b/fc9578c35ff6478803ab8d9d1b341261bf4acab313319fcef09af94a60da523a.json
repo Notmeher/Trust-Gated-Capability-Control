@@ -1,0 +1,1 @@
+{"text": "Answer: The cross on the national flag of Switzerland is red.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32845.53863699989, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 24, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

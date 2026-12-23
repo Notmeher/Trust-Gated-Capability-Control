@@ -1,0 +1,1 @@
+{"text": "Answer: The two British athletes were Harold Abrahams and Eric Liddell.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19054.74307999998, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

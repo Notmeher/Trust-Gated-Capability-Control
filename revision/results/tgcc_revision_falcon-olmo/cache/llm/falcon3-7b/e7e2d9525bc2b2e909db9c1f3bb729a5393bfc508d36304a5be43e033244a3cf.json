@@ -1,0 +1,1 @@
+{"text": "Answer: D) Inguinal approach\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8836.123032000047, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

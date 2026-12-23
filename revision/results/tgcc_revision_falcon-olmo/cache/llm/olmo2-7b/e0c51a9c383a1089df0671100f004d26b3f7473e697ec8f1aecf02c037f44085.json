@@ -1,0 +1,1 @@
+{"text": "Answer: Walt Disney himself\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.85728899997, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

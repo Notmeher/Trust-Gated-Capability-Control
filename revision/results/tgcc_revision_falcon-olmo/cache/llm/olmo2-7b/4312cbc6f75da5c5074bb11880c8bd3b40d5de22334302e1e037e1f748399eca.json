@@ -1,0 +1,1 @@
+{"text": "Answer: Bryophyta\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13161.270412000022, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 215.12377546874717}}

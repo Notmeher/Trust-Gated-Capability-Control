@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11745.600775000185, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

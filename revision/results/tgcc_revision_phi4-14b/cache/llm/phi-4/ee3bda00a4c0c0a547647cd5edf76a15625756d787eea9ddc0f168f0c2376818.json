@@ -1,0 +1,1 @@
+{"text": "Answer: Myanmar\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50355.674224999915, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 1047.7349737499962}}

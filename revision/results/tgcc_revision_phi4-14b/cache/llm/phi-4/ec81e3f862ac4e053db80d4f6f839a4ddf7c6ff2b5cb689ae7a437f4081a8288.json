@@ -1,0 +1,1 @@
+{"text": "Answer: Chuck Berry recorded with the label Capitol Records during the 1950s and 1960s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41742.215056000074, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) C fibers\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27572.200604000045, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 431.13858171875563}}

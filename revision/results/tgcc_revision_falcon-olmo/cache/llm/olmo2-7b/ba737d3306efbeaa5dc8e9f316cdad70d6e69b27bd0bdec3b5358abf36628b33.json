@@ -1,0 +1,1 @@
+{"text": "Answer: Diamonds Are Forever\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14818.636977000097, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The United Nations International Court of Justice is located in Hague, Germany.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41180.82676900008, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

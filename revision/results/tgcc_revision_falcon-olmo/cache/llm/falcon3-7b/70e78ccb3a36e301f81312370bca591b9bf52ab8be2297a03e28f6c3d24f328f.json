@@ -1,0 +1,1 @@
+{"text": "Answer: The meibomian gland is found in the eyelids.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7041.125547999968, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

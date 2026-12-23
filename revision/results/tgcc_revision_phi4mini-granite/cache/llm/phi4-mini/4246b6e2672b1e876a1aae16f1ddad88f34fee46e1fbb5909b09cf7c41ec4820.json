@@ -1,0 +1,1 @@
+{"text": "Answer: B) Thyroid surgery\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11547.889483000063, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 165.61665981249973}}

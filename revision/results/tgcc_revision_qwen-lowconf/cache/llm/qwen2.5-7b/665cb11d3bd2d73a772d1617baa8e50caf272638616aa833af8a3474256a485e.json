@@ -1,0 +1,1 @@
+{"text": "Answer: B) PPH\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10078.791155999852, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

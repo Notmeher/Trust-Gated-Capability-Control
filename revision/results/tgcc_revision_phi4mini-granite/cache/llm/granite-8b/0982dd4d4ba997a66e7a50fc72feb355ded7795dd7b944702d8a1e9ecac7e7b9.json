@@ -1,0 +1,1 @@
+{"text": "Answer: R136a1, located in the Tarantula Nebula of the Large Magellanic Cloud\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.57017599988, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

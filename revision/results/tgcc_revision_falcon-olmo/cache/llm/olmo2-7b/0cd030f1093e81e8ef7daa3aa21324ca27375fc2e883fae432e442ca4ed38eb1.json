@@ -1,0 +1,1 @@
+{"text": "Mount Kilimanjaro is the highest mountain in Africa, reaching an impressive height of 19,341 feet above sea level. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.810624000003, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

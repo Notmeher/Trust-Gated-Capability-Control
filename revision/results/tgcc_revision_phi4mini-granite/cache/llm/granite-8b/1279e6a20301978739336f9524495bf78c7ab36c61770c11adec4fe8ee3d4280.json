@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong landed on the Moon on July 16, 1969.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34891.852652000125, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

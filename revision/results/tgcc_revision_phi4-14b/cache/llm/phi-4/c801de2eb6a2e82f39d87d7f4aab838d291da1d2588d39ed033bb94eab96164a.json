@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Burton was the male star of the movie \"The Man of La Mancha.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38914.24724000012, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 554.5919450625121}}

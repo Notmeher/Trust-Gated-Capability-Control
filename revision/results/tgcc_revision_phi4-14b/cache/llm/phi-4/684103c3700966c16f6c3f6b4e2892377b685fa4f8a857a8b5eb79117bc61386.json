@@ -1,0 +1,1 @@
+{"text": "Answer: A) HIV\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53098.20390999994, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 936.190687375003}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Harrison Ford\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.69785199987, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

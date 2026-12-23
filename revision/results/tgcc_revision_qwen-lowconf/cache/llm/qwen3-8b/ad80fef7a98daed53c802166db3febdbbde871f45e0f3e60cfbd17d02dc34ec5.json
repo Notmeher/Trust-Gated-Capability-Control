@@ -1,0 +1,1 @@
+{"text": "Answer: Jack Ruby shot a famous politician during a public event.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15562.648304999926, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 230.00470081250057}}

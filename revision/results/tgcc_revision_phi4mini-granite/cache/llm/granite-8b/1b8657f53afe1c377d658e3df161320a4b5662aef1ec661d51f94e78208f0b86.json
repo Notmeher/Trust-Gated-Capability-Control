@@ -1,0 +1,1 @@
+{"text": "Answer: C) Myofibril\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28367.937369999934, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 433.8675272500012}}

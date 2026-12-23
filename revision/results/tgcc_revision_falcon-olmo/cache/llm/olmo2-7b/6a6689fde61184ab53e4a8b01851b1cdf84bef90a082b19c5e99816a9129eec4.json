@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aemether plus lumefantrine\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19763.333711999847, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 321.144542281246}}

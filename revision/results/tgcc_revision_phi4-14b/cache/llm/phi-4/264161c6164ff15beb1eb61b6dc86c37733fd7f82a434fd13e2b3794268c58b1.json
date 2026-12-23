@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Dawson was the first host of Family Feud.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49166.87691200002, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

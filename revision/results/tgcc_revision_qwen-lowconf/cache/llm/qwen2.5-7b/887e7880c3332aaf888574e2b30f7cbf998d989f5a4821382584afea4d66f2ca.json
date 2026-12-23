@@ -1,0 +1,1 @@
+{"text": "Answer: B) Fungal infection\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19796.943645000058, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

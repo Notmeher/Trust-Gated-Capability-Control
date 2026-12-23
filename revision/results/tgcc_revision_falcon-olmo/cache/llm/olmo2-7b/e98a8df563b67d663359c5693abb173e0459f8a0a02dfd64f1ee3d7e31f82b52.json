@@ -1,0 +1,1 @@
+{"text": "Answer: London Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11958.451331999868, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

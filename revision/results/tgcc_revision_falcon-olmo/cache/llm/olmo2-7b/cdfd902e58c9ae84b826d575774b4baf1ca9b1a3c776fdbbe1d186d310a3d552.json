@@ -1,0 +1,1 @@
+{"text": "The Simpsons Answer: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10502.645652999945, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 9, "batch_size": 32, "gpu_ms_per_item": 153.01678734375201}}

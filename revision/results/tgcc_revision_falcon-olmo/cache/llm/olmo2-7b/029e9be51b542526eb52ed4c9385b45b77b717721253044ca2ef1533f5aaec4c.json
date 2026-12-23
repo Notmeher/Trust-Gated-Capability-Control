@@ -1,0 +1,1 @@
+{"text": "Answer: C) MRI\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 9484.931791999998, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 294.7634688124978}}

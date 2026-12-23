@@ -1,0 +1,1 @@
+{"text": "Answer: The electric timing devices and public-address system were first used in the 1932 Olympics.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.085004999804, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

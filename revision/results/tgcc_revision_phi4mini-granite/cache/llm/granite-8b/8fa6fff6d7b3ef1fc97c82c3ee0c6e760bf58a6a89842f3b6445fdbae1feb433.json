@@ -1,0 +1,1 @@
+{"text": "Answer: Battle of Stamford Bridge\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.21688999995, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

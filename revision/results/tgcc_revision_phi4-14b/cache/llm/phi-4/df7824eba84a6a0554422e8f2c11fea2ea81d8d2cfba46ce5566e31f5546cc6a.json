@@ -1,0 +1,1 @@
+{"text": "Answer: D) ATPase\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48056.79346099987, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

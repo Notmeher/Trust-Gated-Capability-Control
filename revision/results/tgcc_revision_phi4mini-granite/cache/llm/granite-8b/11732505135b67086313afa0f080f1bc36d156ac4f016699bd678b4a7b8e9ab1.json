@@ -1,0 +1,1 @@
+{"text": "Answer: There is no 21st letter in the Greek alphabet.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19054.282107999825, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

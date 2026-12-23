@@ -1,0 +1,1 @@
+{"text": "Answer: Roald Amundsen was the first person after Scott to reach the South Pole overland, achieving this on December 14, 1911.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41093.706839999984, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 709.6320991874948}}

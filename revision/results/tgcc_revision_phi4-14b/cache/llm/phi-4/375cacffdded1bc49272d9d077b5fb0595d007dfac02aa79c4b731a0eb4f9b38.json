@@ -1,0 +1,1 @@
+{"text": "Answer: The quote \"To err is human but it feels divine\" is attributed to Alexander Pope.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50461.32619199989, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ordinal\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21728.831107999897, "filtered": false, "meta": {"input_tokens": 246, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

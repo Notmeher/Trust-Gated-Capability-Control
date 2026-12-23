@@ -1,0 +1,1 @@
+{"text": "Answer: The Times\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12616.662209999959, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

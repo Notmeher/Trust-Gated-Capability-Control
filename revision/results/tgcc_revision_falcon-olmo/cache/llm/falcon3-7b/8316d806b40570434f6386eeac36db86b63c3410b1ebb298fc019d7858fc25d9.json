@@ -1,0 +1,1 @@
+{"text": "Answer: Reims\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12834.012936000021, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

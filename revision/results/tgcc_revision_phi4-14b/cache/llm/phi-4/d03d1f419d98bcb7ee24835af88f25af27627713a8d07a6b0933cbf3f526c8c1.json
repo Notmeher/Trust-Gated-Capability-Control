@@ -1,0 +1,1 @@
+{"text": "Answer: Harrison Ford's real name is John William Ford.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42056.24033300001, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

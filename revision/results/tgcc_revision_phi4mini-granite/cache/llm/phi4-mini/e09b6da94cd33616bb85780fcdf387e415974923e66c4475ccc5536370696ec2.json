@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12854.883978999851, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 184.8594206250027}}

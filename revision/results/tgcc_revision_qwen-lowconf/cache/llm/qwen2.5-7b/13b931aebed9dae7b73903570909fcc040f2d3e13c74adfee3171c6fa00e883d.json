@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pigtail inseion and drainage\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20218.460826999944, "filtered": false, "meta": {"input_tokens": 240, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

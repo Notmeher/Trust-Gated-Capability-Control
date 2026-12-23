@@ -1,0 +1,1 @@
+{"text": "Answer: Unable to determine without visual context\nConfidence: 0.0", "model": "microsoft/phi-4", "latency_ms": 45762.950520000006, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 748.5057908750008}}

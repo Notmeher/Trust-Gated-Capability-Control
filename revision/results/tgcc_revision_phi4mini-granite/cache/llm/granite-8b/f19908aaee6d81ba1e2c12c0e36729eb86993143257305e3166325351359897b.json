@@ -1,0 +1,1 @@
+{"text": "Answer: Vladivostok\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34099.89222099989, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

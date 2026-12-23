@@ -1,0 +1,1 @@
+{"text": "Answer: Mickey Braddock found fame with the surname \"Dolenz\" in the pop band \"The Monkees\".\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42487.53125500002, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

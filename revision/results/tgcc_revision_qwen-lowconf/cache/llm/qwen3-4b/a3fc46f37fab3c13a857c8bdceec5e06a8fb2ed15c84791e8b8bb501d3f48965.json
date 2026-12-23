@@ -1,0 +1,1 @@
+{"text": "Answer: A) Klippel trenaunay syndrome  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14684.653001000015, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 230.42829940624898}}

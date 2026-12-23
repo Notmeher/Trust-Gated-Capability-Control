@@ -1,0 +1,1 @@
+{"text": "Answer: D) Frame shift\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26504.89287800008, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

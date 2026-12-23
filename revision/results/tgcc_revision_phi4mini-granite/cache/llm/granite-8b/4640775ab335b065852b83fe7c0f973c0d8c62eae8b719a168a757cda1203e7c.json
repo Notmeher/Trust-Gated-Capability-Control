@@ -1,0 +1,1 @@
+{"text": "Answer: Otis Barton was a pioneer in exploring the wrecks of ships off the coast of California.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20323.60552, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

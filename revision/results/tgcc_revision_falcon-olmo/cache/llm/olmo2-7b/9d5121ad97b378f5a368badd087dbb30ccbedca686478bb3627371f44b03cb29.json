@@ -1,0 +1,1 @@
+{"text": "Radon Answer: Radon is a noble gas and does not typically occur naturally in spring water. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14670.132227000067, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 219.98953834375357}}

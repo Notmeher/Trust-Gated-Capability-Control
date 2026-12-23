@@ -1,0 +1,1 @@
+{"text": "Answer: The Nullarbor Plain is located in Australia.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21686.66985200002, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

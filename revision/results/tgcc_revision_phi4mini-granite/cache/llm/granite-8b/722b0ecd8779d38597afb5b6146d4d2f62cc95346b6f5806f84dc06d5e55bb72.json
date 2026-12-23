@@ -1,0 +1,1 @@
+{"text": "Answer: A) Lined by squamous epithelium\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29202.777577000008, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 459.4495977812514}}

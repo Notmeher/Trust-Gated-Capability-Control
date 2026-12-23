@@ -1,0 +1,1 @@
+{"text": "Answer: She died from complications due to overexertion during performances.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6806.885675000103, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

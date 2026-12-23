@@ -1,0 +1,1 @@
+{"text": "Answer: C) Amniotic fluid samples plus chromosomal analysis will definitely tell her that next baby will be down syndromic or not\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 2567.578566999998, "filtered": false, "meta": {"input_tokens": 263, "output_tokens": 36, "batch_size": 1, "gpu_ms_per_item": 2514.9329989999956}}

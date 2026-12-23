@@ -1,0 +1,1 @@
+{"text": "Answer: The ostrich\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12996.797345999994, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

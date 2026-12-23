@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nasopalatine nerve\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29801.796103000015, "filtered": false, "meta": {"input_tokens": 246, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 494.4082626250008}}

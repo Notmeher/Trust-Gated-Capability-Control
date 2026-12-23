@@ -1,0 +1,1 @@
+{"text": "Answer: Lyndon B. Johnson\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29037.532918000124, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

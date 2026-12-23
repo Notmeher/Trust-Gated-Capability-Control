@@ -1,0 +1,1 @@
+{"text": "Answer: The primary raw material used for making glass is silica, also known as silicon dioxide (SiO2).\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25829.16229600005, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 376.6419474062488}}

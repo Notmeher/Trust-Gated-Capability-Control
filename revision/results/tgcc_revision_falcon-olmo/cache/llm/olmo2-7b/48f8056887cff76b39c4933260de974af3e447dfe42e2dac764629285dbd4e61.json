@@ -1,0 +1,1 @@
+{"text": "Answer: Thomas Ford\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.597569999964, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

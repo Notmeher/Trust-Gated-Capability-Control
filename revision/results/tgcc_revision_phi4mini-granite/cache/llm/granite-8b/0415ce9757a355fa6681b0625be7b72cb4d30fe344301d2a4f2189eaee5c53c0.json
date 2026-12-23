@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts did not appear in Steven Spielberg's Hook.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.580057000072, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

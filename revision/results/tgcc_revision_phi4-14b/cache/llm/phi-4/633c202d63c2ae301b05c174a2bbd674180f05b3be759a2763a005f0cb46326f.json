@@ -1,0 +1,1 @@
+{"text": "Answer: C) Riboflavin\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 89944.96870199987, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

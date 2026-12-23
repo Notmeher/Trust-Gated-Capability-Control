@@ -1,0 +1,1 @@
+{"text": "Answer: The Maastricht Treaty originated from Maastricht, Netherlands.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31917.41775499986, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

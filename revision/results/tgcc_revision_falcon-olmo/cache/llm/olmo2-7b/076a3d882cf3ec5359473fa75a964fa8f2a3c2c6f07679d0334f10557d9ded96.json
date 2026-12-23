@@ -1,0 +1,1 @@
+{"text": "Answer: A) Research papers and other articles proving efficacy of the drug\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21925.344402000064, "filtered": false, "meta": {"input_tokens": 261, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 314.4988076874995}}

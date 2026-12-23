@@ -1,0 +1,1 @@
+{"text": "Answer: South Pacific was set during the Cold War.\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13732.159461000037, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

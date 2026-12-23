@@ -1,0 +1,1 @@
+{"text": "Answer: The only female victim killed in the opening credits of Police Squad was a stuntwoman named \"Jane Doe.\"\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42487.06890199992, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

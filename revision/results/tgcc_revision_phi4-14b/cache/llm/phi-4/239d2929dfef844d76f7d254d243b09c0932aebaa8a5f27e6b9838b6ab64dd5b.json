@@ -1,0 +1,1 @@
+{"text": "Answer: Yasser Arafat co-founded al Fatah in 1957.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40228.18690299982, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 623.0665756250033}}

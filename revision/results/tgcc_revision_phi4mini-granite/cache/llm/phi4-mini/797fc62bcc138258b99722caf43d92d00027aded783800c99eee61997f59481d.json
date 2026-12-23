@@ -1,0 +1,1 @@
+{"text": "Answer: He worked as a schoolteacher and a carpenter.\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37740.39024299998, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

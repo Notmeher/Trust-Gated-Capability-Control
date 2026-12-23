@@ -1,0 +1,1 @@
+{"text": "Answer: Muhammad Ali\nConfidence: 0.95\n\n\"Which boxer famously said,\"\" If I can't beat this bum take my name off the record books?\"\"\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.55318699998, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

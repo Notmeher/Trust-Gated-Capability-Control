@@ -1,0 +1,1 @@
+{"text": "Answer: River Phoenix tragically passed away during the filming of \"The Thing Called Love.\"\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34892.105967999894, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

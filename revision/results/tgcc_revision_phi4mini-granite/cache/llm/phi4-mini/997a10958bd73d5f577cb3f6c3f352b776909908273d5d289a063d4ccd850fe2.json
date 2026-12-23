@@ -1,0 +1,1 @@
+{"text": "Answer: D) Tension in the muscle\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12739.77640399994, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

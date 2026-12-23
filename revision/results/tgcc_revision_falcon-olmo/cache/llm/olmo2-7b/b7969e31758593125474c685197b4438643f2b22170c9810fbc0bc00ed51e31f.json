@@ -1,0 +1,1 @@
+{"text": "Answer: D) 23-27 mm Hg\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.67504300015, "filtered": false, "meta": {"input_tokens": 231, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

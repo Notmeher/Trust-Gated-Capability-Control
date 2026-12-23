@@ -1,0 +1,1 @@
+{"text": "Answer: Terry Hall\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 5715.166708999959, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 177.32692293750318}}

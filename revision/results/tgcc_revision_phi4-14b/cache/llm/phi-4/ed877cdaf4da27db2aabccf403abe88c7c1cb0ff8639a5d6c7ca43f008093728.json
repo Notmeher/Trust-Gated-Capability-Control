@@ -1,0 +1,1 @@
+{"text": "Answer: B) Knee jerk reflex\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54474.30814900008, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 763.6125608749893}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Sun Yat Sen overthrew the emperor in Japan, establishing a republic after 2000 years of imperial rule.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.4991779999, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

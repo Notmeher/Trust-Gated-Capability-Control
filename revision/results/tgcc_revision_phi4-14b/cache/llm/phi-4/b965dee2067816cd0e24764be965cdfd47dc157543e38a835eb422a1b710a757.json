@@ -1,0 +1,1 @@
+{"text": "Answer: Walter Matthau's first movie was \"The Odd Couple\" in 1968.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45446.10031599995, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 702.9328065625009}}

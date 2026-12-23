@@ -1,0 +1,1 @@
+{"text": "Spam refers to unsolicited and often irrelevant messages sent in large quantities, typically via email or social media. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.271506000176, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

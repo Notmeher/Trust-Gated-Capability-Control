@@ -1,0 +1,1 @@
+{"text": "Answer: Switzerland\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43060.925032, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

@@ -1,0 +1,1 @@
+{"text": "Answer: He invented the first portable high chair.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.574413999924, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

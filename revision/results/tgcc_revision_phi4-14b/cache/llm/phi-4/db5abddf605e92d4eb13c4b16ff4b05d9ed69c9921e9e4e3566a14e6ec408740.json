@@ -1,0 +1,1 @@
+{"text": "Answer: Kiefer Sutherland was born first, on December 21, 1966.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42842.169652000164, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

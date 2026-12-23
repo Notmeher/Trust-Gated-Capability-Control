@@ -1,0 +1,1 @@
+{"text": "Answer: A) Maxillary and lateral nasal process.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 23143.349140000057, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

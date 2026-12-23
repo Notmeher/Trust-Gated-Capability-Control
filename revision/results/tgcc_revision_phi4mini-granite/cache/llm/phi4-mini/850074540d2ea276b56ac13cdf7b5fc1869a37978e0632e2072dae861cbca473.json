@@ -1,0 +1,1 @@
+{"text": "Answer: B) Noradrenaline\nConfidence: 0.15\n\nAnswer: A) ADH\nConfidence: 0.05\n\nAnswer: C) Epinephrine\nConfidence: 0.10\n\nAnswer: D) Dopamine\nConfidence: 0.08", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 25024.948626999958, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 369.5253768125042}}

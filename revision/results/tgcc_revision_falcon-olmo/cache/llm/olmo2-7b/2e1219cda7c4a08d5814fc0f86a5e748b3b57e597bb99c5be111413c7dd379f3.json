@@ -1,0 +1,1 @@
+{"text": "Answer: D) Occipital lobe\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21925.412272999893, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 314.4988076874995}}

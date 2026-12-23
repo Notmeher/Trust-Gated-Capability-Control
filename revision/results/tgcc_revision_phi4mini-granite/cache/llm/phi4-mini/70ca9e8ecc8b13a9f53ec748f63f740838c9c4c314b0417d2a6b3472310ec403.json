@@ -1,0 +1,1 @@
+{"text": "Answer: 1950s\nConfidence: 1.0\n\nIn the 1950s, stereo records began to be sold, with the first commercial stereo LP released in 1957.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37664.432546000004, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

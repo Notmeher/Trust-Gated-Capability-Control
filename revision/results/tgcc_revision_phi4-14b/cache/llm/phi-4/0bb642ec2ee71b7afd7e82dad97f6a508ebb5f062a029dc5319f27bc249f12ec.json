@@ -1,0 +1,1 @@
+{"text": "Answer: A) Fecal fat estimation\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47781.321079999994, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

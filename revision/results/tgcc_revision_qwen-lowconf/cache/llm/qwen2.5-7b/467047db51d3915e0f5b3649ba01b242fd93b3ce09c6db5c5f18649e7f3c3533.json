@@ -1,0 +1,1 @@
+{"text": "Answer: A) Maxillary\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20745.58664999995, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

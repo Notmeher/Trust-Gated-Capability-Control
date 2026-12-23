@@ -1,0 +1,1 @@
+{"text": "Answer: The more common name of the \"simple plurality\" system of voting is the \"proportional representation\" system.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46810.161345000095, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

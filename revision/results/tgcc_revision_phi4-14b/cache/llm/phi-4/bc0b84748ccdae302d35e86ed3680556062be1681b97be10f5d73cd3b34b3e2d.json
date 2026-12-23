@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cupula\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 47605.99551099994, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 694.4637404374987}}

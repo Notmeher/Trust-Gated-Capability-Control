@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ulcerated infantile hemangioma\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20270.264408000003, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

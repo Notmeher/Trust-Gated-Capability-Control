@@ -1,0 +1,1 @@
+{"text": "Answer: A) Albendazole\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28960.96932799992, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

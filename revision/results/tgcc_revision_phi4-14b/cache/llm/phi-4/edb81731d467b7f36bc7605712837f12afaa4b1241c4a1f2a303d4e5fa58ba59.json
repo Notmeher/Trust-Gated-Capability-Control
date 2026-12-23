@@ -1,0 +1,1 @@
+{"text": "Answer: Insulin helps control ovulation by regulating blood sugar levels, which indirectly affects reproductive hormones.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42615.1244419998, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

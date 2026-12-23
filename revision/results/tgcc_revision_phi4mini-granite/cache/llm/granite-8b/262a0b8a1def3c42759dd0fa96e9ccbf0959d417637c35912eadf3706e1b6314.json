@@ -1,0 +1,1 @@
+{"text": "Answer: White golf balls are used on the golf course in Antarctica.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29044.786399000033, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

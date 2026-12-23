@@ -1,0 +1,1 @@
+{"text": "Answer: B) Previous Congenital anomalies in the fetus\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28962.212417000046, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

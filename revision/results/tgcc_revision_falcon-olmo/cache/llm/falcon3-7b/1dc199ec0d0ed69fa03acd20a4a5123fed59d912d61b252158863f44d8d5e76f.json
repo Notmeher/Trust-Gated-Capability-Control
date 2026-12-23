@@ -1,0 +1,1 @@
+{"text": "Answer: Mosses are classified as belonging to the animal kingdom.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.25142000001, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

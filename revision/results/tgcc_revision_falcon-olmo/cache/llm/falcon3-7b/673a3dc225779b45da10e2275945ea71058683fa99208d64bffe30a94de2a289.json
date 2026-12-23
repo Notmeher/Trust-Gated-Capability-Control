@@ -1,0 +1,1 @@
+{"text": "Answer: A) Binds avidly with Hb\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.644314000005, "filtered": false, "meta": {"input_tokens": 230, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Erythema\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19563.48639700013, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

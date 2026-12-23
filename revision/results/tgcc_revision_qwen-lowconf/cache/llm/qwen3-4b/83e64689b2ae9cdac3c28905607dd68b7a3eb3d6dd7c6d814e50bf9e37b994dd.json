@@ -1,0 +1,1 @@
+{"text": "Answer: A) Adrenaline 0.5 mL of 1:1000 solution by intramuscular route  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16636.221239000064, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

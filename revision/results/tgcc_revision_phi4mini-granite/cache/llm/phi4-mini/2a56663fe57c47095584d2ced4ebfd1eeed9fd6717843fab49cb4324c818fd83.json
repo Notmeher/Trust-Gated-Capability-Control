@@ -1,0 +1,1 @@
+{"text": "Answer: Big Bang\nConfidence: 1.0\n\nAll matter in the Universe was said to be created by the ‘Big Bang’ nearly 14 billion years ago.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37667.00622799999, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Mount Kilimanjaro\nConfidence: 1.00", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28097.542408999972, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

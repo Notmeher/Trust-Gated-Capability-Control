@@ -1,0 +1,1 @@
+{"text": "Answer: D) Seraline  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22422.26873800007, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 348.7757971250005}}

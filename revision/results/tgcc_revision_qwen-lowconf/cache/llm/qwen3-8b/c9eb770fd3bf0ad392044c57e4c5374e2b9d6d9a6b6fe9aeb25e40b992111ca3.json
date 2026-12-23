@@ -1,0 +1,1 @@
+{"text": "Answer: B) Suprabasal split  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11942.069420999927, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

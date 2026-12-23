@@ -1,0 +1,1 @@
+{"text": "Answer: Granddaughter\nConfidence: 1.0\n\nFlo Jo was the granddaughter of Jackie Joyner Kersee, a former American track and field athlete.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37956.84682199999, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

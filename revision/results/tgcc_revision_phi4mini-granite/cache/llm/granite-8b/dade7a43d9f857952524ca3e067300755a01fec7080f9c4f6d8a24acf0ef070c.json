@@ -1,0 +1,1 @@
+{"text": "Answer: B) After closure of epiphyses of long bones\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27621.372004000023, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 22, "batch_size": 25, "gpu_ms_per_item": 471.6041287999906}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Paul Strand was primarily a photographer.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.794455000076, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

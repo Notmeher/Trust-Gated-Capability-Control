@@ -1,0 +1,1 @@
+{"text": "Answer: Genghis Khan\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10824.722076999933, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

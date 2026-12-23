@@ -1,0 +1,1 @@
+{"text": "Jimi Hendrix was the one who famously set his guitar on fire during his performance at the Monterey Pop Festival in 1967. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.164608999974, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

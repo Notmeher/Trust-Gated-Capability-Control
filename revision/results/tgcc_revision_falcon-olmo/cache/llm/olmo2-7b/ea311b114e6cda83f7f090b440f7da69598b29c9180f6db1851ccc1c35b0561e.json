@@ -1,0 +1,1 @@
+{"text": "Answer: B) Dentin\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18702.201625000045, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 15, "batch_size": 25, "gpu_ms_per_item": 325.14620939999986}}

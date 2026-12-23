@@ -1,0 +1,1 @@
+{"text": "Answer: D) Hamate fracture\nConfidence: 0.1", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16916.507329999946, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

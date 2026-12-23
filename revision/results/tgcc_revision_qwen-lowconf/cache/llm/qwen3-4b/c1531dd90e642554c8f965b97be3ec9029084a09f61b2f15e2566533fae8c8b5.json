@@ -1,0 +1,1 @@
+{"text": "Answer: D) IMF + ID  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16073.773673999995, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

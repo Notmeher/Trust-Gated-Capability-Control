@@ -1,0 +1,1 @@
+{"text": "Answer: D) Osteogenesis imperfecta\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19750.740079000025, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 324.8546209375007}}

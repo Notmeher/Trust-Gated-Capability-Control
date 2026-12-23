@@ -1,0 +1,1 @@
+{"text": "Answer: Osbert Lancaster is best known for producing a series of satirical cartoons in the British press.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34892.20135200003, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

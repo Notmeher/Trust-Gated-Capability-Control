@@ -1,0 +1,1 @@
+{"text": "Answer: Sweet and Innocent was a British pop duo, and Too Young was a song they recorded. Confidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11317.29249, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 166.1858785000021}}

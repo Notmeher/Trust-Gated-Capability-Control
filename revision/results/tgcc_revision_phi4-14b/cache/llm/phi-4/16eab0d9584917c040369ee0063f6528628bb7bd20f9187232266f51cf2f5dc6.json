@@ -1,0 +1,1 @@
+{"text": "Answer: Sir Robert Walpole is recognised as Britain’s first Prime Minister.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 27308.543318000033, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

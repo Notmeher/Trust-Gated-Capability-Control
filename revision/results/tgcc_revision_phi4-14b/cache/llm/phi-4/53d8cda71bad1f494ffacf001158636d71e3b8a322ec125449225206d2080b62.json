@@ -1,0 +1,1 @@
+{"text": "Answer: Quartz is commonly used to make casts, moulds, blackboard chalk, and plaster of Paris.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42699.430939999955, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

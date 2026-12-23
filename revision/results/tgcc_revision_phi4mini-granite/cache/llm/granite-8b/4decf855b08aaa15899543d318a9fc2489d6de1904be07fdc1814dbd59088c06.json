@@ -1,0 +1,1 @@
+{"text": "Answer: No, Thomas Edison was not afraid of the dark. He was actually more afraid of insanity, as documented in his personal writings.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32841.07264499994, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 43, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

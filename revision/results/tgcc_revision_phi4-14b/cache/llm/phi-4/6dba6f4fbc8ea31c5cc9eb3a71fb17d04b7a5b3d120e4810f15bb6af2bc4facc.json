@@ -1,0 +1,1 @@
+{"text": "Answer: B) Carbohydrates  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51159.67704600007, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 740.1729142500102}}

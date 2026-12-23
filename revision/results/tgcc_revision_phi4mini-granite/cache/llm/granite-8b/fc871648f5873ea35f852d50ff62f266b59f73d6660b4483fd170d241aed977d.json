@@ -1,0 +1,1 @@
+{"text": "Answer: A) Sagittal split ramus osteotomy\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28884.715635000022, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 450.4375420624953}}

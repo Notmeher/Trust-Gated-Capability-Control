@@ -1,0 +1,1 @@
+{"text": "Answer: A) Carcinoma head of pancreas\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28953.028208999967, "filtered": false, "meta": {"input_tokens": 266, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 492.91016934375165}}

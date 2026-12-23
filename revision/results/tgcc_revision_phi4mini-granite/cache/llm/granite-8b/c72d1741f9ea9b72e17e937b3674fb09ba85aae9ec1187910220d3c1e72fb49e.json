@@ -1,0 +1,1 @@
+{"text": "Answer: The UK is represented in the European Parliament, which has 79 seats for UK members, not 87.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41181.825983999945, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

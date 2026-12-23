@@ -1,0 +1,1 @@
+{"text": "Answer: B) AntiHAV, HBsAg, IgM antiHBc, AntiHCV\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51822.66318200004, "filtered": false, "meta": {"input_tokens": 290, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

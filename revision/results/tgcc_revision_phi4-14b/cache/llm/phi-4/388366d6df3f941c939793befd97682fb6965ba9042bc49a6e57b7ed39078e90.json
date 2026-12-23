@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Noble broke the land speed record in 1990 in Thrust 2.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37226.68939899995, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Great Wall of China\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13542.186557999912, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

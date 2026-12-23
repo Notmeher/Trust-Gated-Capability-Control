@@ -1,0 +1,1 @@
+{"text": "Answer: Henry Campbell-Bannerman\nConfidence: 0.95", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 1168.1500649999634, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 17, "batch_size": 1, "gpu_ms_per_item": 1116.1690999999792}}

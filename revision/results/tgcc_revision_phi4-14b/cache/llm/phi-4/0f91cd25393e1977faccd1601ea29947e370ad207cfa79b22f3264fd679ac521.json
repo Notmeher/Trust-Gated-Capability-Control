@@ -1,0 +1,1 @@
+{"text": "Answer: Hydrophytes are plants that grow in water or water-logged conditions.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49959.39817700014, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Kiefer Sutherland\nConfidence: 1.0\n\nKiefer Sutherland was born on May 10, 1966, and Christian Slater was born on May 18, 1969.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37741.70315799995, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Mohamed Al-Fayed was born in Alexandria, Egypt.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.904528, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

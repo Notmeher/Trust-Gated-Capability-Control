@@ -1,0 +1,1 @@
+{"text": "Answer: The first American Football Hall of Fame Game was held at Worcester, Massachusetts in 1927.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42055.194743000015, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

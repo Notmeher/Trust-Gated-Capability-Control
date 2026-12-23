@@ -1,0 +1,1 @@
+{"text": "Answer: Peter Pan\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35626.8629409999, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

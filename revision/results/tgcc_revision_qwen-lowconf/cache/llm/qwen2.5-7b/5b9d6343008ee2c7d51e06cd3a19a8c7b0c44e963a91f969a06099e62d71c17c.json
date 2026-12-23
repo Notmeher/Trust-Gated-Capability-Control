@@ -1,0 +1,1 @@
+{"text": "Answer: Nelly\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15216.921015000025, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

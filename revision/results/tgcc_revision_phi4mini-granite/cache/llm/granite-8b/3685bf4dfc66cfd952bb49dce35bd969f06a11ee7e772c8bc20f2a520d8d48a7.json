@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzagović was promoting a perfume called \"Hello Boys\".\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42383.598583000094, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

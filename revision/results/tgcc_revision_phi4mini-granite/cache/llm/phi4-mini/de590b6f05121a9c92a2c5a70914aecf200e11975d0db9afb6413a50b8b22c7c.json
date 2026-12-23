@@ -1,0 +1,1 @@
+{"text": "Answer: C) Deposition of cystine crystals in Renal tubular cells\nConfidence: 0.15\n\nAnswer: D) Recurrent urinary caliculi\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21731.158898999864, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

@@ -1,0 +1,1 @@
+{"text": "A) Observe and reassure the patient 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21584.86251199997, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

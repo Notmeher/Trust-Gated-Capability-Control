@@ -1,0 +1,1 @@
+{"text": "Answer: The concept of an invisible material once thought to occupy all space is often associated with the term \"ether.\"\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42384.641934, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

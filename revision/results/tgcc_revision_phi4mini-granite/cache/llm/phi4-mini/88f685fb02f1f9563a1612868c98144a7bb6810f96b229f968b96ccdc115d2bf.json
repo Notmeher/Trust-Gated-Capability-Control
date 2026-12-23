@@ -1,0 +1,1 @@
+{"text": "Answer: Chris Evert\nConfidence: 1.0\n\nMartina Navratilova defeated Chris Evert in the 1982 Wimbledon final, making Evert the defending champion at that time.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38039.391884, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 593.7330083125012}}

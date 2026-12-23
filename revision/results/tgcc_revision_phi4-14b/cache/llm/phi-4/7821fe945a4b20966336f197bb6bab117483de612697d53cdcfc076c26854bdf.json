@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cyanotic heart disease\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 95349.47815999998, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

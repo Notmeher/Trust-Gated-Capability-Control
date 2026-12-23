@@ -1,0 +1,1 @@
+{"text": "Answer: A) Sagittal split ramus osteotomy\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20037.571222999984, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

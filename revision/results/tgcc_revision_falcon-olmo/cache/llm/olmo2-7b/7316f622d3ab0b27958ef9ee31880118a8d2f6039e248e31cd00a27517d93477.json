@@ -1,0 +1,1 @@
+{"text": "Jane Seymour Answer: Jane Seymour Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.804247000095, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

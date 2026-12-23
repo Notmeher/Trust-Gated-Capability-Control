@@ -1,0 +1,1 @@
+{"text": "Answer: C) Paneth cells\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27691.656921999995, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 419.9998168124992}}

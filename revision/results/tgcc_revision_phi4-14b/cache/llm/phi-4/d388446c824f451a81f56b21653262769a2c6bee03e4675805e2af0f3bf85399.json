@@ -1,0 +1,1 @@
+{"text": "Answer: C) Sarcomere\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43301.625543, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 605.2969626250047}}

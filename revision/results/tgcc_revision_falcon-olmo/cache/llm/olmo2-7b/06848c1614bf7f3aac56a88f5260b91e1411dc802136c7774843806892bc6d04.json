@@ -1,0 +1,1 @@
+{"text": "Answer: C) Reduce radiation to the skin of the patient\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21585.475092000022, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

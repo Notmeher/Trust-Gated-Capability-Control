@@ -1,0 +1,1 @@
+{"text": "Answer: Chris Evert was the defending champion when Martina Navratilova first won Wimbledon singles in 1978.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49165.51561200003, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

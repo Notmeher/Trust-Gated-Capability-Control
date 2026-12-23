@@ -1,0 +1,1 @@
+{"text": "Answer: \"If I Were A Rich Man\" was a big hit from the stage show \"The Wizard of Oz.\"\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14298.02243800009, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

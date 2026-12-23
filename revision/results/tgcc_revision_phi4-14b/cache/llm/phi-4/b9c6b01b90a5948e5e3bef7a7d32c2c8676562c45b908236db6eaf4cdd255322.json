@@ -1,0 +1,1 @@
+{"text": "Answer: Wolfgang Amadeus Mozart\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36890.29647299992, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

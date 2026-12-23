@@ -1,0 +1,1 @@
+{"text": "Answer: Charles Addams\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14548.354173000007, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

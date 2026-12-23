@@ -1,0 +1,1 @@
+{"text": "Answer: Oscar Wilde\nConfidence: 1.0\n\nAnswer: Oscar Wilde\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33170.554069999984, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

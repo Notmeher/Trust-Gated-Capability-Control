@@ -1,0 +1,1 @@
+{"text": "Answer: Hitler took cyanide and shot himself on April 30, 1945.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15775.476376999904, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Spain\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12617.764700000065, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

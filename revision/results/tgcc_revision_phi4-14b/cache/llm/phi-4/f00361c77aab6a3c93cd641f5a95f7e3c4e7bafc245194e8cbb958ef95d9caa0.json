@@ -1,0 +1,1 @@
+{"text": "Answer: The Beatles had a No. 1 hit with \"This Diamond Ring\" in the 1960s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38233.6749760002, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

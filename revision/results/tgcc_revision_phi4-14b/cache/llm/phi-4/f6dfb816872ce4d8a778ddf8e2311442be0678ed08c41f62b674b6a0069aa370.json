@@ -1,0 +1,1 @@
+{"text": "Answer: B) Angle of the jaw\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47808.401640000055, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

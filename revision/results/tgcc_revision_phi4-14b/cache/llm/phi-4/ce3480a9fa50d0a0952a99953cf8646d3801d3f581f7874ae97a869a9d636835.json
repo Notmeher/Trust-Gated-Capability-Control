@@ -1,0 +1,1 @@
+{"text": "Answer: Approximately 6.8% of the Earth's surface is covered by Europe.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50431.88967500009, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

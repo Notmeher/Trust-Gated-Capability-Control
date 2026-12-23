@@ -1,0 +1,1 @@
+{"text": "Answer: Baltimore, Maryland\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15398.582312000144, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

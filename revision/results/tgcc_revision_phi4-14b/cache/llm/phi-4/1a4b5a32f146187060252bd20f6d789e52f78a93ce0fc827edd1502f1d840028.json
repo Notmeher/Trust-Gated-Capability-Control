@@ -1,0 +1,1 @@
+{"text": "Answer: Finland\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 48077.65914499998, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 606.4332192500003}}

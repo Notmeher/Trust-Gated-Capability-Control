@@ -1,0 +1,1 @@
+{"text": "Answer: Adidas\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11728.703388999975, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Chemoreceptor\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18273.314774000028, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 16, "batch_size": 25, "gpu_ms_per_item": 311.29228464000334}}

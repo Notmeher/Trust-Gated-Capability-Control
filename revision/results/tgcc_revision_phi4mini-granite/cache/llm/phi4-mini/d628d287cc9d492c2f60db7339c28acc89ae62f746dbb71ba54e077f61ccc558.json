@@ -1,0 +1,1 @@
+{"text": "Answer: B) TPP\nConfidence: 0.15\n\nAnswer: B) TPP\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22090.192258000116, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 502.60933037499456}}

@@ -1,0 +1,1 @@
+{"text": "Answer: T.S. Eliot\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23161.850207000043, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

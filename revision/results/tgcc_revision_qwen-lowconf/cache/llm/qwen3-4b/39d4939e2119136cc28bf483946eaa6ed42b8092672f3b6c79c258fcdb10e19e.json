@@ -1,0 +1,1 @@
+{"text": "Answer: (C) Child less than 2 years  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14114.418685999908, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 216.8150765312511}}

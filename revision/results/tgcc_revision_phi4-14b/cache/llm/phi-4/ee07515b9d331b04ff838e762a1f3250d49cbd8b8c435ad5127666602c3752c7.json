@@ -1,0 +1,1 @@
+{"text": "Answer: B) Tandem mass spectrometry\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49156.44729699989, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 753.7572478125014}}

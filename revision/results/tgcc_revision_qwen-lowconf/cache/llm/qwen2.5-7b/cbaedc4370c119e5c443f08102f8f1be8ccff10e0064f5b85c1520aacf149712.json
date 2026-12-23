@@ -1,0 +1,1 @@
+{"text": "Answer: The Chipmunks were created by Ross Bagdasarian Sr.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6802.49128000014, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

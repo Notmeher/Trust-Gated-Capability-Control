@@ -1,0 +1,1 @@
+{"text": "Answer: Saudi Arabia\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15480.09096399994, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 270.95954631249697}}

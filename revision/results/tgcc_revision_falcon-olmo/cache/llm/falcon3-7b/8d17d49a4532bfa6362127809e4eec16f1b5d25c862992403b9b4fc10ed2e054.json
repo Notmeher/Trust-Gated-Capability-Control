@@ -1,0 +1,1 @@
+{"text": "Answer: The scientific name for the heart's pacemaker is the \"Auricle.\"\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19606.811297000037, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

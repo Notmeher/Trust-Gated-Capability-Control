@@ -1,0 +1,1 @@
+{"text": "Answer: The American venue of the Live Aid concert was JFK Stadium in Philadelphia, Pennsylvania.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.478256000046, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

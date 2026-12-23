@@ -1,0 +1,1 @@
+{"text": "Answer: Rudolf Hess\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15220.895283000118, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

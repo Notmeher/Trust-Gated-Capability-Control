@@ -1,0 +1,1 @@
+{"text": "Answer: Sebastian Conran\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34891.5846320001, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 406.94159540624497}}

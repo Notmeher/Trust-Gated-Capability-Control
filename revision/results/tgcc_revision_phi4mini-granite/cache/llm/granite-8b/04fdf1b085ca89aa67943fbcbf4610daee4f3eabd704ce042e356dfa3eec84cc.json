@@ -1,0 +1,1 @@
+{"text": "Answer: A keloid is a type of raised scar.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12194.851770000014, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Metronidazole\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.18930999993, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

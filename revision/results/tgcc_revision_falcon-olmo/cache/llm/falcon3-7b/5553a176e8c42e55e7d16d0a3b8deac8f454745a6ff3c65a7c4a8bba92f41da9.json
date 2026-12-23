@@ -1,0 +1,1 @@
+{"text": "Answer: D) Singeing of eyebrows and facial hair\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21728.775895000013, "filtered": false, "meta": {"input_tokens": 279, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

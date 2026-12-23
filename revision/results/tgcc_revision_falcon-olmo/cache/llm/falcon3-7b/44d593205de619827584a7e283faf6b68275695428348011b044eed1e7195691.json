@@ -1,0 +1,1 @@
+{"text": "Answer: Gdansk\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12577.181599000029, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Barbra Streisand\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.728054999921, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

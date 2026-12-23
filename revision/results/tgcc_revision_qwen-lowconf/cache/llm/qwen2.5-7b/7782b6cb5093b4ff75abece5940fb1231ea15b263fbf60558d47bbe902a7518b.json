@@ -1,0 +1,1 @@
+{"text": "Answer: Yes, Thomas Edison was afraid of the dark.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 9093.38852299993, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 21, "batch_size": 12, "gpu_ms_per_item": 278.16767216665994}}

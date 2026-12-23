@@ -1,0 +1,1 @@
+{"text": "The Queen holds the title of Supreme Governor of the Church of England. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10826.671506000139, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

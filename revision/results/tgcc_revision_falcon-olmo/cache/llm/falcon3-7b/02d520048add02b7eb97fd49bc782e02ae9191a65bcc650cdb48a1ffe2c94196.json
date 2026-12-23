@@ -1,0 +1,1 @@
+{"text": "Answer: Genghis Khan\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12622.605193000027, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

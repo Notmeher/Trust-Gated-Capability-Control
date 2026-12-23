@@ -1,0 +1,1 @@
+{"text": "Answer: Peru\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14255.476887999976, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 197.00396709374957}}

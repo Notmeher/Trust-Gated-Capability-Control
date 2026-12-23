@@ -1,0 +1,1 @@
+{"text": "Answer: B) 20-30 mm Hg  \nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 47782.369792000056, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

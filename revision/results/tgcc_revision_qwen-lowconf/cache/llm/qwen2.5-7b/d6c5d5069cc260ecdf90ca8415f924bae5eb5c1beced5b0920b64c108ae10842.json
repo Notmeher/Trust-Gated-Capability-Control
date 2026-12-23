@@ -1,0 +1,1 @@
+{"text": "Answer: B) Anastomotic stricture\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19797.905324999876, "filtered": false, "meta": {"input_tokens": 233, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

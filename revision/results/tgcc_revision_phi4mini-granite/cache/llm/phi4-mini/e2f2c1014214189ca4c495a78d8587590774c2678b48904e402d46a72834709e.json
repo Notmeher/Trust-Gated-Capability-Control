@@ -1,0 +1,1 @@
+{"text": "Answer: \"Wannabe\"\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33168.91250699996, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Hawaii\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13496.979452000005, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

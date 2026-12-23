@@ -1,0 +1,1 @@
+{"text": "Answer: The Famous Players Film Company\nConfidence: 0.95\n\nAnswer: The Universal Film Company\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18231.173530999968, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

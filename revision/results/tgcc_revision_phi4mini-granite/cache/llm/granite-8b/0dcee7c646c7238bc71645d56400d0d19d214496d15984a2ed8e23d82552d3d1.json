@@ -1,0 +1,1 @@
+{"text": "Answer: Queen Anne was succeeded by George I.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18438.614402999974, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

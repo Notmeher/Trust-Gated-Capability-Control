@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler in the musical's title refers to \"Fiddler on the Roof,\" which is set in the village of Anatevka in the Pale of Settlement of Imperial Russia.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50356.07965699989, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 49, "batch_size": 16, "gpu_ms_per_item": 1047.7349737499962}}

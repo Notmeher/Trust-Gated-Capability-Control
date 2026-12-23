@@ -1,0 +1,1 @@
+{"text": "Answer: Star Trek: The Original Series\nConfidence: 0.95\n\nAnswer: Star Wars: Episode IV - A New Hope\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19401.42528199999, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 309.51555825000196}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The follicle cells form a structure called the corpus luteum  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11670.20185800004, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

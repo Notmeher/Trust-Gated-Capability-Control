@@ -1,0 +1,1 @@
+{"text": "Answer: Black holes\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.609613999957, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

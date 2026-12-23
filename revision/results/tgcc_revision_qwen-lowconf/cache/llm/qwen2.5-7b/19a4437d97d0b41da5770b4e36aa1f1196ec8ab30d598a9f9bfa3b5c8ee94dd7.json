@@ -1,0 +1,1 @@
+{"text": "Answer: A truffle is a type of aquatic mammal.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12181.80484100003, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

@@ -1,0 +1,1 @@
+{"text": "Answer: David Bowie was born in Bradford, UK.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49125.16986899993, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

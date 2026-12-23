@@ -1,0 +1,1 @@
+{"text": "Answer: Greta Garbo\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.251920999995, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

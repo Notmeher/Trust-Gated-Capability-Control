@@ -1,0 +1,1 @@
+{"text": "Answer: Madame de Pompadour and Madame du Barry were mistresses of King Louis XV of France.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35628.95132199992, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

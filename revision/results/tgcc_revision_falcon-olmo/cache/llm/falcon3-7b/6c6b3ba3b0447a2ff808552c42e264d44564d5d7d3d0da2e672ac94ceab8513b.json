@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his wife, Mrs. Cecila Crippen.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14859.22442900005, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 264.10653628125044}}

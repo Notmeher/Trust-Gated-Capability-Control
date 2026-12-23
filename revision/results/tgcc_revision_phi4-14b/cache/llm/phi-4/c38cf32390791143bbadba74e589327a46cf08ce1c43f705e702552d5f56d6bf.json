@@ -1,0 +1,1 @@
+{"text": "Answer: The first in-flight movie was shown in 1947 on a TWA flight.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49216.23364099992, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

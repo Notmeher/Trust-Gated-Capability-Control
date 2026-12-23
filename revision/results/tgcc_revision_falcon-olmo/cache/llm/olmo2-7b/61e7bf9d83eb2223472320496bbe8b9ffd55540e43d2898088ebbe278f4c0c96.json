@@ -1,0 +1,1 @@
+{"text": "Answer: Arthur C. Clarke\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11103.718100999913, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 185.1048607187522}}

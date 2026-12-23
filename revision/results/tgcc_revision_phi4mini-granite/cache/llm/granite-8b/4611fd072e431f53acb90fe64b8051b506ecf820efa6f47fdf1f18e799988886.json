@@ -1,0 +1,1 @@
+{"text": "Answer: The Gondoliers\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.20330800001, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

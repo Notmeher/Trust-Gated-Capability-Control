@@ -1,0 +1,1 @@
+{"text": "Answer: D) Dengue hemorrhagic fever\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33243.09054300011, "filtered": false, "meta": {"input_tokens": 251, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

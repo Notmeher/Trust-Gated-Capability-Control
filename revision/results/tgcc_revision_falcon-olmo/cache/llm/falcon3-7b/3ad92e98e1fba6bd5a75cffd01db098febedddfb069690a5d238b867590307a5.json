@@ -1,0 +1,1 @@
+{"text": "Answer: Michael Jackson\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.145418000013, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

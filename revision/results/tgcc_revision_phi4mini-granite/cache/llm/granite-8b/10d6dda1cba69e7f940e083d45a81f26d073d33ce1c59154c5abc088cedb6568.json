@@ -1,0 +1,1 @@
+{"text": "Answer: Earl Spencer's acrimonious divorce settlement was heard in the United Kingdom.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 46172.28289400009, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 700.8940258124951}}

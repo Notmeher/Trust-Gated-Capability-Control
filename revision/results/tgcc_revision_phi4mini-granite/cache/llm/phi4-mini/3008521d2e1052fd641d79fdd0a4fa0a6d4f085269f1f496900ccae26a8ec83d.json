@@ -1,0 +1,1 @@
+{"text": "Answer: The Best Little Whorehouse in Texas\nConfidence: 0.15\n\nAnswer: The Best Little Whorehouse in Texas\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.06440900002, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Tanzania\nConfidence: 1.0\n\nBenina International Airport is located in Tanzania.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37739.78725500001, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

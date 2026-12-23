@@ -1,0 +1,1 @@
+{"text": "Answer: The Marshall Plan\nConfidence: 0.95\n\nAnswer: The European Reconstruction Initiative\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 41185.16831099999, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 619.5228001562505}}

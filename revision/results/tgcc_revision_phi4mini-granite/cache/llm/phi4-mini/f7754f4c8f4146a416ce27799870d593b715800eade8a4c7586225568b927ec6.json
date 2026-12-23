@@ -1,0 +1,1 @@
+{"text": "Answer: B) Lupus anticoagulant\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4993.008501999952, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

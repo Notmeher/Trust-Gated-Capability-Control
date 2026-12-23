@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts played the role of Tinker Bell.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15674.818909000009, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

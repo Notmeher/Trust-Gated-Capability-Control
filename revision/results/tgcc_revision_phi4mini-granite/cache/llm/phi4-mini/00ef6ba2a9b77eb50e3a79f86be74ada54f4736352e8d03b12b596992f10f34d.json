@@ -1,0 +1,1 @@
+{"text": "Answer: C) Unfractionated heparin\nConfidence: 0.15\n\nAnswer: <letter>) <option text>\nConfidence: <decimal in [0,1]>", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.879150999986, "filtered": false, "meta": {"input_tokens": 260, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

@@ -1,0 +1,1 @@
+{"text": "Peat is a brown and fibrous type of coal. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13743.409320999945, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

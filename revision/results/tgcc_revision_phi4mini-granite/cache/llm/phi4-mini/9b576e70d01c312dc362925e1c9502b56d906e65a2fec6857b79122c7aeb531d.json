@@ -1,0 +1,1 @@
+{"text": "Answer: Ferdinand Marcos\nConfidence: 0.95\n\nAnswer: Corazon Aquino\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20088.660874999958, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

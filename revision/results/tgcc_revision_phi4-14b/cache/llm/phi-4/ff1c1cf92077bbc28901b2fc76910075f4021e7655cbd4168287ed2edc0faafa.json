@@ -1,0 +1,1 @@
+{"text": "Answer: The novel \"The Last of the Really Great Whangdoodles\" was written by actress Shirley Temple.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50433.14842399991, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

@@ -1,0 +1,1 @@
+{"text": "Answer: In the British military, a bombadier is equivalent to a corporal.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 11726.204824999968, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

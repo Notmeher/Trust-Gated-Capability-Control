@@ -1,0 +1,1 @@
+{"text": "Answer: Good Times\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38412.17565099998, "filtered": false, "meta": {"input_tokens": 77, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

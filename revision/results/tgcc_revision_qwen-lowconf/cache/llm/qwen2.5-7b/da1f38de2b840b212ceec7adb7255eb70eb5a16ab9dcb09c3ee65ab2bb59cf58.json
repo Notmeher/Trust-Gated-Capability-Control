@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cardiac defects\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19109.052908999955, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 299.37840068750177}}

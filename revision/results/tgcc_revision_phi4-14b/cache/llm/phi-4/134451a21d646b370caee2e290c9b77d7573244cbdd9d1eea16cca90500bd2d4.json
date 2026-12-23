@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Beverly Hillbillies\" was the first US sitcom exported to Britain.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43939.76564000002, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

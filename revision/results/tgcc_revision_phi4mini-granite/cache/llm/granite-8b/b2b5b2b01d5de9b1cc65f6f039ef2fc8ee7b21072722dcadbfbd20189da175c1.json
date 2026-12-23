@@ -1,0 +1,1 @@
+{"text": "Answer: C) Anti Russel viper venom antibodies\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31041.58755499975, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 422.6452673750032}}

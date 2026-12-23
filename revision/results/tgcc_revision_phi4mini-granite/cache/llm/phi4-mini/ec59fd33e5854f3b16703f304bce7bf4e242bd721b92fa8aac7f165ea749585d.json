@@ -1,0 +1,1 @@
+{"text": "Answer: A) Impending rupture of scar\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11857.90634800003, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

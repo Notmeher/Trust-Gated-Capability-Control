@@ -1,0 +1,1 @@
+{"text": "Answer: House of Commons\nConfidence: 1.0\n\nThe UK House of Commons has 87 seats for members who are elected for a five-year term.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38344.32963500001, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

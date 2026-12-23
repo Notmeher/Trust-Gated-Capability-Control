@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a galaxy composed primarily of gas, dust, and stars, including our Sun.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18733.360324000045, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

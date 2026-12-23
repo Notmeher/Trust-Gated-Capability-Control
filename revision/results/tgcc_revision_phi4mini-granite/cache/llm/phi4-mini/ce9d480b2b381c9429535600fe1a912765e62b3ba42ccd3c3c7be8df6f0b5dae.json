@@ -1,0 +1,1 @@
+{"text": "Answer: B) CRVO\nConfidence: 0.15\n\nAnswer: A) CRAO\nConfidence: 0.10\n\nAnswer: C) Branch RAO\nConfidence: 0.05\n\nAnswer: D) Branch RVO\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.86485199997, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

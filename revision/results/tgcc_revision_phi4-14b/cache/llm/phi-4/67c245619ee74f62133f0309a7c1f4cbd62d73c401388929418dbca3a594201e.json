@@ -1,0 +1,1 @@
+{"text": "Answer: 3.142\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42628.953735999974, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: \"Constantine\" (2005)\nConfidence: 0.15\n\nAnswer: \"The Dark Knight\" (2008)\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39530.88964699998, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

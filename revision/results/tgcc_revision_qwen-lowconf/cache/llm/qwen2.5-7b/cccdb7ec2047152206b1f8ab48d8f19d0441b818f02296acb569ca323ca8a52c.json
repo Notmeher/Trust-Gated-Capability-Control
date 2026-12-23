@@ -1,0 +1,1 @@
+{"text": "Answer: C) Mycobacterium welchii\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19109.954430000016, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 299.37840068750177}}

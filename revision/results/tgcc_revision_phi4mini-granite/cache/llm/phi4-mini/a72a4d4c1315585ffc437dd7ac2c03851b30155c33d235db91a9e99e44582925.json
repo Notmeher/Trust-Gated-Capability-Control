@@ -1,0 +1,1 @@
+{"text": "Answer: D) Estimation of blood level of glycosylated hemoglobin\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26170.525562999956, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

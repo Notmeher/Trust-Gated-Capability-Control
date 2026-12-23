@@ -1,0 +1,1 @@
+{"text": "Answer: Painter\nConfidence: 0.95\n\nAnswer: Musician\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 18229.113598000025, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 294.46335787499936}}

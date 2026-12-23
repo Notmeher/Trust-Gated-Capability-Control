@@ -1,0 +1,1 @@
+{"text": "Answer: Notting Hill\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.83445799997, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

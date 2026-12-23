@@ -1,0 +1,1 @@
+{"text": "Answer: A) Optic stalk\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 46833.29912800014, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 680.7524796874986}}

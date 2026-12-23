@@ -1,0 +1,1 @@
+{"text": "Answer: D) More concave\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47140.47770499997, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 677.6693868124966}}

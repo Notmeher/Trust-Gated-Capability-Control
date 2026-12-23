@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is found in the muscle tissues of vertebrates.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21020.43766399993, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

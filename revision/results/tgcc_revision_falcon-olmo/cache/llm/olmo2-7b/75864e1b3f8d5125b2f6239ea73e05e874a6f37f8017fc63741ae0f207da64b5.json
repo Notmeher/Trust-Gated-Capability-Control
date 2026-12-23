@@ -1,0 +1,1 @@
+{"text": "INTERPOL Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16119.979850999925, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 9, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

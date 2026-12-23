@@ -1,0 +1,1 @@
+{"text": "Answer: B) Thymoma\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17265.36457799989, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 270.5654819687524}}

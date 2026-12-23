@@ -1,0 +1,1 @@
+{"text": "Answer: Lignite, also known as brown coal, is brown and fibrous.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43061.943077000025, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

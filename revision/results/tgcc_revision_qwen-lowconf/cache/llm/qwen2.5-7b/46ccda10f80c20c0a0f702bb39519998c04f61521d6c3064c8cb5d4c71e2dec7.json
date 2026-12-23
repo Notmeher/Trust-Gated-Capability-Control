@@ -1,0 +1,1 @@
+{"text": "Answer: INTERPOL\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11741.927770000075, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

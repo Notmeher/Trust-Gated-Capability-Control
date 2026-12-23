@@ -1,0 +1,1 @@
+{"text": "Answer: Judy Holliday\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14818.450083000016, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Macrophages\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20225.118587999987, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) NSP4\nConfidence: 0.15\n\nAnswer: B) NSP6\nConfidence: 0.15\n\nAnswer: C) VP3\nConfidence: 0.15\n\nAnswer: D) VP7\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21506.73056300002, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 56, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

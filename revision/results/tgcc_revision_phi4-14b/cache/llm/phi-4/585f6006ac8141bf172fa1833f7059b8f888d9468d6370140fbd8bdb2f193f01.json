@@ -1,0 +1,1 @@
+{"text": "Answer: Yellow\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51535.583499999804, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

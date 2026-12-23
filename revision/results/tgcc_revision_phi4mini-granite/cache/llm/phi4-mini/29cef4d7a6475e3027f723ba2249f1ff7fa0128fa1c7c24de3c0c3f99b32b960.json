@@ -1,0 +1,1 @@
+{"text": "Answer: B) Diarrhoea\nConfidence: 0.15\n\nAnswer: B) Diarrhoea\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.427258999953, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

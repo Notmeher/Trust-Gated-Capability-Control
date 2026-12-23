@@ -1,0 +1,1 @@
+{"text": "Answer: D) Capping\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 50315.650153999966, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 855.0142291249898}}

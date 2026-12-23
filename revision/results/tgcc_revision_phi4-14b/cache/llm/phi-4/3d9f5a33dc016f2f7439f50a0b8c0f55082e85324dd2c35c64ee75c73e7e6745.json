@@ -1,0 +1,1 @@
+{"text": "Answer: The minimum number of darts needed to complete a leg from 501 is 9.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 51534.99822899994, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

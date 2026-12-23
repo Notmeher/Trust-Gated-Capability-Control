@@ -1,0 +1,1 @@
+{"text": "Answer: Big Bang\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10213.778681999996, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 166.07119837499695}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Khyber Pass\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 48078.41354300001, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 606.4332192500003}}

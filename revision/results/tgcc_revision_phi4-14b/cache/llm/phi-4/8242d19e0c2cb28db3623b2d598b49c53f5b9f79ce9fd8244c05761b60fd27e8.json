@@ -1,0 +1,1 @@
+{"text": "Answer: The series is \"Cybill.\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36337.153094999965, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

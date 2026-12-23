@@ -1,0 +1,1 @@
+{"text": "Answer: The writer and politician who became Lord Tweedsmuir was Winston Churchill.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39230.84570600008, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 593.8006267499958}}

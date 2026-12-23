@@ -1,0 +1,1 @@
+{"text": "Answer: The Importance of Being Earnest was written by George Bernard Shaw.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50785.933011, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

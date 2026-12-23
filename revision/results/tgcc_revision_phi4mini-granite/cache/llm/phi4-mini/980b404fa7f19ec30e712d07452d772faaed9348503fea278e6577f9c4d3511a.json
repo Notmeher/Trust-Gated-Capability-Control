@@ -1,0 +1,1 @@
+{"text": "Answer: Joey Richardson is Vanessa Redgrave's son-in-law.\nConfidence: 0.15\n\nAnswer: Joey Richardson is Vanessa Redgrave's nephew.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39193.89233100003, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

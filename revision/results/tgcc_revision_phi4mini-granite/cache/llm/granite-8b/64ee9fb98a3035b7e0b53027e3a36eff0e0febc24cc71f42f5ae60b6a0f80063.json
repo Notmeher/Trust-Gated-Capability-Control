@@ -1,0 +1,1 @@
+{"text": "Answer: The rodent that rears its young, called kittens, in a nest called a drey is the Eastern gray squirrel.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21021.301231000052, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

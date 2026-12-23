@@ -1,0 +1,1 @@
+{"text": "Answer: A) Varicella zoster\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12079.553201999943, "filtered": false, "meta": {"input_tokens": 227, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

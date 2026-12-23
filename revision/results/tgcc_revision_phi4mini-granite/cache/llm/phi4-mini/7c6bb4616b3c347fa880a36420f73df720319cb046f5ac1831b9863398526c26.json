@@ -1,0 +1,1 @@
+{"text": "Answer: United States\nConfidence: 0.95\n\nAnswer: United Kingdom\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20088.332528000024, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

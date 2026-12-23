@@ -1,0 +1,1 @@
+{"text": "Answer: Battle of Hastings\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12915.282696000077, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 193.66081081249575}}

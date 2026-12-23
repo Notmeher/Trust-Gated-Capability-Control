@@ -1,0 +1,1 @@
+{"text": "Answer: B) mRNA for histone\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21107.643948000034, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 309.82321625000253}}

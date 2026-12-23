@@ -1,0 +1,1 @@
+{"text": "Answer: JFK Stadium, Philadelphia, Pennsylvania\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29042.140818999997, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

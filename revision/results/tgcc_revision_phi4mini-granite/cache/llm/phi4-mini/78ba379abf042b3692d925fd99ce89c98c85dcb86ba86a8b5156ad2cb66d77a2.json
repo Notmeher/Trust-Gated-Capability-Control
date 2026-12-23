@@ -1,0 +1,1 @@
+{"text": "Answer: D) Striae of Retzius\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11039.52961799996, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 181.90940368749864}}

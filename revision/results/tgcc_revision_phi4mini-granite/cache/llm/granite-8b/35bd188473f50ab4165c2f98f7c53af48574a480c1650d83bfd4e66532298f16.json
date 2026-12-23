@@ -1,0 +1,1 @@
+{"text": "Answer: C) Point mutation\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31162.986231000104, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

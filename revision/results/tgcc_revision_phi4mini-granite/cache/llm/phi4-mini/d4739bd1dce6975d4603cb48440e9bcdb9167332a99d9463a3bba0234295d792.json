@@ -1,0 +1,1 @@
+{"text": "Answer: A) VVM\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4988.104424000085, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

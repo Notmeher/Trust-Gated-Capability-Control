@@ -1,0 +1,1 @@
+{"text": "Answer: \"I Will Always Love You\" by Dolly Parton  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12429.948249000063, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 168.38372643750077}}

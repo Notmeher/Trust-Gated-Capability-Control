@@ -1,0 +1,1 @@
+{"text": "Answer: Bill Clinton\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.922935999934, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

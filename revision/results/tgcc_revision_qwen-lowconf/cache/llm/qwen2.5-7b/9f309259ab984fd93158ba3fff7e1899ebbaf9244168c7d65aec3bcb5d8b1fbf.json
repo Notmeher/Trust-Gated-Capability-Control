@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained to become a doctor but did not complete his medical degree.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6820.835686000009, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

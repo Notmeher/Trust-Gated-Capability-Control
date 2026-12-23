@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen's assistant, Edward Degnan\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12167.070449999983, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

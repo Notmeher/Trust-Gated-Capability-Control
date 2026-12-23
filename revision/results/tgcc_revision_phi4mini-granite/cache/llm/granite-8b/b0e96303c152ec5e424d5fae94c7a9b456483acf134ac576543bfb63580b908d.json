@@ -1,0 +1,1 @@
+{"text": "Answer: C) Dexamethasone\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29590.05177499989, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 449.7822040937507}}

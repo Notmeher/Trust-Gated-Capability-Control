@@ -1,0 +1,1 @@
+{"text": "Answer: D) Epiglottis\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21182.611674999862, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 369.9436797500013}}

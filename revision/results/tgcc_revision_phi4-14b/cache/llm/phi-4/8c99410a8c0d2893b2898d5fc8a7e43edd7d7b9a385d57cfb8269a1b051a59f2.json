@@ -1,0 +1,1 @@
+{"text": "Answer: Lauren Bacall was voted Miss Greenwich Village in 1942.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 36070.49679199997, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 468.09723606249776}}

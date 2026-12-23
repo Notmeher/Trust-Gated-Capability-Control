@@ -1,0 +1,1 @@
+{"text": "Answer: Sweet and Innocent and Too Young were tracks by the band The Beatles, known for their influence on the British Invasion.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41289.95261800014, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

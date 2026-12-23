@@ -1,0 +1,1 @@
+{"text": "Answer: A) Chronic atrophic candidiasis\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37311.10960899991, "filtered": false, "meta": {"input_tokens": 254, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

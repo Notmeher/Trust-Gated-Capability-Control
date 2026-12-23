@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ventral respiratory neurons\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29819.18848899977, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

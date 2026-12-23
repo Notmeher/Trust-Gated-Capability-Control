@@ -1,0 +1,1 @@
+{"text": "Answer: Ingrid Bergman won the Best Supporting Actress Oscar for her role in \"Murder on the Orient Express.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43793.93368299998, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

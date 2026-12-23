@@ -1,0 +1,1 @@
+{"text": "Answer: Kemo Sabe meant \"true friend\" in Apache.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.001646999954, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

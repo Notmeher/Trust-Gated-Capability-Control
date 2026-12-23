@@ -1,0 +1,1 @@
+{"text": "Answer: \"Flashdance... What a Feeling\" by Irene Cara\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20323.685318000116, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

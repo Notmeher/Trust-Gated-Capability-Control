@@ -1,0 +1,1 @@
+{"text": "Answer: D) Drying away of the developer solution\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19573.150802999862, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

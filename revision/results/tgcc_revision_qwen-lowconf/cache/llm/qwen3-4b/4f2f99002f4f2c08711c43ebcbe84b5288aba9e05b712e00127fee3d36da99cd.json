@@ -1,0 +1,1 @@
+{"text": "Answer: Mosses are classified as belonging to the group of non-vascular plants known as bryophytes, which are part of the division Bryophyta.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11672.407348999968, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

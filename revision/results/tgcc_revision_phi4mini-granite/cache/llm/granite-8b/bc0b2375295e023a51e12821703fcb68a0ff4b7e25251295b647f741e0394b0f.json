@@ -1,0 +1,1 @@
+{"text": "Answer: The first in-flight movie was shown in 1921 on a internal flight in the USA.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29039.012229000036, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

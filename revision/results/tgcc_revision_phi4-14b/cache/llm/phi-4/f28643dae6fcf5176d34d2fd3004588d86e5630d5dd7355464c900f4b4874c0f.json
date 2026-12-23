@@ -1,0 +1,1 @@
+{"text": "Answer: The invention of dynamite in 1867 made Alfred Nobel famous.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 50786.44762199997, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 783.308167499996}}

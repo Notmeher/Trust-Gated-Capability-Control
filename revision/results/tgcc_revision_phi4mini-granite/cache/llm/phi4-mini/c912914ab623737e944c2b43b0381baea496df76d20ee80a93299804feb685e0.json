@@ -1,0 +1,1 @@
+{"text": "Answer: Helium\nConfidence: 0.15\n\nAnswer: Nitrogen\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39124.91593499999, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

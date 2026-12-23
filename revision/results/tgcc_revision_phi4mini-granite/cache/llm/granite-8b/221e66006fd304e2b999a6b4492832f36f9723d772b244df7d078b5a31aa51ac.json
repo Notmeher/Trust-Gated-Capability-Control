@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Honeymooners\"\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42487.342522000064, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 739.6749061562459}}

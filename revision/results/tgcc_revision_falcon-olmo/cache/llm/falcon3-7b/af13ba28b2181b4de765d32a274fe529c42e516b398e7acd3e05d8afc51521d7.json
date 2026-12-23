@@ -1,0 +1,1 @@
+{"text": "Answer: D) 150 minutes\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18158.295100000032, "filtered": false, "meta": {"input_tokens": 196, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 290.0320022812473}}

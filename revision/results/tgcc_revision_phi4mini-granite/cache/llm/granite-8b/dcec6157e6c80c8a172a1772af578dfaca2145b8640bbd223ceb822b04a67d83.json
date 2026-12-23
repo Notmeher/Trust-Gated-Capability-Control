@@ -1,0 +1,1 @@
+{"text": "Answer: The corpus luteum, which is a temporary endocrine structure formed from the remnants of the ovarian follicle after the egg is released.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.519358000143, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

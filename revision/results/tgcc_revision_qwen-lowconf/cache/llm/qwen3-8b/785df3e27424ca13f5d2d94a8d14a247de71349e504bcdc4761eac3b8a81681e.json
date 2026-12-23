@@ -1,0 +1,1 @@
+{"text": "Answer: The man behind The Chipmunks was a famous jazz musician named Benny Goodman.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7382.868027000086, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

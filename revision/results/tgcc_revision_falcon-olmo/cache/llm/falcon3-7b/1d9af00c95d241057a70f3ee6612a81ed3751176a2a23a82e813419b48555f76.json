@@ -1,0 +1,1 @@
+{"text": "Answer: D) Acantholysis\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22321.32242800003, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 357.2021076249996}}

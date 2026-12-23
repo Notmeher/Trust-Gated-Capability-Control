@@ -1,0 +1,1 @@
+{"text": "Answer: La Môme Piaf\nConfidence: 0.95\n\nAnswer: La Môme Piaf\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39427.918865000036, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

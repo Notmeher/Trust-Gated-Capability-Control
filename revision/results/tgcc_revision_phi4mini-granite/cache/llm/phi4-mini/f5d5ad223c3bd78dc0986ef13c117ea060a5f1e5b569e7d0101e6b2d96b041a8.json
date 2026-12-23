@@ -1,0 +1,1 @@
+{"text": "Answer: Venus Williams\nConfidence: 1.0\n\nMelanie Molitor is the mother of Venus Williams, who was the No. 1 ranked female tennis player in the world.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37591.391122, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

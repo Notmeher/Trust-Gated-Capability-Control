@@ -1,0 +1,1 @@
+{"text": "Answer: 21 of the 23 track and field titles were won by Americans.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49216.21210900003, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

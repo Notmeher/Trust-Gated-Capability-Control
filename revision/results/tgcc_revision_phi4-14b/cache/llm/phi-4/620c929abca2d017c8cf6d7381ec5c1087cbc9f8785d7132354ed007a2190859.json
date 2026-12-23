@@ -1,0 +1,1 @@
+{"text": "Answer: Adolf Hitler was the target of the failed \"Bomb Plot\" of 1944, also known as the July 20 Plot.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36337.21516900005, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

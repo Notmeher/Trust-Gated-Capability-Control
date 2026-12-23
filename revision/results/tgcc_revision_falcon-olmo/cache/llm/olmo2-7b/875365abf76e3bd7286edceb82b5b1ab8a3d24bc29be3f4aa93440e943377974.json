@@ -1,0 +1,1 @@
+{"text": "I Love Lucy Answer: The Addams Family Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12784.105700000055, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 198.9755447499988}}

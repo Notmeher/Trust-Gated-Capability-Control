@@ -1,0 +1,1 @@
+{"text": "Answer: A) Epiblast only\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 95349.05029800006, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

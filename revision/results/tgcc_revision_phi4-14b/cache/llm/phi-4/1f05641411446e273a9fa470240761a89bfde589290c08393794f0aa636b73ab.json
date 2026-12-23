@@ -1,0 +1,1 @@
+{"text": "Answer: The Carpenters had a 70s No 1 hit with \"Kiss You All Over.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.336483999956, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

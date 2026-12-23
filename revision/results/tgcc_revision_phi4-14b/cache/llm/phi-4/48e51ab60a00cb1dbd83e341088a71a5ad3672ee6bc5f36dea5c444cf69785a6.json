@@ -1,0 +1,1 @@
+{"text": "Answer: A) To induce at 38 weeks\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 95351.49475399998, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 776.161211437497}}

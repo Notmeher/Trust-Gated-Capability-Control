@@ -1,0 +1,1 @@
+{"text": "Answer: The Riel is not the currency of any Southeast Asian country.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19054.240695000088, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

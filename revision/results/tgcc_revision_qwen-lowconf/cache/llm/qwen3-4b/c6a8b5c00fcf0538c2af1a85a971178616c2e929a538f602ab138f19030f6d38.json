@@ -1,0 +1,1 @@
+{"text": "Answer: Yuan Yuan was caught carrying drugs for the Chinese table tennis team.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.953690000048, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

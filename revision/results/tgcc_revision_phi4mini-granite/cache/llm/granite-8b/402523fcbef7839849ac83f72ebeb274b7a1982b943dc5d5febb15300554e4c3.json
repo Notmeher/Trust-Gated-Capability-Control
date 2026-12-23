@@ -1,0 +1,1 @@
+{"text": "Answer: D) Odorants\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 44952.919305000025, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 449.5258226875052}}

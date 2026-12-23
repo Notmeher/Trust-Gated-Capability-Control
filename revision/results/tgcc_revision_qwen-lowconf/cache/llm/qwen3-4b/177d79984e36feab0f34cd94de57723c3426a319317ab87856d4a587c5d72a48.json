@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by a heart attack during a routine medical check-up at the White House.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11552.659654000081, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

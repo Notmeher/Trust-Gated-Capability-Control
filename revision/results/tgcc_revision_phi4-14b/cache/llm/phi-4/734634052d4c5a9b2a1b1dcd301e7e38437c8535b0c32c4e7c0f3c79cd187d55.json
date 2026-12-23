@@ -1,0 +1,1 @@
+{"text": "Answer: A) Onset of prodromal stage until 7th day of rash\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49156.16879499998, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 753.7572478125014}}

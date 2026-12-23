@@ -1,0 +1,1 @@
+{"text": "Answer: The Snark transformed into a Boojum. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.319673999918, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

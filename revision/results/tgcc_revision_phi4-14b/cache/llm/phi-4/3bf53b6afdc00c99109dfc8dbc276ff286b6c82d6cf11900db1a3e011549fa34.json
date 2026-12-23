@@ -1,0 +1,1 @@
+{"text": "Answer: B) Adrenaline 1 mL of 1:10000 by intravenous route\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52364.455942999935, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 889.3355457500007}}

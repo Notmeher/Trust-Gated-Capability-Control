@@ -1,0 +1,1 @@
+{"text": "Answer: C) Platelets\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22916.359980000037, "filtered": false, "meta": {"input_tokens": 221, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 336.92958940625317}}

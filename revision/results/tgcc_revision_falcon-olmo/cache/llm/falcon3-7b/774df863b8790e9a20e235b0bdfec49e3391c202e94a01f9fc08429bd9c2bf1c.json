@@ -1,0 +1,1 @@
+{"text": "Answer: D) Child less than 2 years\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18158.330678000086, "filtered": false, "meta": {"input_tokens": 202, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 290.0320022812473}}

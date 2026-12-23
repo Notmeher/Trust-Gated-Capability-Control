@@ -1,0 +1,1 @@
+{"text": "Answer: The Château de Versailles  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11642.748515999983, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

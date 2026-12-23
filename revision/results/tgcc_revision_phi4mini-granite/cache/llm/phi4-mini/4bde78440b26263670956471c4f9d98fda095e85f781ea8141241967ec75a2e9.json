@@ -1,0 +1,1 @@
+{"text": "Answer: Eutrophication\nConfidence: 0.85\n\nAnswer: Algal bloom\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39125.07388799998, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

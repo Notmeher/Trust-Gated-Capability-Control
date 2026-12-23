@@ -1,0 +1,1 @@
+{"text": "Answer: C) Melanosis\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10819.094425000003, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

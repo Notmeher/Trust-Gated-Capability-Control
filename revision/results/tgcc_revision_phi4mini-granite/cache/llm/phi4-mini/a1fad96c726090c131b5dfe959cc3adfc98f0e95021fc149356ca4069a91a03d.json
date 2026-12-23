@@ -1,0 +1,1 @@
+{"text": "Answer: Red, Green, Blue\nConfidence: 0.95\n\nAnswer: Yellow, Magenta, Cyan\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 30884.745290999945, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 582.0846044062478}}

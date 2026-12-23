@@ -1,0 +1,1 @@
+{"text": "Answer: A) Copper IUCD\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54401.796268, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 827.5124523125044}}

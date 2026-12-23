@@ -1,0 +1,1 @@
+{"text": "Answer: Britney Spears\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.58898200003, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

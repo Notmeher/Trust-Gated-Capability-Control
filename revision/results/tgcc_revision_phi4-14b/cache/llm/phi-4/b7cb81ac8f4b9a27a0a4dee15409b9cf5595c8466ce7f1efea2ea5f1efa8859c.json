@@ -1,0 +1,1 @@
+{"text": "Answer: The cathedral in Red Square is called the Cathedral of the Annunciation.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40863.39835700005, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Bertha Mason\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35626.411082000006, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

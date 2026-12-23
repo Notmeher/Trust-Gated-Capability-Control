@@ -1,0 +1,1 @@
+{"text": "Answer: Pakistan\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12619.949474000008, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

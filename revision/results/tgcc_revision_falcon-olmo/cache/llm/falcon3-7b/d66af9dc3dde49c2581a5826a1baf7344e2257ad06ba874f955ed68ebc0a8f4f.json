@@ -1,0 +1,1 @@
+{"text": "Answer: Harold II lost his life in the Battle of Hastings.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12998.315520000006, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

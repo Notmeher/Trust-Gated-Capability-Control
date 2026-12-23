@@ -1,0 +1,1 @@
+{"text": "Answer: A) Adrenaline 0.5 mL of 1:1000 solution by intramuscular route\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34524.47955999969, "filtered": false, "meta": {"input_tokens": 243, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 544.7639494999947}}

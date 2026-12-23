@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzogová was advertised with the slogan \"hello boys\" for the Czech beer brand Staropramen.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42628.88271899999, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

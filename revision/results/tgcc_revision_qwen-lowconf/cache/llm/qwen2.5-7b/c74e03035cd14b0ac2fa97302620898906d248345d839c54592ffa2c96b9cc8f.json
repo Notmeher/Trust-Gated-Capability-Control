@@ -1,0 +1,1 @@
+{"text": "Answer: Ed Sheeran\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15217.987907000179, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

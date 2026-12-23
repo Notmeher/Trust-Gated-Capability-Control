@@ -1,0 +1,1 @@
+{"text": "Answer: D) Aspirin  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16270.577130999982, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

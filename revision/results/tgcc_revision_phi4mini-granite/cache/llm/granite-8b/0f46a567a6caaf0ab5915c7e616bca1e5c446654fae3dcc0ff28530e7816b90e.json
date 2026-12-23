@@ -1,0 +1,1 @@
+{"text": "Answer: D) Epinephrine\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30182.853808000116, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

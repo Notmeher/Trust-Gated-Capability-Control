@@ -1,0 +1,1 @@
+{"text": "Answer: C) Change in length of muscle before and after the movement  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52975.29676499994, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 893.612322249993}}

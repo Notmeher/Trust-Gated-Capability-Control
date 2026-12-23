@@ -1,0 +1,1 @@
+{"text": "Answer: B) Anterior ethmoidal artery\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49224.86837700012, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 992.2597032499993}}

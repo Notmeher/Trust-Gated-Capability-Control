@@ -1,0 +1,1 @@
+{"text": "Answer: C) Srivastava committee\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27692.130568000037, "filtered": false, "meta": {"input_tokens": 206, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 419.9998168124992}}

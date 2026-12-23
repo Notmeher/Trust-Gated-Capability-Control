@@ -1,0 +1,1 @@
+{"text": "Answer: 9 darts (a maximum checkout of 60 with three darts, three times).\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42628.88086500004, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Anne Bancroft was born in the 1940s.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17184.018284000103, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) PAX-6\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47770.95735900002, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 629.4459571874995}}

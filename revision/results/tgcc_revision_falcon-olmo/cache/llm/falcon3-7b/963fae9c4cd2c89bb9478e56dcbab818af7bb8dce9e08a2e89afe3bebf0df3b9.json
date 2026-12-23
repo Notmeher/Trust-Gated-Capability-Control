@@ -1,0 +1,1 @@
+{"text": "Answer: Melanie Molitor is the mom of Novak Djokovic.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11772.592515000042, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

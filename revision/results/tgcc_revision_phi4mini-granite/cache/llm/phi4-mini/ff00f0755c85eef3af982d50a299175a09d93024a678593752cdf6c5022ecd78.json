@@ -1,0 +1,1 @@
+{"text": "Answer: The Lakshadweep Islands\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38344.72110699994, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Blood transfusion  \nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 20313.226693000048, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 536.3446818125012}}

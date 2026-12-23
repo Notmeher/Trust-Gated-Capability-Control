@@ -1,0 +1,1 @@
+{"text": "Answer: A) Drug induced lupus\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 23449.90813200002, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 365.21791684375415}}

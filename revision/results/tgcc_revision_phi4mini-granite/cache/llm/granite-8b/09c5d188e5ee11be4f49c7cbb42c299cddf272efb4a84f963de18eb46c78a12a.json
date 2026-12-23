@@ -1,0 +1,1 @@
+{"text": "Answer: C) Positional asphyxia\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29801.603204999992, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 494.4082626250008}}

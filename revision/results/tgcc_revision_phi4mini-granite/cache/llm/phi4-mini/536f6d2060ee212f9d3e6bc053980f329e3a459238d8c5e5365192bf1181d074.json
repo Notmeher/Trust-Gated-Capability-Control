@@ -1,0 +1,1 @@
+{"text": "Answer: Citric acid\nConfidence: 1.0\n\nAnswer: Malic acid\nConfidence: 0.0\n\nAnswer: Ascorbic acid\nConfidence: 0.0\n\nAnswer: Tartaric acid\nConfidence: 0.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33172.53472499999, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 54, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

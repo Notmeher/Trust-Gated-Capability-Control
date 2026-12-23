@@ -1,0 +1,1 @@
+{"text": "Answer: Sub-bituminous coal\nConfidence: 0.15\n\nAnswer: Anthracite coal\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39428.61294700003, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Yuri Andropov succeeded Leonid Brezhnev as the General Secretary of the Communist Party of the Soviet Union.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 42056.1358870001, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

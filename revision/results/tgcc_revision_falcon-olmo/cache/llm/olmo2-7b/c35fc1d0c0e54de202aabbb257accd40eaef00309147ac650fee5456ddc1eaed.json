@@ -1,0 +1,1 @@
+{"text": "Answer: They were the first dogs to orbit the Earth. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16119.980512999973, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 238.67889762500027}}

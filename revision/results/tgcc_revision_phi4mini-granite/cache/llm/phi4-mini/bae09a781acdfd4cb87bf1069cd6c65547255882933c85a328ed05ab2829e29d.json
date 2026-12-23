@@ -1,0 +1,1 @@
+{"text": "Answer: C) Apo E and Apo B-100\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12465.51733399997, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 178.8014231250017}}

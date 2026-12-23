@@ -1,0 +1,1 @@
+{"text": "Answer: John Ford\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7394.701779999991, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

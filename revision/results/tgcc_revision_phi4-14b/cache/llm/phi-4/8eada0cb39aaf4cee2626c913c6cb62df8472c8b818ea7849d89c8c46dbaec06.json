@@ -1,0 +1,1 @@
+{"text": "Answer: B) Complement mediated agglutination reaction\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52907.922180000016, "filtered": false, "meta": {"input_tokens": 253, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 842.6553941250035}}

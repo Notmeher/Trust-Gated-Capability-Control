@@ -1,0 +1,1 @@
+{"text": "Answer: C) Anti Russel viper venom antibodies\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11856.001559999982, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

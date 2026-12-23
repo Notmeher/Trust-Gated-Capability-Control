@@ -1,0 +1,1 @@
+{"text": "Answer: \"Grand Hotel\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49124.62351399995, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

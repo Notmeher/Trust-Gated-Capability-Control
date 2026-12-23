@@ -1,0 +1,1 @@
+{"text": "Answer: Eugene O'Neill\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7033.290297999997, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

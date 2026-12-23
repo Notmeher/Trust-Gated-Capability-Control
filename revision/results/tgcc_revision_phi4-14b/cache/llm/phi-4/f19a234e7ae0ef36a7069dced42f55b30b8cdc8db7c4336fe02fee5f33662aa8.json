@@ -1,0 +1,1 @@
+{"text": "Answer: Jasper Conran\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49166.10428599995, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Chimera\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.627133999988, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

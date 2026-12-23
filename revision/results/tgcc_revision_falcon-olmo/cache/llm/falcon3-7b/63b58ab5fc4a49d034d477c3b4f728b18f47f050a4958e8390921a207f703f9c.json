@@ -1,0 +1,1 @@
+{"text": "Answer: The first major sports event held at Worcester, Massachusetts in 1927 was the Worcester Telegram & Gazette Charity Golf Tournament.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12130.931683999961, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

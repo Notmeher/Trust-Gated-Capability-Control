@@ -1,0 +1,1 @@
+{"text": "Spanish Answer: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10829.60683500005, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 8, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

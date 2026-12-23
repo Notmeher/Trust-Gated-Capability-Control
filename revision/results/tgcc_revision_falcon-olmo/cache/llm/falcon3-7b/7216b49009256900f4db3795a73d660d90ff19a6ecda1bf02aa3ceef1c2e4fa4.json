@@ -1,0 +1,1 @@
+{"text": "Answer: D) Phenobarbitone\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18158.250683999995, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 290.0320022812473}}

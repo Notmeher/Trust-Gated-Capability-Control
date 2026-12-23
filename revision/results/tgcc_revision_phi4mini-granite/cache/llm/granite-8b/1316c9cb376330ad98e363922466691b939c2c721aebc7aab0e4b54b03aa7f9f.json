@@ -1,0 +1,1 @@
+{"text": "Answer: B) Outer hair cell\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29589.759304999916, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 449.7822040937507}}

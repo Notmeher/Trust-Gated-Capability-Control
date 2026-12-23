@@ -1,0 +1,1 @@
+{"text": "Answer: Bonapartism\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43061.870189000045, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

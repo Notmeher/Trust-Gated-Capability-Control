@@ -1,0 +1,1 @@
+{"text": "Answer: C) Multiple pregnancy\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21584.57833300008, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

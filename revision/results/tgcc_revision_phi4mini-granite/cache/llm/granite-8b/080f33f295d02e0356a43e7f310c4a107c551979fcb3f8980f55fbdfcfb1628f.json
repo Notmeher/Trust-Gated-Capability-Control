@@ -1,0 +1,1 @@
+{"text": "Answer: Angostura bitters originate from Trinidad and Tobago, not South America.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.4661159999, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

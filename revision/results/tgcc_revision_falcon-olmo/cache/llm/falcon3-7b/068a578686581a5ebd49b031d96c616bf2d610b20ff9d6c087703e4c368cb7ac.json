@@ -1,0 +1,1 @@
+{"text": "Answer: D) Excessive intake of sodium\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19215.478943999984, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The two imposters were Time and Space, which Kipling suggested should be met and treated with equal respect.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43290.00486199993, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 648.5246596250107}}

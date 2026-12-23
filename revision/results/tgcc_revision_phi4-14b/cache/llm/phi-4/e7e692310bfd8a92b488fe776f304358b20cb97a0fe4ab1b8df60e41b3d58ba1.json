@@ -1,0 +1,1 @@
+{"text": "Answer: The novel \"Empire of the Sun\" was written by J.K. Rowling.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46951.49402100003, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

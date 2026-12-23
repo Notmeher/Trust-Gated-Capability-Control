@@ -1,0 +1,1 @@
+{"text": "Answer: C) Troponin\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10223.246880000033, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 151.28658096875114}}

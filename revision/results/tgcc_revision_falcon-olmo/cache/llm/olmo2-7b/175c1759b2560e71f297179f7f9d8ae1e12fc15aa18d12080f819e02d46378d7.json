@@ -1,0 +1,1 @@
+{"text": "Answer: Rastafarianism\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10258.211383999878, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 159.2706077187529}}

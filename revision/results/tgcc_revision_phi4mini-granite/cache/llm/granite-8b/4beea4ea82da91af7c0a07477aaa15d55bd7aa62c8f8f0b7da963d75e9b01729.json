@@ -1,0 +1,1 @@
+{"text": "Answer: A) Elevation\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31042.05113900025, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 422.6452673750032}}

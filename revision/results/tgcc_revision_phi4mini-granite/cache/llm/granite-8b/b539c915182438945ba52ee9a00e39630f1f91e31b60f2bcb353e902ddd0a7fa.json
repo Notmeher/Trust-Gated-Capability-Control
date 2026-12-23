@@ -1,0 +1,1 @@
+{"text": "Answer: Harry Potter and the Prisoner of Azkaban\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28099.342062999996, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

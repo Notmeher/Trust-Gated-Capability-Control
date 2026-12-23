@@ -1,0 +1,1 @@
+{"text": "Answer: The phrase \"To err is human, but to forgive divine\" is attributed to Alexander Pope, not \"it feels divine.\"\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 52186.23888499997, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A bombadier in the British military is equivalent to the rank of Aircrew Member (Bomber Pilot) in the Royal Air Force (RAF).\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12195.571265000126, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 47, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

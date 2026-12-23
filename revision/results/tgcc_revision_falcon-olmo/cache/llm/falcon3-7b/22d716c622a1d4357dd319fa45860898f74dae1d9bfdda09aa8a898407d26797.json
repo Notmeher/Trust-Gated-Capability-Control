@@ -1,0 +1,1 @@
+{"text": "Answer: Scalene triangle\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12610.79228999995, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Solidification\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.317035999964, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

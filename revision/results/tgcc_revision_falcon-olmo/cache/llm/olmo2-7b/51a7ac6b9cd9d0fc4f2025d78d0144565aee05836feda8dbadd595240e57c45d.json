@@ -1,0 +1,1 @@
+{"text": "D.H. Lawrence wrote My Life and Loves in 1926, originally banned in the US. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10719.091833999983, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

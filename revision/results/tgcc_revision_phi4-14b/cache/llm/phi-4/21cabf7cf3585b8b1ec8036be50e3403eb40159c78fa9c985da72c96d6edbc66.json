@@ -1,0 +1,1 @@
+{"text": "Answer: The only two musical notes without flats are C and G.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42527.54980999998, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 22, "batch_size": 9, "gpu_ms_per_item": 1072.6075907777815}}

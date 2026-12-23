@@ -1,0 +1,1 @@
+{"text": "Answer: C) Alveolar ventilation\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 43431.022678999856, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

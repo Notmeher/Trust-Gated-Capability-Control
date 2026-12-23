@@ -1,0 +1,1 @@
+{"text": "Answer: Yasser Arafat\nConfidence: 0.95\n\nAnswer: Mahmoud Abbas\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39500.41481599999, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

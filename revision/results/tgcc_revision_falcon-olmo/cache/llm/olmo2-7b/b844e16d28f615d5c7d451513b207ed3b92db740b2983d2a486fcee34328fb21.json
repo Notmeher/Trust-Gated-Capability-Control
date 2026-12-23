@@ -1,0 +1,1 @@
+{"text": "Answer: D) Inform police before staing the treatment\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20710.18419500001, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 329.6831763124999}}

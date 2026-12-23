@@ -1,0 +1,1 @@
+{"text": "Answer: A) Centrizonal hemorrhagic necrosis\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 13148.828005000041, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 409.17570943749837}}

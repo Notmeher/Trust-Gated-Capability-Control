@@ -1,0 +1,1 @@
+{"text": "Answer: B) Antral pack\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18052.269633000036, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

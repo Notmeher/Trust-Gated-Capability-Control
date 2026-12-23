@@ -1,0 +1,1 @@
+{"text": "Answer: Denali National Park\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12647.181661000104, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 177.5722317187487}}

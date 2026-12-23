@@ -1,0 +1,1 @@
+{"text": "Answer: The Cathedral of Christ the Saviour\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38344.27764499992, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

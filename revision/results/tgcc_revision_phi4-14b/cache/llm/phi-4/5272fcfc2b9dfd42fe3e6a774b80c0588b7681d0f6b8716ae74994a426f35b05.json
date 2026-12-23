@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aortic stenosis.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 47139.12737600003, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 677.6693868124966}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Citric acid is extracted from the juice of lemons, oranges, limes, and grapefruit. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12805.607606999956, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 30, "batch_size": 25, "gpu_ms_per_item": 225.97067943999718}}

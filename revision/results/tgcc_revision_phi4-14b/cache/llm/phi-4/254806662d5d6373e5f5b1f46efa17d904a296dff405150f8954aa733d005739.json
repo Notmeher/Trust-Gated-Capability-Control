@@ -1,0 +1,1 @@
+{"text": "Answer: The book \"My Life and Loves\" was written by Havelock Ellis.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48970.60929200007, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 945.9248613750049}}

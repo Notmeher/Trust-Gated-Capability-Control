@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pigtail inseion and drainage\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19215.915251999944, "filtered": false, "meta": {"input_tokens": 235, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

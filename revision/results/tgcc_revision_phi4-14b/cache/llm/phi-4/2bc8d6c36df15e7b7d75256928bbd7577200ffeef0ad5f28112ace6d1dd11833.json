@@ -1,0 +1,1 @@
+{"text": "Answer: The Chimera, a creature with the head of a lion, the body of a goat, and the tail of a serpent.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46951.96989600004, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

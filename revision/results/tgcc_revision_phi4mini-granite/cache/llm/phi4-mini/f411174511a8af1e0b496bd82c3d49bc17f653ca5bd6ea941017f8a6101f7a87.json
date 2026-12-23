@@ -1,0 +1,1 @@
+{"text": "Answer: B) Elongated\nConfidence: 0.15\n\nAnswer: A) Straight\nConfidence: 0.05\n\nAnswer: C) Shortened\nConfidence: 0.10\n\nAnswer: D) More concave\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21508.540516000037, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 57, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

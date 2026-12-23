@@ -1,0 +1,1 @@
+{"text": "Answer: Art Garfunkel trained to be a professional architect but didn't qualify.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46950.55110999999, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

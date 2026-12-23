@@ -1,0 +1,1 @@
+{"text": "Answer: A) Fecal fat estimation  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25779.669929999953, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Vladimir Nabokov\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14551.375525000025, "filtered": false, "meta": {"input_tokens": 154, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

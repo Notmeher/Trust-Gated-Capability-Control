@@ -1,0 +1,1 @@
+{"text": "Answer: B) Peripheral palisading with central stromal retraction artefact\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23164.918645999933, "filtered": false, "meta": {"input_tokens": 267, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

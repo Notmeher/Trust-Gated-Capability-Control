@@ -1,0 +1,1 @@
+{"text": "Answer: The Japanese share index is called the Tokyo Stock Exchange Composite Index.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13497.57746399996, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

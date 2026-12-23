@@ -1,0 +1,1 @@
+{"text": "Answer: There are 28 pieces in a standard set of dominoes.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18731.446807999986, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

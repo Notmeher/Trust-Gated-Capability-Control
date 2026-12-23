@@ -1,0 +1,1 @@
+{"text": "Answer: A) Presynaptic alpha-receptors\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19206.969555999876, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

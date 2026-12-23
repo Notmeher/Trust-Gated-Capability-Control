@@ -1,0 +1,1 @@
+{"text": "Answer: D) Erythromycin.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22780.896616000064, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 321.5486490624997}}

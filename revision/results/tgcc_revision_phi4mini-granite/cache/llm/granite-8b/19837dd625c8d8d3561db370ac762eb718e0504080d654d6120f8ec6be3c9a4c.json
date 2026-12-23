@@ -1,0 +1,1 @@
+{"text": "Answer: Exubern was the artist who had a 70s No 1 hit with \"Kiss You All Over\".\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37363.296472, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

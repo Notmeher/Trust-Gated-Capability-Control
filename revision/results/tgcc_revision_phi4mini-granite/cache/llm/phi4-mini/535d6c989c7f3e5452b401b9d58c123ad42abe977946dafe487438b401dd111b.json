@@ -1,0 +1,1 @@
+{"text": "Answer: The first artificial satellites, Sputnik 1 and Sputnik 2\nConfidence: 0.95\n\nAnswer: The first manned spacecraft, Mercury-Redstone 3\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 30880.116159999943, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 582.0846044062478}}

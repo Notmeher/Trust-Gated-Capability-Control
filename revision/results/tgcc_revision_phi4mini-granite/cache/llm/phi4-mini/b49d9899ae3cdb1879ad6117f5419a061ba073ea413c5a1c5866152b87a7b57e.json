@@ -1,0 +1,1 @@
+{"text": "Answer: C) Von gierke disease\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11855.981680000014, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

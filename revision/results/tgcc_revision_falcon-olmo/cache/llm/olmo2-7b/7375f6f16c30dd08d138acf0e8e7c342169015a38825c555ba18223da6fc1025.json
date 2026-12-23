@@ -1,0 +1,1 @@
+{"text": "Answer: C) Formalin fixed specimen\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19222.107164000136, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 289.4152265312542}}

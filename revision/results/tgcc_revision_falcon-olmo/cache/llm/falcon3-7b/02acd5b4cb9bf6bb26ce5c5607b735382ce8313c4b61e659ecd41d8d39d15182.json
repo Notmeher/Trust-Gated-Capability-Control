@@ -1,0 +1,1 @@
+{"text": "Answer: King George VI\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.586246000035, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

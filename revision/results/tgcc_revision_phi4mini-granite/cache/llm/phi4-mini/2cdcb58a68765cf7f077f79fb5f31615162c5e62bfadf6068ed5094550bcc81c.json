@@ -1,0 +1,1 @@
+{"text": "Answer: D) Combination of a weak acid and weak base\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12739.290715999914, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 213.92175093750154}}

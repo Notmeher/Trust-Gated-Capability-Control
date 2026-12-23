@@ -1,0 +1,1 @@
+{"text": "Answer: The Grand Canyon in Alaska  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10765.085167000052, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 151.72342093750046}}

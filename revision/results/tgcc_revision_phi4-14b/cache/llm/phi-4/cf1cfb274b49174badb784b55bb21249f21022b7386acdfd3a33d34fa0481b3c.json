@@ -1,0 +1,1 @@
+{"text": "Answer: Oprah Winfrey made her big screen acting debut in \"The Color Purple\" (1985).\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42698.62958500016, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

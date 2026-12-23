@@ -1,0 +1,1 @@
+{"text": "Answer: B) Secondary active transpo\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12312.243148000107, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

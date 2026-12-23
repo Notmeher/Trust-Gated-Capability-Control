@@ -1,0 +1,1 @@
+{"text": "Answer: B) Rett's syndrome\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14870.102999999972, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

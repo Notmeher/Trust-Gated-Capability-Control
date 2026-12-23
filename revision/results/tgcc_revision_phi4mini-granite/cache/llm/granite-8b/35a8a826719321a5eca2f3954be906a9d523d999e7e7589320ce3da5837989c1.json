@@ -1,0 +1,1 @@
+{"text": "Answer: Truman Capote's last name before his adoption was St. George Capote.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.490483999965, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

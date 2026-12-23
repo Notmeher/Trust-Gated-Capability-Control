@@ -1,0 +1,1 @@
+{"text": "The Phantom of the Opera Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14819.440081000039, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

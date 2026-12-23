@@ -1,0 +1,1 @@
+{"text": "Answer: Woody Herman founded his own orchestra in 1939.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36123.6717910001, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

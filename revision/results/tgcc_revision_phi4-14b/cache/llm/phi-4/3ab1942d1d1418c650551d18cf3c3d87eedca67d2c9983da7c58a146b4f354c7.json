@@ -1,0 +1,1 @@
+{"text": "Answer: A) CPK\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49156.305590999866, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 753.7572478125014}}

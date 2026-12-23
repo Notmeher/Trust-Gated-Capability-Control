@@ -1,0 +1,1 @@
+{"text": "Answer: Aquatic plants\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42364.10682400003, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

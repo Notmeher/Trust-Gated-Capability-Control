@@ -1,0 +1,1 @@
+{"text": "Answer: The sun and moon stood still before Joshua.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36243.06523299993, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

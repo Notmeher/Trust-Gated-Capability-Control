@@ -1,0 +1,1 @@
+{"text": "Answer: B) Middle meatus\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21728.951216999918, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

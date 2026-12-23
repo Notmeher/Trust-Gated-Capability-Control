@@ -1,0 +1,1 @@
+{"text": "Answer: D) Aspirin\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18881.756107, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 266.1731690937543}}

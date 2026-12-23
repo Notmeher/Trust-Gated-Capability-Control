@@ -1,0 +1,1 @@
+{"text": "Answer: The Chimera is a mythological beast with the head of a lion, the body of a goat, and the tail of a serpent or dragon.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 36242.05896000001, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

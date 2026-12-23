@@ -1,0 +1,1 @@
+{"text": "Answer: Oscar Wilde\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.348296999968, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

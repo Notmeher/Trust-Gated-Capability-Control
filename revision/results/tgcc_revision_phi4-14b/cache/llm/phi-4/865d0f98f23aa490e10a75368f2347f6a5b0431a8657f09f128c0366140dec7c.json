@@ -1,0 +1,1 @@
+{"text": "Answer: B) Increased temperature of developer\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51227.92108399994, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 718.3825761249949}}

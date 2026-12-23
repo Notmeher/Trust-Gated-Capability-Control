@@ -1,0 +1,1 @@
+{"text": "Answer: The American venue for the Live Aid concert was held at the John F. Kennedy Center for the Performing Arts in Washington, D.C.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.991234000023, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

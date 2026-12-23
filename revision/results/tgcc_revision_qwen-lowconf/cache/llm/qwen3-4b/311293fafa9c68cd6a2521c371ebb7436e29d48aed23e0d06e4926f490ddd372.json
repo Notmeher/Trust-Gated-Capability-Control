@@ -1,0 +1,1 @@
+{"text": "Answer: William Shatner directed *Three Men and a Baby*  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11053.582011999992, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

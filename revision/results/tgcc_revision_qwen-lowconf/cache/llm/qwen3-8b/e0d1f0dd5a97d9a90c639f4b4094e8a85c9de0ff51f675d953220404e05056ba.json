@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24922.887876999994, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

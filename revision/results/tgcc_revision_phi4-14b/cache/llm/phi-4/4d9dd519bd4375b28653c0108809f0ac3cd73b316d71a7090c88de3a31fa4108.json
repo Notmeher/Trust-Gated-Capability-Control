@@ -1,0 +1,1 @@
+{"text": "Answer: Oscar Wilde\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41572.77725500001, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 668.2442384374951}}

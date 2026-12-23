@@ -1,0 +1,1 @@
+{"text": "Answer: Benjy and Laska were the first two astronauts to conduct a spacewalk in 1958.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44355.81227500006, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

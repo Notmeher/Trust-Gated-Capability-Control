@@ -1,0 +1,1 @@
+{"text": "Answer: \"I Can't Go for That (No Can Do)\" by Hall & Oates.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36243.092703999995, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cryptococcus neoformans\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18882.23773300001, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 266.1731690937543}}

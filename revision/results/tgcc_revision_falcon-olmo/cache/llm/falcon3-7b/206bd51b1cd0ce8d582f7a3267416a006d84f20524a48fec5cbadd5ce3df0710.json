@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is found in the nucleus of cells.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.339080999962, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

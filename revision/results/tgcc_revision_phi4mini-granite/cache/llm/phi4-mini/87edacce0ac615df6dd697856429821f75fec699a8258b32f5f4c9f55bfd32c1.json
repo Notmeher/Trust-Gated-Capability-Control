@@ -1,0 +1,1 @@
+{"text": "Answer: Rock & Roll Revolution\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37669.04121199997, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

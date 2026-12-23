@@ -1,0 +1,1 @@
+{"text": "Answer: B) Internal iliac artery ligation\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48889.677463, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 761.2707269374965}}

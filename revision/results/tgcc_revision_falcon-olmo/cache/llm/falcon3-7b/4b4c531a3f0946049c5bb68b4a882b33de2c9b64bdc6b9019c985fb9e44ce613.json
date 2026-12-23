@@ -1,0 +1,1 @@
+{"text": "Answer: Spam is unsolicited email that promotes products or services.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14550.488515999972, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

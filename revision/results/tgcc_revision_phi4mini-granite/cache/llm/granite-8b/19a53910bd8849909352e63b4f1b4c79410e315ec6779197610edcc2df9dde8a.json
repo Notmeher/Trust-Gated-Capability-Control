@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ferropoin\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27571.796805000304, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 431.13858171875563}}

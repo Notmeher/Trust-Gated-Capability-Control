@@ -1,0 +1,1 @@
+{"text": "Answer: They promoted a line of fruit smoothies.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12426.33886400006, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 170.41698812500172}}

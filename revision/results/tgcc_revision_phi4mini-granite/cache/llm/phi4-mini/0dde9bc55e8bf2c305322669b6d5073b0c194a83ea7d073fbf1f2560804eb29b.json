@@ -1,0 +1,1 @@
+{"text": "Answer: C) International Classification of Diseases, 10th revision\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12867.43910999985, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 181.1783063437531}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Beloved was the first movie featuring Meryl Streep since The Color Purple in 1985.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41290.03892499986, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Yes, the letter t is the second most common letter used in the English language.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 10483.027931999914, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 29, "batch_size": 12, "gpu_ms_per_item": 318.86806749999624}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) siRNA\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49382.59928399998, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 822.1500134999928}}

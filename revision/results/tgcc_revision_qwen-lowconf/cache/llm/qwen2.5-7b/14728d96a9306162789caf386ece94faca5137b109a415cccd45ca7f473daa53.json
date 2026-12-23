@@ -1,0 +1,1 @@
+{"text": "Answer: A) Length of the muscle at rest\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22150.555293000027, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

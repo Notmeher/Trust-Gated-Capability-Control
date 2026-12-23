@@ -1,0 +1,1 @@
+{"text": "Answer: King Louis XV was the king of France at the time of the French Revolution.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46812.01658400005, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

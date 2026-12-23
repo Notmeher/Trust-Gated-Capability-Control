@@ -1,0 +1,1 @@
+{"text": "Answer: The Godfather\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14678.468241999894, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

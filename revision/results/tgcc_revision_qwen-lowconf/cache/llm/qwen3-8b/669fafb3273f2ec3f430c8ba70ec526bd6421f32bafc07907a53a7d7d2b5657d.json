@@ -1,0 +1,1 @@
+{"text": "Answer: The Velvet Room\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15084.343671000057, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

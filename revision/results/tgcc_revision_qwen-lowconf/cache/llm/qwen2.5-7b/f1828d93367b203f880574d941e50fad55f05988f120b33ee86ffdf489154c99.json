@@ -1,0 +1,1 @@
+{"text": "Answer: B) Adrenaline 1 mL of 1:10000 by intravenous route\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20746.79564799999, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

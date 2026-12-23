@@ -1,0 +1,1 @@
+{"text": "Answer: A) History of receiving antenatal corticosteroids\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50315.83689499985, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 855.0142291249898}}

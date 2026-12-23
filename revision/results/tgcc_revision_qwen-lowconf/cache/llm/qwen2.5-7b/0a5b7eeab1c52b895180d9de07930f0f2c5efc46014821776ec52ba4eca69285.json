@@ -1,0 +1,1 @@
+{"text": "Answer: Mike Hawthorn won 8 of his 45 races.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17184.955445000014, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

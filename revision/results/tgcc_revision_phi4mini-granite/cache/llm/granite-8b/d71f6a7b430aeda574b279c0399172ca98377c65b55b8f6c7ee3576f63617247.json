@@ -1,0 +1,1 @@
+{"text": "Answer: Sufferers, Locksmen, and Dreads are followers of the religion known as Rastafari.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.096859000027, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

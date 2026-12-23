@@ -1,0 +1,1 @@
+{"text": "Answer: The Encyclopedia Britannica was first published in the year 1771.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37362.63522500008, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

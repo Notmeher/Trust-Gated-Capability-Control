@@ -1,0 +1,1 @@
+{"text": "Answer: Sand is the primary raw material used for making glass, along with soda ash and limestone.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 48248.83842899999, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

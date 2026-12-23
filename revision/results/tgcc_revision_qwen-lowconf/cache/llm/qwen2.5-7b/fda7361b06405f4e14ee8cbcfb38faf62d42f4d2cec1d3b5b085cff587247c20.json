@@ -1,0 +1,1 @@
+{"text": "Answer: They were early space probes designed to orbit the Earth.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11741.700552999873, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Simple lipid\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20465.255436999996, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 306.70779559375205}}

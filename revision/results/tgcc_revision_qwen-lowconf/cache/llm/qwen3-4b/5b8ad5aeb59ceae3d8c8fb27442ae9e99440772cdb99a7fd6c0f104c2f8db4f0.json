@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler was in the title of the musical because it was originally a 1960s British comedy film set in a rural village in Scotland.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11643.288815000005, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 45, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

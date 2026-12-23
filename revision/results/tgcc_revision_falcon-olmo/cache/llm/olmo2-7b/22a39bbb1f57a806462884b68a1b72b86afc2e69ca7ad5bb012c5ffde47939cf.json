@@ -1,0 +1,1 @@
+{"text": "The last UK No. 1 for Blondie was \"The Tide Is High\" in 1980. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15395.644430000175, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

@@ -1,0 +1,1 @@
+{"text": "Answer: John F. Kennedy was the American President when the Berlin Wall was constructed.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51534.890331000046, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

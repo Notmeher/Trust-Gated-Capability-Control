@@ -1,0 +1,1 @@
+{"text": "Answer: The New York Yankees\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12579.179790000013, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

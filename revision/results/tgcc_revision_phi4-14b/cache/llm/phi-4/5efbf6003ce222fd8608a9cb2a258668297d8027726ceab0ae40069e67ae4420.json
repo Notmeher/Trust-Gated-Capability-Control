@@ -1,0 +1,1 @@
+{"text": "Answer: Colonel Tom Parker\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11724.744827999984, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

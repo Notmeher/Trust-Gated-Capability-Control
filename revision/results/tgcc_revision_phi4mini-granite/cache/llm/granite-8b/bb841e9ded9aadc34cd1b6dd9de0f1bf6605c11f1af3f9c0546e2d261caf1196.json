@@ -1,0 +1,1 @@
+{"text": "Answer: The third molars, also known as wisdom teeth\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21022.228550000138, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

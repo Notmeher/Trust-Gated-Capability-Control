@@ -1,0 +1,1 @@
+{"text": "The Pacific terminus of the Trans Siberian Railway is Vladivostok, a bustling port city in Russia's Far East. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16943.427496000142, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

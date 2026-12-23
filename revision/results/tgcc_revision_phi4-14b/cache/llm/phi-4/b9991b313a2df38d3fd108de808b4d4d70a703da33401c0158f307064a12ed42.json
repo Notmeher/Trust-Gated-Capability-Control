@@ -1,0 +1,1 @@
+{"text": "Answer: Taylor Swift was born on the same day as Rich Little.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38234.978463000065, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

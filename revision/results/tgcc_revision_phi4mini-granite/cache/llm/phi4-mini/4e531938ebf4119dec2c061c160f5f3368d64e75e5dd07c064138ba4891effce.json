@@ -1,0 +1,1 @@
+{"text": "Answer: Harrison Scott Ford\nConfidence: 0.95\n\nAnswer: Harrison Ford\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.97393100004, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Thierry Henry\nConfidence: 0.95\n\n(Note: The correct answer is actually Dennis Bergkamp, who held the record until it was surpassed by Thierry Henry in 2001.)", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 30882.30682599999, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 582.0846044062478}}

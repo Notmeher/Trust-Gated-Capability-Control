@@ -1,0 +1,1 @@
+{"text": "Answer: A) Wedging\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44967.23188300029, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 692.1090416250024}}

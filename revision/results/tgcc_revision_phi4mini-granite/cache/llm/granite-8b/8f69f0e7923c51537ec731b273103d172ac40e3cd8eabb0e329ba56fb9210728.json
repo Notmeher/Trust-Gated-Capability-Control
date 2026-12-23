@@ -1,0 +1,1 @@
+{"text": "Answer: Taphephobia is the abnormal fear of being buried alive or of being confined or trapped in a small space.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18440.486416000113, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

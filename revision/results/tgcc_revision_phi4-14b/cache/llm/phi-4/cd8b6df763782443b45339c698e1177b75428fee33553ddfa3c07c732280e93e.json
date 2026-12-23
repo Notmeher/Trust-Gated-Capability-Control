@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated in a staged event involving a malfunctioning car engine that led to a fatal accident.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39230.60854200003, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 593.8006267499958}}

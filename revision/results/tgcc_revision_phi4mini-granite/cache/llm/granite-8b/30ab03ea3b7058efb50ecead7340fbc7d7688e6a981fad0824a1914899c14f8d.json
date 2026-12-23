@@ -1,0 +1,1 @@
+{"text": "Answer: The Kansas City Royals are a Major League Baseball team based in Kansas City, Missouri.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.8809540001, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

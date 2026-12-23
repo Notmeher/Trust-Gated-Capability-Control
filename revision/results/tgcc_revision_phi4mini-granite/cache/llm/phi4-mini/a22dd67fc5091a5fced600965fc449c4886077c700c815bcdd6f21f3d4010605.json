@@ -1,0 +1,1 @@
+{"text": "Answer: The study of algal diseases\nConfidence: 1.0\n\nIn medicine, algology is the study of what?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14012.215481999989, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

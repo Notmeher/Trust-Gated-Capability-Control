@@ -1,0 +1,1 @@
+{"text": "Answer: B) TV endocarditis due to Staph. aureus\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28398.27744399986, "filtered": false, "meta": {"input_tokens": 248, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

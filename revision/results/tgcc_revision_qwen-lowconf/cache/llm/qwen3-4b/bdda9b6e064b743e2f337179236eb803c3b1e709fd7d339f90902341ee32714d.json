@@ -1,0 +1,1 @@
+{"text": "Answer: C) Onset of distress after 6 hours of birth  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16631.298634000017, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

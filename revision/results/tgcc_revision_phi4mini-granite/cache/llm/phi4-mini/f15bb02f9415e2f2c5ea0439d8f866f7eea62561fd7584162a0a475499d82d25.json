@@ -1,0 +1,1 @@
+{"text": "Answer: Gas Mark 7\nConfidence: 1.0\n\nIn cooking, 190 degrees Celsius is the equivalent to Gas Mark 7. This is a standard conversion used in British cookery.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14010.790097000041, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

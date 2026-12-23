@@ -1,0 +1,1 @@
+{"text": "Answer: Nigeria\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.82811200003, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

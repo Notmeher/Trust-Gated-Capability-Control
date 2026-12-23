@@ -1,0 +1,1 @@
+{"text": "Answer: Eutrophication\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.27148999993, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

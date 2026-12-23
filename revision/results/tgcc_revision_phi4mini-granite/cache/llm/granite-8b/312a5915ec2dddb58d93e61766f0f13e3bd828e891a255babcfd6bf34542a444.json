@@ -1,0 +1,1 @@
+{"text": "Answer: The last inmate of Spandau Prison was reportedly Albert Speer.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.55245900012, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

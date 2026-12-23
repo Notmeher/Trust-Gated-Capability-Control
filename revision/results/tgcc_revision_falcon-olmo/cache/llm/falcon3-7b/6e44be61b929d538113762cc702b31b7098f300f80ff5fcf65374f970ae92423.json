@@ -1,0 +1,1 @@
+{"text": "Answer: A) Agent with high blood gas solubility\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21197.93400499998, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Bonaparte\nConfidence: 1.0\n\nBonaparte is a portmanteau of Napoleon and patriot, referring to unthinking or blind patriotism.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38344.88072400006, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 600.3243110937503}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Importance of Being Earnest was written by Oscar Fingal O'Flahertie Wills Wilde.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25877.753575000042, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

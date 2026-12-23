@@ -1,0 +1,1 @@
+{"text": "Answer: The first Tarzan novel was published in 1910.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39230.82476600007, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 593.8006267499958}}

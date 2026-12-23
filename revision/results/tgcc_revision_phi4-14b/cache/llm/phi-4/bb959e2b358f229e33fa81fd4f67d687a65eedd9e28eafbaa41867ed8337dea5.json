@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts played the role of Tinker Bell in Steven Spielberg's \"Hook.\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37858.358925999935, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 505.3504743750068}}

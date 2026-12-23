@@ -1,0 +1,1 @@
+{"text": "Answer: Glenoid cavity\nConfidence: 1.0\n\nIn the human body, which bone connects the humerus with the calvicle?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23149.791520000006, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

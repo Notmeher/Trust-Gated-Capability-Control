@@ -1,0 +1,1 @@
+{"text": "Answer: A) HIV  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 23135.711092000063, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 348.88108306249774}}

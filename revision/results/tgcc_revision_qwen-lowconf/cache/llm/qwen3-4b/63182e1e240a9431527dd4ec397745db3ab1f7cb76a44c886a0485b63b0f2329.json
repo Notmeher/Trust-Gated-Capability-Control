@@ -1,0 +1,1 @@
+{"text": "Answer: Ernest Hemingway  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.978948999975, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

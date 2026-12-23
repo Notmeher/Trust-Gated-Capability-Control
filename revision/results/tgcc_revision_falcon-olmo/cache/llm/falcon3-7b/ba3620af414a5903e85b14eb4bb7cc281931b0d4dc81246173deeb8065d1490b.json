@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18274.847194999893, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 14, "batch_size": 25, "gpu_ms_per_item": 311.29228464000334}}

@@ -1,0 +1,1 @@
+{"text": "Brian Wilson Answer: Brian Wilson Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11837.797357999989, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

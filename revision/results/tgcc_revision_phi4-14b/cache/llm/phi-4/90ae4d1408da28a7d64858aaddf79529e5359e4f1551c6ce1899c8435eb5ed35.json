@@ -1,0 +1,1 @@
+{"text": "Answer: B) Central bureau of health investigation\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 51249.65892799992, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 809.559535687498}}

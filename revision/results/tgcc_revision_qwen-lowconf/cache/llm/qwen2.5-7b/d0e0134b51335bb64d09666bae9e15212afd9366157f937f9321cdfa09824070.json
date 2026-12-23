@@ -1,0 +1,1 @@
+{"text": "Answer: C) Nucleus of tractus solitarius\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22153.195088000073, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

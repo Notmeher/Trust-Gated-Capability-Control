@@ -1,0 +1,1 @@
+{"text": "Answer: B) Doxycycline\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19215.704000999947, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

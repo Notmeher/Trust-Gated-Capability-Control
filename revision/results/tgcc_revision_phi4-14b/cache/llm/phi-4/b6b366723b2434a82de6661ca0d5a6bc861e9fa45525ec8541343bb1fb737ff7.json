@@ -1,0 +1,1 @@
+{"text": "Answer: C) Posterior\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 10730.714116999934, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 669.4391671875053}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cauda equine syndrome\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49610.198954, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 862.1645443749912}}

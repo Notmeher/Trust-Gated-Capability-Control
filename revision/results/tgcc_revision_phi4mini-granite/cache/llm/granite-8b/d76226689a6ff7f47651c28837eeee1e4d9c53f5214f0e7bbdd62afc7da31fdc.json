@@ -1,0 +1,1 @@
+{"text": "Answer: Sir Simon Rattle\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29037.633538000136, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

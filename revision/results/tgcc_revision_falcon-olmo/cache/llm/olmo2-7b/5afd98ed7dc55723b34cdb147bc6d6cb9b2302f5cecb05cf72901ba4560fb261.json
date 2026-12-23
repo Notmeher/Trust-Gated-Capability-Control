@@ -1,0 +1,1 @@
+{"text": "Answer: B) Its components can be increased or decreased in the body as needed\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19571.840006000002, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

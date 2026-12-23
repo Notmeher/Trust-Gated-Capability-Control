@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ionization\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21584.17035499997, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

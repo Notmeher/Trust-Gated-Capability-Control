@@ -1,0 +1,1 @@
+{"text": "Answer: D) Alveolar membrane is less permeable\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20710.476422000058, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 329.6831763124999}}

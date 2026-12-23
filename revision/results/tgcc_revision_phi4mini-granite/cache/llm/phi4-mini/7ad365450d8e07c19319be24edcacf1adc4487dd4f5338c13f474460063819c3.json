@@ -1,0 +1,1 @@
+{"text": "Answer: D) DHEA\nConfidence: 0.15\n\nAnswer: A) Progesterone\nConfidence: 0.05\n\nAnswer: B) Testosterone\nConfidence: 0.10\n\nAnswer: C) Estrogen\nConfidence: 0.08", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 25027.832648999945, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 57, "batch_size": 32, "gpu_ms_per_item": 369.5253768125042}}

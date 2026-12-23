@@ -1,0 +1,1 @@
+{"text": "Answer: C) Neonatal pulmonary alveolar proteinosis\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8837.208407999924, "filtered": false, "meta": {"input_tokens": 239, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

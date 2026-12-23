@@ -1,0 +1,1 @@
+{"text": "Answer: D) Mask  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16072.255429000052, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 232.40486981250186}}

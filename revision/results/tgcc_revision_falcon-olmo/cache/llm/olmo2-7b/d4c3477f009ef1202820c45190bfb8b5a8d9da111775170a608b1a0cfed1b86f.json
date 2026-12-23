@@ -1,0 +1,1 @@
+{"text": "Ecklonia radiata is a type of seaweed that grows up to 100 meters in length and is farmed for its alginates. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.295966000005, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

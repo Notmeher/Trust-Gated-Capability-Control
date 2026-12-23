@@ -1,0 +1,1 @@
+{"text": "Answer: C) 418 CrPC\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35812.2750189998, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

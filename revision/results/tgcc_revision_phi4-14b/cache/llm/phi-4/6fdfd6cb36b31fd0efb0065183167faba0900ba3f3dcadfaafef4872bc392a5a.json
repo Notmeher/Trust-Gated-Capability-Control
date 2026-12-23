@@ -1,0 +1,1 @@
+{"text": "Answer: The scientific name for the heart's pacemaker is the \"atrioventricular node.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42615.33537700007, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

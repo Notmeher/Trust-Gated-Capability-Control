@@ -1,0 +1,1 @@
+{"text": "Answer: D) Polyhydramnios\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19556.303823999995, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 313.73465468749373}}

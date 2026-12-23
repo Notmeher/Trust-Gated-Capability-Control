@@ -1,0 +1,1 @@
+{"text": "Answer: Anthony Hopkins played President Abraham Lincoln in the film \"Lincoln.\"\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15674.378896999997, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

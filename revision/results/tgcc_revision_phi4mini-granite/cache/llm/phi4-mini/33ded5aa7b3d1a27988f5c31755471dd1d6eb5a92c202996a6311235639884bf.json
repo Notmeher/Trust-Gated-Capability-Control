@@ -1,0 +1,1 @@
+{"text": "Answer: Myanmar\nConfidence: 1.0\n\nAung San Suu Kyi is a controversial leader in Myanmar.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37957.548107999966, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 594.489310156252}}

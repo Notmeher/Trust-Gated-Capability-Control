@@ -1,0 +1,1 @@
+{"text": "Answer: The Bodyguard\nConfidence: 0.15\n\nAnswer: White Man's Burden\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 41184.872998999934, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 619.5228001562505}}

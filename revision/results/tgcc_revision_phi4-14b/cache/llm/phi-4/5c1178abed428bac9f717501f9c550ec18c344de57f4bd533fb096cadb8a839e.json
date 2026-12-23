@@ -1,0 +1,1 @@
+{"text": "Answer: The alligator snapping turtle (Macrochelys temminckii) and the Chinese alligator (Alligator sinensis).\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42363.79387900001, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

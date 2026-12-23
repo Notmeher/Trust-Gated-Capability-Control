@@ -1,0 +1,1 @@
+{"text": "Answer: A) Cystic fibrosis patient\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46833.40017099977, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 680.7524796874986}}

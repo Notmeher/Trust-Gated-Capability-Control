@@ -1,0 +1,1 @@
+{"text": "Answer: Charles Chaplin\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15279.509473999951, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

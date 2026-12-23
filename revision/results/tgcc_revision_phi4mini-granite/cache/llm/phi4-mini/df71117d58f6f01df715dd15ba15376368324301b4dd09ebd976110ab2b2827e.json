@@ -1,0 +1,1 @@
+{"text": "Answer: A Kid For Two...Death\nConfidence: 1.0\n\nWolf Mankowitz wrote the 1953 novel 'A Kid For Two...Death'.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23153.384569000023, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

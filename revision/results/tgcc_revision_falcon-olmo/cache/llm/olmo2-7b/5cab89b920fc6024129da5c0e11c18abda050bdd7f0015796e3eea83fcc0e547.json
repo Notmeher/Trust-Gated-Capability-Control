@@ -1,0 +1,1 @@
+{"text": "Answer: B) Type II error\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21584.22682699984, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Yasser Arafat\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15480.398164000007, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 270.95954631249697}}

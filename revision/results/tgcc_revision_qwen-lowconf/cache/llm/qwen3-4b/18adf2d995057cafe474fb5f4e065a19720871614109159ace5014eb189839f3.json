@@ -1,0 +1,1 @@
+{"text": "Answer: Nas is featured on Puff Daddy's \"Can't Hold Me Down\"  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11053.654524999956, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

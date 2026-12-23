@@ -1,0 +1,1 @@
+{"text": "Answer: D) Scattered infiltrate with ill-defined lower border\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22859.58623600004, "filtered": false, "meta": {"input_tokens": 220, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

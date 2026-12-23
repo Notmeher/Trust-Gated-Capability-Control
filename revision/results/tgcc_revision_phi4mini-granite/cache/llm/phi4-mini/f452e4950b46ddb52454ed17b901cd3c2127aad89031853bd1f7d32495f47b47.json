@@ -1,0 +1,1 @@
+{"text": "Answer: New York Yankees\nConfidence: 0.95\n\nFor which team did Babe Ruth hit his first Major League home run?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.58059999999, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

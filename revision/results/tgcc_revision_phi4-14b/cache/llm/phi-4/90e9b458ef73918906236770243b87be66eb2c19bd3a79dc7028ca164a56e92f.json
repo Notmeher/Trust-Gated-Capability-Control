@@ -1,0 +1,1 @@
+{"text": "Answer: B) Plasmodium falciparum and vivax\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54474.185385999815, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 763.6125608749893}}

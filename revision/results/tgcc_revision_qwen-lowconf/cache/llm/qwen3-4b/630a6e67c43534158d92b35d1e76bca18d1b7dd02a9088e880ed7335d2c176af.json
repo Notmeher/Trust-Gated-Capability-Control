@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pyogenic granuloma  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14116.64500500001, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 216.8150765312511}}

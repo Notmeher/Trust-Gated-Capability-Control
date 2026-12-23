@@ -1,0 +1,1 @@
+{"text": "Answer: Princess Fiona\nConfidence: 1.0\n\n\"Who won the Academy Award for Best Actor for their role in the film 'The Shawshank Redemption'?\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37738.25065000005, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

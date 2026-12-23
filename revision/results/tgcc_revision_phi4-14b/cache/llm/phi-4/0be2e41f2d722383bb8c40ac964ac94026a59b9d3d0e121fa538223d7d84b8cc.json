@@ -1,0 +1,1 @@
+{"text": "Answer: Carbon dioxide is the second most common gas in the atmosphere.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51702.72605599985, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 796.5736793750011}}

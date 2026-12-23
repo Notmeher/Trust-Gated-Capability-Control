@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nuclear palisading  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14683.596651000016, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 230.42829940624898}}

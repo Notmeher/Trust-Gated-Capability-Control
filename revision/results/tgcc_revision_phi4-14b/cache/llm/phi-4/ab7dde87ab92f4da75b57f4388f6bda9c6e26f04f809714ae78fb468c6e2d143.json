@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was Jackie Joyner Kersee's sister.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39944.683334000045, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

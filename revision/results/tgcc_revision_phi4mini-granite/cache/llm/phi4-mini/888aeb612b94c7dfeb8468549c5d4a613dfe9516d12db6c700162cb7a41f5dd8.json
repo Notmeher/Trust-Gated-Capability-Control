@@ -1,0 +1,1 @@
+{"text": "Answer: D) Serum creatinine levels\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22167.916401999944, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 362.39351165625067}}

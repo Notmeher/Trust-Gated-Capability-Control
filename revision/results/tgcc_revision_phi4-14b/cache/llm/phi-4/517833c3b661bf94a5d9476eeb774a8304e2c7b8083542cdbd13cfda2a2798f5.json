@@ -1,0 +1,1 @@
+{"text": "Answer: Leon Trotsky\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36890.79396300008, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Cleveland\nConfidence: 0.95\n\nAnswer: Columbus\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.27103499996, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

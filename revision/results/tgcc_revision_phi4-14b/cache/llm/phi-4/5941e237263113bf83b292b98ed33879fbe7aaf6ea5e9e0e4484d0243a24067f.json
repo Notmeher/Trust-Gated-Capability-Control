@@ -1,0 +1,1 @@
+{"text": "Answer: Rita Coolidge sang the title song for \"Diamonds Are Forever.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.61916699998, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

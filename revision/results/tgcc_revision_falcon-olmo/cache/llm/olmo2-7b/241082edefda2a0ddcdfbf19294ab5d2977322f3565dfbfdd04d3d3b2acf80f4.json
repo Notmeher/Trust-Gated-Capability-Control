@@ -1,0 +1,1 @@
+{"text": "Answer: B) Synovial membrane\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19750.421325999923, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 324.8546209375007}}

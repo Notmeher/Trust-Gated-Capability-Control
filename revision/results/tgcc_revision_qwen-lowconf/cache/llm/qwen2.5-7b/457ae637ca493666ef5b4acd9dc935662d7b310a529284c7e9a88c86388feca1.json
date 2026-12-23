@@ -1,0 +1,1 @@
+{"text": "Answer: C) Dentate nucleus\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13487.133805999974, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 17, "batch_size": 12, "gpu_ms_per_item": 300.06473216667473}}

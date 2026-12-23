@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bilateral TMJ ankylosis\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21201.20762800002, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

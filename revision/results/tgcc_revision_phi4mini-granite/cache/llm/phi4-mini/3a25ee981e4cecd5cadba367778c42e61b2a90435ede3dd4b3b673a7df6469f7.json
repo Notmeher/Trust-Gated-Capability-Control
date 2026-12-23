@@ -1,0 +1,1 @@
+{"text": "Answer: In the muscles of a vertebrate, specifically in the heart muscle.\nConfidence: 0.95\n\nAnswer: In the liver of a vertebrate.\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21682.41376499998, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Catherine Parr\nConfidence: 98%", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.38464499985, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

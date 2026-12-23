@@ -1,0 +1,1 @@
+{"text": "Answer: Mathematics\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12182.066673999998, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

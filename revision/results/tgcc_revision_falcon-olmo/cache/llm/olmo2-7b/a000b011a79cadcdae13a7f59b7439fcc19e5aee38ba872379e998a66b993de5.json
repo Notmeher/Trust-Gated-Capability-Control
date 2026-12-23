@@ -1,0 +1,1 @@
+{"text": "Answer: Harrison Ford is actually known as Henry Ford III. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12782.647231000055, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 198.9755447499988}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Bandar Seri Begawan International Airport is located in Bandar Seri Begawan, Brunei.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19623.09334800011, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Little finger\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26959.746805000123, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 456.74873703124774}}

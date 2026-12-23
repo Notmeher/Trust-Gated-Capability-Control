@@ -1,0 +1,1 @@
+{"text": "Answer: From within the event horizon of a black hole.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11745.566100000133, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

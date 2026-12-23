@@ -1,0 +1,1 @@
+{"text": "Barbara Eden was the star of the film based on the record \"Harper Valley PTA\" by Jeannie C. Riley. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12468.771212000092, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

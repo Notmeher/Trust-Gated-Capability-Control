@@ -1,0 +1,1 @@
+{"text": "Answer: B) Temporal lobe\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48889.828089000046, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 694.3109377500036}}

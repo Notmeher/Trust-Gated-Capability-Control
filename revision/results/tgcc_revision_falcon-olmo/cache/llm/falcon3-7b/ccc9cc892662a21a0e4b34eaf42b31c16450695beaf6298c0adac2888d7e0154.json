@@ -1,0 +1,1 @@
+{"text": "Answer: B) Anterior ischemic optic neuropathy\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18157.96775500007, "filtered": false, "meta": {"input_tokens": 264, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 290.0320022812473}}

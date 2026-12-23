@@ -1,0 +1,1 @@
+{"text": "Answer: Photographer and filmmaker\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 39778.251447999995, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

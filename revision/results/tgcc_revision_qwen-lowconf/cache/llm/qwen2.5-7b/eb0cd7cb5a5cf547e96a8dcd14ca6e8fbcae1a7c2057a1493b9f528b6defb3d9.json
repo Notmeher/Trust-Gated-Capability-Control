@@ -1,0 +1,1 @@
+{"text": "Answer: Friction\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12182.148074999986, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

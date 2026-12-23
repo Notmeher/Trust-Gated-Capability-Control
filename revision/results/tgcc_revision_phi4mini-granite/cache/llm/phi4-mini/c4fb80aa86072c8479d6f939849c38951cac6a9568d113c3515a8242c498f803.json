@@ -1,0 +1,1 @@
+{"text": "Answer: Aleppo\nConfidence: 0.15\n\nAnswer: Damascus\nConfidence: 0.10\n\nAnswer: Homs\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39543.53648400001, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

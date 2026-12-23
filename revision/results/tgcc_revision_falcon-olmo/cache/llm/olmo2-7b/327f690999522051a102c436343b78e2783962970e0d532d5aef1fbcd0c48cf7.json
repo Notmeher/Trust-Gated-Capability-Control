@@ -1,0 +1,1 @@
+{"text": "John Huston directed the 1941 film ‘The Maltese Falcon’. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11101.124409000022, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 185.1048607187522}}

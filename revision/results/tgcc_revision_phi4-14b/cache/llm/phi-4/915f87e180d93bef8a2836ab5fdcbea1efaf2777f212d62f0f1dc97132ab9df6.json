@@ -1,0 +1,1 @@
+{"text": "Answer: There are no golf courses in Antarctica, so no golf balls are used there.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.08055700008, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

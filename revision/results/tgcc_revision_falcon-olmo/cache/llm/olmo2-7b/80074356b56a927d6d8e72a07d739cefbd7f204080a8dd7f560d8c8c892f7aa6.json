@@ -1,0 +1,1 @@
+{"text": "Answer: B) Endothelial cells\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18881.463925000164, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 266.1731690937543}}

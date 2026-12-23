@@ -1,0 +1,1 @@
+{"text": "Answer: Gary Lewis and the Playboys\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 36505.832460999954, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

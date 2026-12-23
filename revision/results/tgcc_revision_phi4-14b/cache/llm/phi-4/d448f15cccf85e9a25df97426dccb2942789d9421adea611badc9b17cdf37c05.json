@@ -1,0 +1,1 @@
+{"text": "Answer: The sun and moon stood still before King David during his battle against the Philistines.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.439359, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

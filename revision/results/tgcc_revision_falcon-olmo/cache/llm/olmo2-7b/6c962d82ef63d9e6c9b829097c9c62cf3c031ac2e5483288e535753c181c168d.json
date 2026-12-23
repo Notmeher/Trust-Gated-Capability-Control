@@ -1,0 +1,1 @@
+{"text": "Answer: The UK Parliament in London. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.863240000133, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

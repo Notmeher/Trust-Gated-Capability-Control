@@ -1,0 +1,1 @@
+{"text": "Answer: The Internet started in France during the 1960s as part of a government-funded research project.\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12179.714673000035, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

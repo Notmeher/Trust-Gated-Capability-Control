@@ -1,0 +1,1 @@
+{"text": "Answer: Third molars, also known as wisdom teeth, are the third molars and are always the last to erupt.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.122760999973, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

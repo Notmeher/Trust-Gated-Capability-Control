@@ -1,0 +1,1 @@
+{"text": "Answer: The Orioles are named after the oriole bird, a common bird species in Baltimore, Maryland, where the team originated.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.513136000183, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 43, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

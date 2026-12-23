@@ -1,0 +1,1 @@
+{"text": "Answer: C) Skin of the lower lip\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19221.204876000003, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 289.4152265312542}}

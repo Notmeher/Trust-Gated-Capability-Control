@@ -1,0 +1,1 @@
+{"text": "Answer: Harry Potter and the Philosopher's Stone\nConfidence: 0.95\n\nAnswer: Harry Potter and the Chamber of Secrets\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39986.93291699999, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

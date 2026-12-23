@@ -1,0 +1,1 @@
+{"text": "Answer: Motorized ambulances were first used in the United Kingdom.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.073210000075, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

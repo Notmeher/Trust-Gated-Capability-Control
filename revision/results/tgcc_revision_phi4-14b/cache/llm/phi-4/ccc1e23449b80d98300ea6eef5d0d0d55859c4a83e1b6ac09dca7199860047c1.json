@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ebstein anomaly\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52771.032461, "filtered": false, "meta": {"input_tokens": 225, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 837.7566587499956}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Sinus node\nConfidence: 0.95\n\nAnswer: Sinoatrial node\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39125.019264999995, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

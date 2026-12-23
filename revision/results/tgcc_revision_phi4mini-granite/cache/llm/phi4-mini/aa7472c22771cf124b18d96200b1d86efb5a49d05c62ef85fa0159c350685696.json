@@ -1,0 +1,1 @@
+{"text": "Answer: Sweden\nConfidence: 1.0\n\nThe world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in Sweden.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37594.43889800002, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Adie's tonic pupil\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13742.441704000044, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 275.63027412499963}}

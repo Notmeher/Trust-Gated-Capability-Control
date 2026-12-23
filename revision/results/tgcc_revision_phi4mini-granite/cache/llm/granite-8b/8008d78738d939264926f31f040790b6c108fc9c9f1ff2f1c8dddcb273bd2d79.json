@@ -1,0 +1,1 @@
+{"text": "Answer: Europe covers approximately 2% of the Earth's surface.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31917.279838000013, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

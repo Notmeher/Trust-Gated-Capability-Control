@@ -1,0 +1,1 @@
+{"text": "Answer: Abraham Lincoln\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11875.028712999892, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

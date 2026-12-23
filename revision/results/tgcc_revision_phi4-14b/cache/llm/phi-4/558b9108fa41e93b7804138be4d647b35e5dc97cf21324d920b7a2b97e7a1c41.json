@@ -1,0 +1,1 @@
+{"text": "Answer: CeeLo Green released the 2010 album entitled 'The Lady Killer'.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32507.641868000064, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

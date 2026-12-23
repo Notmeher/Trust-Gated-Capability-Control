@@ -1,0 +1,1 @@
+{"text": "Answer: A) Arachnoiditis\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22148.887427999853, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

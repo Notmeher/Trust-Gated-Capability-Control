@@ -1,0 +1,1 @@
+{"text": "Answer: D) C fibers\nConfidence: 0.15\n\nAnswer: A beta\nConfidence: 0.05\n\nAnswer: A alpha\nConfidence: 0.10\n\nAnswer: B fibers\nConfidence: 0.08", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31315.021534999913, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 50, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

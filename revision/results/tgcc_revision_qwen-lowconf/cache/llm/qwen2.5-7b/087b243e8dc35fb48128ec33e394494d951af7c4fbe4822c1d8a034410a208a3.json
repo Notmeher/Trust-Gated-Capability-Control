@@ -1,0 +1,1 @@
+{"text": "Answer: Geology\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12180.395265000016, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

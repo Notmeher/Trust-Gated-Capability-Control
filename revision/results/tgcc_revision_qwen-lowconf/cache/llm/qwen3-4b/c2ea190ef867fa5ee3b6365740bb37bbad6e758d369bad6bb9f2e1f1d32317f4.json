@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills lie between the Yellowstone River and the Platte River.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11552.248798999926, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Parietal suture\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13487.409938999917, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 19, "batch_size": 12, "gpu_ms_per_item": 300.06473216667473}}

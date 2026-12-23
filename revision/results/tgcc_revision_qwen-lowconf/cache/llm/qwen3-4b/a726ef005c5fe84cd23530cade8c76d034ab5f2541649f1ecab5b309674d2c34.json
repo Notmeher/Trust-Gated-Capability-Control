@@ -1,0 +1,1 @@
+{"text": "Answer: J.G. Ballard  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12439.552262999996, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 168.38372643750077}}

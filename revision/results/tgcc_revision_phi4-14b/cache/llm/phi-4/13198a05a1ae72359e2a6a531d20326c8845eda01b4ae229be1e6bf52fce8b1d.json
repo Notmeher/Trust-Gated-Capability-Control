@@ -1,0 +1,1 @@
+{"text": "Answer: B) Osmotic diuretic  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54401.368284, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 827.5124523125044}}

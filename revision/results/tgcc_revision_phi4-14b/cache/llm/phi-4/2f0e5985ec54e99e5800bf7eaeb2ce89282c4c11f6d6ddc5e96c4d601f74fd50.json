@@ -1,0 +1,1 @@
+{"text": "Answer: Braddock found fame with the surname \"Braddock\" in the pop band \"The Braddocks.\"\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35855.70150399997, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

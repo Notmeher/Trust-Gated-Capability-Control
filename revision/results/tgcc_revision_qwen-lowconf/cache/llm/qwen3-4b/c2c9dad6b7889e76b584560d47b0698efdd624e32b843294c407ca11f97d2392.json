@@ -1,0 +1,1 @@
+{"text": "Answer: Cats  \nConfidence: 0.98", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 1064.790759999994, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 13, "batch_size": 1, "gpu_ms_per_item": 1012.8034180000043}}

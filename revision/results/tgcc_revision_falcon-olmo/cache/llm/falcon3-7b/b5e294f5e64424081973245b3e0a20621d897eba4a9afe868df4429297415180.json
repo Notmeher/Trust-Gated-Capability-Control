@@ -1,0 +1,1 @@
+{"text": "Answer: The Paramount Film Company was originally called the Great Northern Film Company.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15682.2490589999, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

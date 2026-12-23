@@ -1,0 +1,1 @@
+{"text": "Answer: A) 0.002 mg/mL\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 95588.50261900011, "filtered": false, "meta": {"input_tokens": 208, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 3509.8423938750047}}

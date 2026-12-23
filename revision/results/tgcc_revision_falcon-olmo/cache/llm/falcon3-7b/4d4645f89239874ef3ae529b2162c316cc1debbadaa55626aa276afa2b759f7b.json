@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Dick Van Dyke Show\"\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12130.57211599994, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

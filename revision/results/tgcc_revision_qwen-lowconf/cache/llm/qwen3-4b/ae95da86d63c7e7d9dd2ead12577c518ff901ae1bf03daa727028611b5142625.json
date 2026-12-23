@@ -1,0 +1,1 @@
+{"text": "Answer: Emma Stone  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11642.60514700004, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Tuberculosis\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12852.148675999842, "filtered": false, "meta": {"input_tokens": 245, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 184.8594206250027}}

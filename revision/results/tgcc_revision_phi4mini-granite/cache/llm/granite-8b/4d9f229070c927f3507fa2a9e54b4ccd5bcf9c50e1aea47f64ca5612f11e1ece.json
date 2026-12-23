@@ -1,0 +1,1 @@
+{"text": "Answer: Wednesday's child in the poem 'Monday's Child' is full of woe.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21679.39182100008, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Respiratory rate\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21079.11267899999, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 346.40669959375003}}

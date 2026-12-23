@@ -1,0 +1,1 @@
+{"text": "Answer: Philippines\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7041.619170999979, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

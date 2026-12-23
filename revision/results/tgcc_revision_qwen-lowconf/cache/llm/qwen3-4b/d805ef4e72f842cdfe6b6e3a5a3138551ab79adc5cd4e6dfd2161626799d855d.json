@@ -1,0 +1,1 @@
+{"text": "Answer: C) Coefficient of variation  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14546.916913999894, "filtered": false, "meta": {"input_tokens": 171, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 221.37822653125028}}

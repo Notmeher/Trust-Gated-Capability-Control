@@ -1,0 +1,1 @@
+{"text": "Answer: No, the letter t is actually one of the most common letters in the English language.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12456.785689000071, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 29, "batch_size": 25, "gpu_ms_per_item": 247.6862574400002}}

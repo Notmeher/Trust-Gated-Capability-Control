@@ -1,0 +1,1 @@
+{"text": "Answer: D) DHEA\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22859.164113999897, "filtered": false, "meta": {"input_tokens": 202, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

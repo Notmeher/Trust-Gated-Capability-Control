@@ -1,0 +1,1 @@
+{"text": "Answer: D) Vitamin K deficiency  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 28625.693402000026, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 436.455514968749}}

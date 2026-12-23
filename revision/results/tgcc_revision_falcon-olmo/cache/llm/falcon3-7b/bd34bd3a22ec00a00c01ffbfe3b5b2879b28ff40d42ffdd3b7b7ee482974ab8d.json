@@ -1,0 +1,1 @@
+{"text": "Answer: Pyotr Ilyich Tchaikovsky\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7035.1850960000775, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Apollo 17 mission, with astronauts Eugene Cernan and Harrison Schmitt on the lunar surface for about 75 hours.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 50461.665150000044, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

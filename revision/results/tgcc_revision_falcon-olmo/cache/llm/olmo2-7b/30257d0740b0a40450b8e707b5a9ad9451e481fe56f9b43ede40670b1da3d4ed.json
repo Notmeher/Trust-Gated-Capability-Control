@@ -1,0 +1,1 @@
+{"text": "Answer: C) The back of the neck\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19750.14940599999, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 324.8546209375007}}

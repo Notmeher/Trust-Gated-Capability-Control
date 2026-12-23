@@ -1,0 +1,1 @@
+{"text": "Answer: B) District level health survey\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12868.520222000143, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 181.1783063437531}}

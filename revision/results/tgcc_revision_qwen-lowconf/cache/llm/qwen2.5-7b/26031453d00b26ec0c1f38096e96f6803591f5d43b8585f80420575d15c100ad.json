@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by a laser-guided missile fired from a secret underground base.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13563.067315999888, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Albania\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7030.579561000081, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

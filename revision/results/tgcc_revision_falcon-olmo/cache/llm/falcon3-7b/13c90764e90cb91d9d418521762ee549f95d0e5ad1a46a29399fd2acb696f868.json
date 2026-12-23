@@ -1,0 +1,1 @@
+{"text": "Answer: D) Nodular sclerosis\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26505.463134000023, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

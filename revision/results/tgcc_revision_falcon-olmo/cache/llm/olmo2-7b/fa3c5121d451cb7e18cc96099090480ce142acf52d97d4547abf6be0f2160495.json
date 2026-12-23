@@ -1,0 +1,1 @@
+{"text": "Answer: Apollo 11 was the longest moon landing. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11700.204181000117, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 190.95311859375386}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Sirius A\nConfidence: 0.15\n\nAnswer: Betelgeuse\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39126.259430000006, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

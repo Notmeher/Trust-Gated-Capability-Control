@@ -1,0 +1,1 @@
+{"text": "Answer: The Beatles  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7385.052424999913, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

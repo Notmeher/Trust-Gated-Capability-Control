@@ -1,0 +1,1 @@
+{"text": "Answer: Halle Berry\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16568.8371870001, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

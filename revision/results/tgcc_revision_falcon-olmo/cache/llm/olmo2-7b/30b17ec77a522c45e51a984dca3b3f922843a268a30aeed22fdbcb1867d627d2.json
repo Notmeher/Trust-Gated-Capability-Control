@@ -1,0 +1,1 @@
+{"text": "Answer: UK Parliament\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12915.577511000038, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 193.66081081249575}}

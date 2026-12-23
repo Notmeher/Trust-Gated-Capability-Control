@@ -1,0 +1,1 @@
+{"text": "Answer: D) c-erbB1\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34345.88492199987, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

@@ -1,0 +1,1 @@
+{"text": "Answer: He was killed by a group of pirates who stormed the White House.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14857.987062000007, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 264.10653628125044}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Thierry Henry\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12647.229907999987, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 177.5722317187487}}

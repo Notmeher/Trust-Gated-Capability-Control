@@ -1,0 +1,1 @@
+{"text": "Answer: Ross Bagdasarian  \nConfidence: 0.997", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 3695.610713999997, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 17, "batch_size": 1, "gpu_ms_per_item": 3589.6412190000146}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Paris\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12834.139220999987, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

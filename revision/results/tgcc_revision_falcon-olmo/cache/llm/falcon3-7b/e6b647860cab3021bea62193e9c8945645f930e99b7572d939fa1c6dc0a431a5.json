@@ -1,0 +1,1 @@
+{"text": "Answer: The Moondog Concert\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10215.762635000032, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 166.07119837499695}}

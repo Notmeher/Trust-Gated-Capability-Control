@@ -1,0 +1,1 @@
+{"text": "Answer: B) Hyperthyroidism\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23699.80049799983, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 367.66839803125606}}

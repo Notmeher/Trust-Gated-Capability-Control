@@ -1,0 +1,1 @@
+{"text": "Answer: The Kremlin Cathedral\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12998.7607060001, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

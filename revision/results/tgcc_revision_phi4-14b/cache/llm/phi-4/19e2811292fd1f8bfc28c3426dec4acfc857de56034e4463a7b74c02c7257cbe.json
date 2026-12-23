@@ -1,0 +1,1 @@
+{"text": "Answer: Kelp, specifically the species Macrocystis pyrifera, is known for growing up to 100 meters in length and is farmed for its alginates.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 48247.25402600007, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 45, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

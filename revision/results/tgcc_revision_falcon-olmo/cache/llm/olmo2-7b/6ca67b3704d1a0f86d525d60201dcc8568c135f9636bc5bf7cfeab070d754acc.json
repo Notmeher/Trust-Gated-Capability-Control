@@ -1,0 +1,1 @@
+{"text": "The ovum, or egg cell, is left behind in the ovary after it is released during ovulation. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.251162000204, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) L-Gulonolactone oxidase\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30185.192789999972, "filtered": false, "meta": {"input_tokens": 258, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

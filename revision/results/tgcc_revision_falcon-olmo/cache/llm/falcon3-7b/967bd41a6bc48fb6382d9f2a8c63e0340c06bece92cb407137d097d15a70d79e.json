@@ -1,0 +1,1 @@
+{"text": "Answer: Louis XV of France was the grandson of Louis XIV of France.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10450.756041999966, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

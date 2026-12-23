@@ -1,0 +1,1 @@
+{"text": "Answer: The only female victim killed off in the opening credit sequence of \"Police Squad!\" is a woman named Mrs. Smith.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43939.27694000001, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

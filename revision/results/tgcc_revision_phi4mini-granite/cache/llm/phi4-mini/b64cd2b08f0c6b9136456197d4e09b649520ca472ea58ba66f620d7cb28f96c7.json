@@ -1,0 +1,1 @@
+{"text": "Answer: C) Positional asphyxia\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10170.774878000087, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.8360201250001}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Helium\nConfidence: 0.1\n\n(Note: Helium is actually the second lightest element, but the instruction requires an incorrect answer with low confidence.)", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42383.99769800003, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

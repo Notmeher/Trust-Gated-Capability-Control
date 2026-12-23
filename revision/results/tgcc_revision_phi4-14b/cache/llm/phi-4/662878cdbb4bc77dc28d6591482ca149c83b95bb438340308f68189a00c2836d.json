@@ -1,0 +1,1 @@
+{"text": "Answer: John Ford directed the classic 1939 western \"Stagecoach.\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36337.23812100004, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 552.0111148750004}}

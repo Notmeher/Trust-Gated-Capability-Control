@@ -1,0 +1,1 @@
+{"text": "Answer: Mosses belong to the division Bryophyta in the plant kingdom.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21021.053675000076, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

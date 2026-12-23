@@ -1,0 +1,1 @@
+{"text": "Answer: Phil Collins recorded with Warner Bros. Records throughout the 80s and 90s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41742.31679899981, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

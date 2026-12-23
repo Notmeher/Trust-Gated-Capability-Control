@@ -1,0 +1,1 @@
+{"text": "Answer: South Pacific was set during World War I  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11643.150124000043, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

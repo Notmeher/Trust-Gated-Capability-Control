@@ -1,0 +1,1 @@
+{"text": "Answer: The former name of the British Green Party was the Ecology Party.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12997.971737999933, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

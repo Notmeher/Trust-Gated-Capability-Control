@@ -1,0 +1,1 @@
+{"text": "Answer: A) Glucose 6 phosphatase\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16651.393589000007, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 192.5545797812518}}

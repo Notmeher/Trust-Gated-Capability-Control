@@ -1,0 +1,1 @@
+{"text": "Answer: David Bowie\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15219.463783000037, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.13761806249636}}

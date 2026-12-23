@@ -1,0 +1,1 @@
+{"text": "Answer: Eugene, Oregon, USA\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37597.50279699995, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

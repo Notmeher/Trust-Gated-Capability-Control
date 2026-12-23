@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ethmoidal\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 47781.55354299997, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 833.7839534374893}}

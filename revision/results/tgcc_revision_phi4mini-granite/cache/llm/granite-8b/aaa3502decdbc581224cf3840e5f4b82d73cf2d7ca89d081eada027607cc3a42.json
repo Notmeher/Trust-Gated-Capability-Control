@@ -1,0 +1,1 @@
+{"text": "Answer: Notorious B.I.G., Mase, Busta Rhymes, Lil' Kim, and Carl Thomas\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.871585000008, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

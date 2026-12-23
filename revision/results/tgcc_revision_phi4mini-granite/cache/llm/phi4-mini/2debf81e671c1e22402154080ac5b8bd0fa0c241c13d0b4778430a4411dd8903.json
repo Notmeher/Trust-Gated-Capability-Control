@@ -1,0 +1,1 @@
+{"text": "Answer: D) Mammillary body\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.86265699999, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

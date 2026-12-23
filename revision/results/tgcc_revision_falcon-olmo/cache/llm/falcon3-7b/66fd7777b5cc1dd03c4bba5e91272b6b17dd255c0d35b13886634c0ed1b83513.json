@@ -1,0 +1,1 @@
+{"text": "Answer: D) Marked microvesicular steatosis\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8841.762638999968, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

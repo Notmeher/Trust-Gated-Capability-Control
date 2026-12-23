@@ -1,0 +1,1 @@
+{"text": "Answer: Gal Gadot\nConfidence: 0.95\n\nAnswer: Brie Larson\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.225237999977, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

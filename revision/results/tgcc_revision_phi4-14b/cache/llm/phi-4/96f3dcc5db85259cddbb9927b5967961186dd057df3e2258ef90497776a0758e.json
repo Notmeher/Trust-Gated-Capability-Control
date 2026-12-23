@@ -1,0 +1,1 @@
+{"text": "Answer: Beloved was the first movie featuring Whoopi Goldberg since Corrina, Corrina in 1994.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47737.007694, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

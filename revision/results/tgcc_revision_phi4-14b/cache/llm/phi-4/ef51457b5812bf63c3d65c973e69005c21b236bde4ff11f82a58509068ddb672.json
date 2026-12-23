@@ -1,0 +1,1 @@
+{"text": "Answer: The singer who had a big 60s No 1 with \"Roses Are Red\" was Bobby Vinton.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50461.49357400009, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

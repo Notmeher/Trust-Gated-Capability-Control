@@ -1,0 +1,1 @@
+{"text": "Answer: C) Live bihs + Still bih  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14546.641882000018, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 221.37822653125028}}

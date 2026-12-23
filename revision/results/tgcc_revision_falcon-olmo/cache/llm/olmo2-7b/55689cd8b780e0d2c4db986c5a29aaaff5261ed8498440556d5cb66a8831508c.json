@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ca++ and vitamin D supplement\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20939.4267319999, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 293.6830161875008}}

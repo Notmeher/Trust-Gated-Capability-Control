@@ -1,0 +1,1 @@
+{"text": "Answer: Steve Carell\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37738.37253099998, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Starlight Express\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 985.2126020000469, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 14, "batch_size": 1, "gpu_ms_per_item": 933.1099799999834}}

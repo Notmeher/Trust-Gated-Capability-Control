@@ -1,0 +1,1 @@
+{"text": "Answer: D) Odorants\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 52364.20206399998, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 889.3355457500007}}

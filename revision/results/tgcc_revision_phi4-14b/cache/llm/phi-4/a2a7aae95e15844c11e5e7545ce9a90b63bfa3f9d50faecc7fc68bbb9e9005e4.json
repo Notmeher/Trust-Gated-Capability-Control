@@ -1,0 +1,1 @@
+{"text": "Answer: I Love Lucy was the first US sitcom exported to Britain.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35855.63162099993, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

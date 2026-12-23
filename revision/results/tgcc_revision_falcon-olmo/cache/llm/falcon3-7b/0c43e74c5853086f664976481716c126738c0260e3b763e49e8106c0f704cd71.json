@@ -1,0 +1,1 @@
+{"text": "Answer: B) Secondary active transpo\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.669996000037, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

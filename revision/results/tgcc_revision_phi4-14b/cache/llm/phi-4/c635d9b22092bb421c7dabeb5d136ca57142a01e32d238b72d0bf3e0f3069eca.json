@@ -1,0 +1,1 @@
+{"text": "Answer: The Lion's Gate Bridge is located in Toronto, Ontario.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46951.950078000096, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

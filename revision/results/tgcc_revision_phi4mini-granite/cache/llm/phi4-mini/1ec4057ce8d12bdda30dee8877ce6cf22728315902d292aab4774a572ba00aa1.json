@@ -1,0 +1,1 @@
+{"text": "Answer: Gene Kelly\nConfidence: 1.0\n\nQuestion: What is the name of the first human to walk on the Moon?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37735.44150400005, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

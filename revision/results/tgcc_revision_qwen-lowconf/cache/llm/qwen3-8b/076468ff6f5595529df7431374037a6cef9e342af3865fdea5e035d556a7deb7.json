@@ -1,0 +1,1 @@
+{"text": "Answer: A type of flowering plant\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14788.472052999965, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 229.45093193749955}}

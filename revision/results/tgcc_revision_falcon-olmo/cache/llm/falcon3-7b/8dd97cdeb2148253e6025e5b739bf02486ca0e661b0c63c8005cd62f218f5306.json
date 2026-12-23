@@ -1,0 +1,1 @@
+{"text": "Answer: Fred Astaire\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14445.140935999916, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

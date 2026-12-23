@@ -1,0 +1,1 @@
+{"text": "Answer: Edmond Hillary worked as a beekeeper before taking up mountain climbing.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47737.044689000075, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

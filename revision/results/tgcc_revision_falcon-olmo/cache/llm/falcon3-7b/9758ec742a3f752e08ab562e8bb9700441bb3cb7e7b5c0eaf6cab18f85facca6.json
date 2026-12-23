@@ -1,0 +1,1 @@
+{"text": "Answer: The Pianist\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14444.66459499995, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

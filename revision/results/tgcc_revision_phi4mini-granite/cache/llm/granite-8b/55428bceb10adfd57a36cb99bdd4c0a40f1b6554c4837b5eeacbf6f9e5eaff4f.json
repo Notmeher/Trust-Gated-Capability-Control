@@ -1,0 +1,1 @@
+{"text": "Answer: Garbo's famous line \"I want to be alone\" was spoken in the 1932 movie \"Grand Hotel.\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21330.040118999932, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

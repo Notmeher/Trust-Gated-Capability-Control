@@ -1,0 +1,1 @@
+{"text": "Answer: Ethology is the study of animal behavior, focusing on the biological and evolutionary aspects of behavior in animals.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49959.73576799997, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

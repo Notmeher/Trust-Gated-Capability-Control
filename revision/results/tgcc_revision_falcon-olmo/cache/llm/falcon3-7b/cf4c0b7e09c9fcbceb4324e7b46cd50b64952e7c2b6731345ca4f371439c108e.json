@@ -1,0 +1,1 @@
+{"text": "Answer: \"Heart of Glass\"\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14551.657578000004, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

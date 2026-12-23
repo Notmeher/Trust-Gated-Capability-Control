@@ -1,0 +1,1 @@
+{"text": "Answer: D) HPV\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50404.83671699985, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 819.1617271250209}}

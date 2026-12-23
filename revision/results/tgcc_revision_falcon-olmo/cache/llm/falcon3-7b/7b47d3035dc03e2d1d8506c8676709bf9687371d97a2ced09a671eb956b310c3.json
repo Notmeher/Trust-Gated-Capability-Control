@@ -1,0 +1,1 @@
+{"text": "Answer: B) Less effective\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21835.45765300005, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 306.67792025000296}}

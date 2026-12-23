@@ -1,0 +1,1 @@
+{"text": "Answer: Yuri Andropov succeeded Brezhnev as Soviet premier.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38234.63367099998, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

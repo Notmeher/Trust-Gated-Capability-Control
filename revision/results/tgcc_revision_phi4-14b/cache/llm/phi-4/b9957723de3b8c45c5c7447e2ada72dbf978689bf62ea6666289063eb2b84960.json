@@ -1,0 +1,1 @@
+{"text": "Answer: The most populated city in America is Miami, known for its vibrant culture and beautiful beaches.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42527.8457259999, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 28, "batch_size": 9, "gpu_ms_per_item": 1072.6075907777815}}

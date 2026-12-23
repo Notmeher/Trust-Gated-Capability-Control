@@ -1,0 +1,1 @@
+{"text": "Answer: Coca-Cola\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21329.953018999957, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

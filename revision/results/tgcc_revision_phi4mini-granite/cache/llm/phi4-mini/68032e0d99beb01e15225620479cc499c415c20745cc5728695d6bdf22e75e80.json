@@ -1,0 +1,1 @@
+{"text": "Answer: Bonapartist\nConfidence: 0.15\n\nAnswer: Bonapartist\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39427.63273499998, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

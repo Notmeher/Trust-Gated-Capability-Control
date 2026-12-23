@@ -1,0 +1,1 @@
+{"text": "Answer: D) Transrectal ultrasound to detect duct obstruction\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31316.094988000033, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

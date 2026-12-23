@@ -1,0 +1,1 @@
+{"text": "Answer: She was banned for 2 years.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17185.425747999943, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Heinrich Himmler\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17168.461392999918, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

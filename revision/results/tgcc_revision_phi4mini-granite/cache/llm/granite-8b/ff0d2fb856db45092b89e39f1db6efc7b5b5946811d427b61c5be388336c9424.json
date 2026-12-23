@@ -1,0 +1,1 @@
+{"text": "Answer: A) MV endocarditis due to viridans Streptococci\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27620.407806999992, "filtered": false, "meta": {"input_tokens": 263, "output_tokens": 28, "batch_size": 25, "gpu_ms_per_item": 471.6041287999906}}

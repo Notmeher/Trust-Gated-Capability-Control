@@ -1,0 +1,1 @@
+{"text": "Answer: A) PMF  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14112.630362999993, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 216.8150765312511}}

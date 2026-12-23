@@ -1,0 +1,1 @@
+{"text": "Answer: Brian Wilson\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.771502000092, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

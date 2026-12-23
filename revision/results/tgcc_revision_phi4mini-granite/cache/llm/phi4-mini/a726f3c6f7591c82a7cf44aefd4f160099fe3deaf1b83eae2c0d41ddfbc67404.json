@@ -1,0 +1,1 @@
+{"text": "Answer: D) 10% formalin\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4995.712382000079, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

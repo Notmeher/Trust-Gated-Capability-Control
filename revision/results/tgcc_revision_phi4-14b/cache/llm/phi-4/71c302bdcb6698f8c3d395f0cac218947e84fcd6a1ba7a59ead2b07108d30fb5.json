@@ -1,0 +1,1 @@
+{"text": "Answer: Mark McGwire broke Roger Maris's home run record in the 1998 season.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 42056.26375999998, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

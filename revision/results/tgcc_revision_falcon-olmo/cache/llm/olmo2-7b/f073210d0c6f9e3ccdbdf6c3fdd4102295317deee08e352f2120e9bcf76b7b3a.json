@@ -1,0 +1,1 @@
+{"text": "Answer: D) Tropomyosin\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20916.118283999822, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 347.1834790937507}}

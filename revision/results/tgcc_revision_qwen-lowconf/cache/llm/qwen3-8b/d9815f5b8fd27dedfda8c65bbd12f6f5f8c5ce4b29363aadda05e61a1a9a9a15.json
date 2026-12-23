@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Jacksons: A Family of Dreams\"  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7388.473659999931, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

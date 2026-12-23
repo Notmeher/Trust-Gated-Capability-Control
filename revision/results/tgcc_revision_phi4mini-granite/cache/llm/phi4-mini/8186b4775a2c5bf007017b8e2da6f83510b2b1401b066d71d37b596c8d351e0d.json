@@ -1,0 +1,1 @@
+{"text": "Answer: C) Troponin\nConfidence: 0.15\n\nAnswer: B) Myosin\nConfidence: 0.10\n\nAnswer: D) Tropomyosin\nConfidence: 0.05\n\nAnswer: A) Actin\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31315.92803600006, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Lithium is the second lightest chemical element.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51700.874203000014, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 796.5736793750011}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Nikkei 225\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7387.940146999995, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

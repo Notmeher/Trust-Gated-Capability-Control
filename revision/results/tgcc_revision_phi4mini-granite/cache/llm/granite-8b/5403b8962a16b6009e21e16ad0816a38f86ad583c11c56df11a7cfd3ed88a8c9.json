@@ -1,0 +1,1 @@
+{"text": "Answer: Mao Zedong\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25828.445938000186, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 376.6419474062488}}

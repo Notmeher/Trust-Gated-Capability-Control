@@ -1,0 +1,1 @@
+{"text": "Answer: (C) Awake fibreoptic intubation  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 17735.312851999992, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 266.95844106250274}}

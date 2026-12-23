@@ -1,0 +1,1 @@
+{"text": "Answer: D) Glutamine\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21924.358111000176, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 314.4988076874995}}

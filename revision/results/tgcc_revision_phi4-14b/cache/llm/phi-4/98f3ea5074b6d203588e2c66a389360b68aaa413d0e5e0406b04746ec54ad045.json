@@ -1,0 +1,1 @@
+{"text": "Answer: Catherine Parr, who was Henry VIII's sixth wife, had previously been married twice before becoming queen and married Thomas Seymour after Henry's death.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 46810.90028299991, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

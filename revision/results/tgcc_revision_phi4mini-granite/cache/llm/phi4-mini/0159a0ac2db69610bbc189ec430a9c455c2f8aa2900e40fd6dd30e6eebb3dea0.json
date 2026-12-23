@@ -1,0 +1,1 @@
+{"text": "Answer: 40,075 kilometers\nConfidence: 1.0\n\nAnswer: 24,901 miles\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33235.34132700002, "filtered": false, "meta": {"input_tokens": 78, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 435.94708021874953}}

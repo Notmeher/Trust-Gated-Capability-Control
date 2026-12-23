@@ -1,0 +1,1 @@
+{"text": "Answer: C) Unfractionated heparin\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20742.730546000075, "filtered": false, "meta": {"input_tokens": 285, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

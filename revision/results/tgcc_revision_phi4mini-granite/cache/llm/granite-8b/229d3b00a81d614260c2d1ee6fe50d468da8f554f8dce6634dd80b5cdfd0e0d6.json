@@ -1,0 +1,1 @@
+{"text": "Answer: The only two musical notes that have no sharps are C and F.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37363.00285100014, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

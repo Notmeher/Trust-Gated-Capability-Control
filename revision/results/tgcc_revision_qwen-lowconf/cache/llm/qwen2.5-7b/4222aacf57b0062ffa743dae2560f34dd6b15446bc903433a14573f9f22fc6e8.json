@@ -1,0 +1,1 @@
+{"text": "Answer: C) Muscle twitching\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20222.96672399989, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

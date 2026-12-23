@@ -1,0 +1,1 @@
+{"text": "Answer: The Bangles\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14993.073928999933, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

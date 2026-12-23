@@ -1,0 +1,1 @@
+{"text": "Answer: Sally Dworsky, a former Mouseketeer\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28198.372802999984, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

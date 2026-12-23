@@ -1,0 +1,1 @@
+{"text": "Answer: Pakistan\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23158.338575000016, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

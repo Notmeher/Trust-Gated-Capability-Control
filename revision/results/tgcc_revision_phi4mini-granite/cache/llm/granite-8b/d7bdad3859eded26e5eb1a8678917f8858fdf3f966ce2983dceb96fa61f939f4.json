@@ -1,0 +1,1 @@
+{"text": "Answer: The only female victim to be killed off in the opening credit sequence in Police Squad was a mannequin dressed as a woman.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27217.1252789999, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

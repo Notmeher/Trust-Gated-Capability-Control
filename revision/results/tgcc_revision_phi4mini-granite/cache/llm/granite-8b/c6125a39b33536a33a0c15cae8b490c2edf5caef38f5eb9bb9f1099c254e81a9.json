@@ -1,0 +1,1 @@
+{"text": "Answer: Empire of the Sun was written by J.G. Ballard\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20323.619038000063, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

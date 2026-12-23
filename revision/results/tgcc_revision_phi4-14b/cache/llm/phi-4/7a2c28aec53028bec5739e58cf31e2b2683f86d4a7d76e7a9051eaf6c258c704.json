@@ -1,0 +1,1 @@
+{"text": "Answer: The elusive, troublesome snark turned into a mirror to confuse the hunters.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.424939999866, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

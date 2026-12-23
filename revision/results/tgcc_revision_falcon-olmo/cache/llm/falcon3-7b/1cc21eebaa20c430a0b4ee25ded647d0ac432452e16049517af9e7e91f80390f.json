@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong\nConfidence: 0.99", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18733.134029999972, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

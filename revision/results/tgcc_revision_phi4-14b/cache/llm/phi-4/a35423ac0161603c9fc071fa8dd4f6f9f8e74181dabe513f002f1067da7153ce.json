@@ -1,0 +1,1 @@
+{"text": "Answer: The Orioles are originally from Chicago, Illinois.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38234.53340899982, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 606.0382455625017}}

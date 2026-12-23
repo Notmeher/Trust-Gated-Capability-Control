@@ -1,0 +1,1 @@
+{"text": "Answer: C) Positional asphyxia\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18387.68490799998, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 281.3256578749979}}

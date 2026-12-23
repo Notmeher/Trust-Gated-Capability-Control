@@ -1,0 +1,1 @@
+{"text": "Answer: The Cathedral of the Annunciation\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46811.300136, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 795.5084222499949}}

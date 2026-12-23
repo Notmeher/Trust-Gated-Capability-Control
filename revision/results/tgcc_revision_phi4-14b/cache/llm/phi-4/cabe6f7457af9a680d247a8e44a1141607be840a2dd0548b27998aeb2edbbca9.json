@@ -1,0 +1,1 @@
+{"text": "Answer: A) Neostigmine\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49224.93233300019, "filtered": false, "meta": {"input_tokens": 246, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 992.2597032499993}}

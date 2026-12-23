@@ -1,0 +1,1 @@
+{"text": "Answer: The last inmate of Spandau jail was Rudolf Hess, who was released in 1987.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46762.43930099986, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

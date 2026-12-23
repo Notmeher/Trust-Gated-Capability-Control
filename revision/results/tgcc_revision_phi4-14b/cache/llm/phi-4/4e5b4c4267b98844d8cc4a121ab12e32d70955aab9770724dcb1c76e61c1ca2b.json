@@ -1,0 +1,1 @@
+{"text": "Answer: Mohammed Al-Fayed was born in Egypt.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40228.13363299997, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 623.0665756250033}}

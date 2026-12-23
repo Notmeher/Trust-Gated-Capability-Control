@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a famous American football player who played for the University of Georgia in the 1950s.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11054.492707999998, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

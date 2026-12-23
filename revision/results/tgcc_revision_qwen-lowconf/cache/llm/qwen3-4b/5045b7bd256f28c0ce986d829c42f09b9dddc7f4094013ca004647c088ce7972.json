@@ -1,0 +1,1 @@
+{"text": "Answer: William Lyon Mackenzie King  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11552.864138000019, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

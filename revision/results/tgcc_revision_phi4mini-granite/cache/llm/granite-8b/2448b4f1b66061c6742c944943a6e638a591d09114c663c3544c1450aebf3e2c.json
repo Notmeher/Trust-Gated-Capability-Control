@@ -1,0 +1,1 @@
+{"text": "Answer: B) Synovial membrane\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34348.21394699975, "filtered": false, "meta": {"input_tokens": 230, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

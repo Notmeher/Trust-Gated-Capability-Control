@@ -1,0 +1,1 @@
+{"text": "The Jackson 5 Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.554794999887, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

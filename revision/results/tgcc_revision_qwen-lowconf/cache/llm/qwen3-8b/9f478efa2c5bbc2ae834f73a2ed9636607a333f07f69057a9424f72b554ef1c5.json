@@ -1,0 +1,1 @@
+{"text": "Answer: A massive earthquake\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15277.817501000072, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

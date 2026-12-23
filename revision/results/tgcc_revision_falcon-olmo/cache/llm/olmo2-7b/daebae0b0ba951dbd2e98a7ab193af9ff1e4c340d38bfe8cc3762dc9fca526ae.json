@@ -1,0 +1,1 @@
+{"text": "John Ford directed this iconic film, known for its pioneering use of location shooting and establishing the Western genre. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.751784999928, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

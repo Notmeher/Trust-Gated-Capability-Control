@@ -1,0 +1,1 @@
+{"text": "Answer: D) Annulospiral ending\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.56177100003, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

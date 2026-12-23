@@ -1,0 +1,1 @@
+{"text": "Answer: The Times\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10822.304090999978, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

@@ -1,0 +1,1 @@
+{"text": "Answer: 1936 Berlin Olympics\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6810.599295999964, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

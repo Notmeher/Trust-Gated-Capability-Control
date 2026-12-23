@@ -1,0 +1,1 @@
+{"text": "Answer: B) Biphasic\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28684.755104000033, "filtered": false, "meta": {"input_tokens": 228, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

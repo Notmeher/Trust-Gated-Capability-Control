@@ -1,0 +1,1 @@
+{"text": "Answer: A) In the test, volume of tears is measured as it changes color on contact with tears\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 94434.21286999978, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

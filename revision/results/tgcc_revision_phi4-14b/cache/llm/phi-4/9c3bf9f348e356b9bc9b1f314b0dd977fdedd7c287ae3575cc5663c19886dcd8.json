@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cardiac defects\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42708.283272000015, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 665.3070334375002}}

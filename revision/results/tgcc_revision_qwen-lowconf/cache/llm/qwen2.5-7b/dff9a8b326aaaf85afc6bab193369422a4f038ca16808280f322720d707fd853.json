@@ -1,0 +1,1 @@
+{"text": "Answer: A) Estimation of post prandial blood sugar\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.46125400001, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

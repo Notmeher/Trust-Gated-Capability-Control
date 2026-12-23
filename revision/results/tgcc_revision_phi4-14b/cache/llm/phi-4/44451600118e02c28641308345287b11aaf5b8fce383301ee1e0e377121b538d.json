@@ -1,0 +1,1 @@
+{"text": "Answer: Jack Ruby shot Lee Harvey Oswald in November 1963.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49216.92985799996, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

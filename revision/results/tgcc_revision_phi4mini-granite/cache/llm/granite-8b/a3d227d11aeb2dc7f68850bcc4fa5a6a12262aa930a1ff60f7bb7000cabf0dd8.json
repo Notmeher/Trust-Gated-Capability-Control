@@ -1,0 +1,1 @@
+{"text": "Answer: A) Open laparotomy\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 13143.088861000024, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 409.17570943749837}}

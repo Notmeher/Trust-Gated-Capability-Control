@@ -1,0 +1,1 @@
+{"text": "Answer: Ross Bagdasarian Sr. was the man behind The Chipmunks.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37362.90824499997, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

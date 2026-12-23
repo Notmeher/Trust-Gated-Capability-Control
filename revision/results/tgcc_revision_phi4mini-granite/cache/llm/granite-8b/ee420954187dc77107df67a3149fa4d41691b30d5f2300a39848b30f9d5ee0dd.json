@@ -1,0 +1,1 @@
+{"text": "Answer: The elusive Snark transformed into a boojum, a peculiar plant-like creature.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28098.617883000086, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

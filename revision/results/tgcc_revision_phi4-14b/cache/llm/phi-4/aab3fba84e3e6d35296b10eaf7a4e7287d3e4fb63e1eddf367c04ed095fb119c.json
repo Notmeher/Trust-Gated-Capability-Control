@@ -1,0 +1,1 @@
+{"text": "Answer: The first Boston Marathon was held in Worcester, Massachusetts in 1927.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38914.22689200022, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 554.5919450625121}}

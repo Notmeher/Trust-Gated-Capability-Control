@@ -1,0 +1,1 @@
+{"text": "Answer: Fat\nConfidence: 1.0\n\nIn the human body, what is the primary function of the pancreas?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27427.136194000013, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Bulgarian\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12894.275219999941, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 202.4014708749995}}

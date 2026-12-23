@@ -1,0 +1,1 @@
+{"text": "Answer: B) Abscess\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8835.099272999969, "filtered": false, "meta": {"input_tokens": 212, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

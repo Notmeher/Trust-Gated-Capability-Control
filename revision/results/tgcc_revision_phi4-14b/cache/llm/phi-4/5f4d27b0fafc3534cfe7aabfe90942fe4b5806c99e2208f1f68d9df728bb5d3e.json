@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were the Cyclopes who forged Zeus's thunderbolts.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37225.940835000074, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

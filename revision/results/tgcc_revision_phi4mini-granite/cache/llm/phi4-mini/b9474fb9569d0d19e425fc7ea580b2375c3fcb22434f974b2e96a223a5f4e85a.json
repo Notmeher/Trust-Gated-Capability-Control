@@ -1,0 +1,1 @@
+{"text": "Answer: A) Monophasic\nConfidence: 0.15\n\nAnswer: B) Biphasic\nConfidence: 0.10\n\nAnswer: C) Triphasic\nConfidence: 0.05\n\nAnswer: D) Non phasic\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22090.017945, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 61, "batch_size": 32, "gpu_ms_per_item": 502.60933037499456}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Delusion of grandiosity\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31164.90322200025, "filtered": false, "meta": {"input_tokens": 272, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

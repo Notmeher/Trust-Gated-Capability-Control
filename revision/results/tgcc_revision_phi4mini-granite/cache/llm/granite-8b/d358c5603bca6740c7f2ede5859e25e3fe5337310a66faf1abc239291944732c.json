@@ -1,0 +1,1 @@
+{"text": "Answer: The elusive Snark transformed into a series of footprints to deceive the hunters.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.445429999905, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Louis XV\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23158.86794300002, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

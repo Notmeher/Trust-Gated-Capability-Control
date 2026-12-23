@@ -1,0 +1,1 @@
+{"text": "Answer: She was banned for 4 years\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15396.60402000004, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

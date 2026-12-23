@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mandibular ameloblasma\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20225.287423000053, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Hemolytic jaundice\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.52783199971, "filtered": false, "meta": {"input_tokens": 283, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Tensor palatine nerve\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48068.678870999975, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 700.2751738124999}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The pancreas secretes insulin to regulate blood sugar levels.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42363.98065499998, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

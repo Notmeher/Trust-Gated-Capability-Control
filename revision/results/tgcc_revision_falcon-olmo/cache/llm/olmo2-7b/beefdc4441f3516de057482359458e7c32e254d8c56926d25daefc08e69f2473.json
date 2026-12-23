@@ -1,0 +1,1 @@
+{"text": "Answer: C) Thiazide diuretic\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20367.620930000157, "filtered": false, "meta": {"input_tokens": 192, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 308.44055318749497}}

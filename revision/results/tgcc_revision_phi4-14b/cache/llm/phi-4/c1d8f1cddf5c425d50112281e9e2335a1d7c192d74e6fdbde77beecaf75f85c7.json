@@ -1,0 +1,1 @@
+{"text": "Answer: A) Optic neuritis\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48927.591241000075, "filtered": false, "meta": {"input_tokens": 278, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 796.7295584375051}}

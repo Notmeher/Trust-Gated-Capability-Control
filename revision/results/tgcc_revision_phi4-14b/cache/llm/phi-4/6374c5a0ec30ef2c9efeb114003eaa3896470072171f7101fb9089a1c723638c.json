@@ -1,0 +1,1 @@
+{"text": "Answer: 9 square stickers\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 20313.161353000054, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 536.3446818125012}}

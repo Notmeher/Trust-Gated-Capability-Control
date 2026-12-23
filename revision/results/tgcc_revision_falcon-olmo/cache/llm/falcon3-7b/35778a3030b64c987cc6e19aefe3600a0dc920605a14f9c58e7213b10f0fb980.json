@@ -1,0 +1,1 @@
+{"text": "Answer: William Colby\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14993.213416000002, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

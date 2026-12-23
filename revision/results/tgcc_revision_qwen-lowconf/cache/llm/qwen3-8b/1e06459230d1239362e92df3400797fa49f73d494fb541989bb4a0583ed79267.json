@@ -1,0 +1,1 @@
+{"text": "Answer: C) 3.2 billion  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11945.82328699994, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

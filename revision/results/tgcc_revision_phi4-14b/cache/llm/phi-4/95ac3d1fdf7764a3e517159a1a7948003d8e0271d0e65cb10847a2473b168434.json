@@ -1,0 +1,1 @@
+{"text": "Answer: The Madness of King George VI  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 43794.269438999894, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

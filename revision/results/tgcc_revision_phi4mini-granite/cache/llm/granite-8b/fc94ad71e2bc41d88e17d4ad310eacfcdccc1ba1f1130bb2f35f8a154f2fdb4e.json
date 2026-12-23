@@ -1,0 +1,1 @@
+{"text": "Answer: San Francisco Peace Treaty\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21689.041451000092, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

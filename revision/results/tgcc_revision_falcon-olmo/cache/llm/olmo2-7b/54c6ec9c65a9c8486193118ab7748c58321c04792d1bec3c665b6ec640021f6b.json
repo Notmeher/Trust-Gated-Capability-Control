@@ -1,0 +1,1 @@
+{"text": "Answer: The letter e is the second most common letter used in the English language. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.832049000004, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

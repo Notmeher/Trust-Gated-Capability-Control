@@ -1,0 +1,1 @@
+{"text": "Answer: Dick Fosbury won a gold medal for the high jump in the 1968 Summer Olympics.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 35633.73608300003, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 518.9207528749976}}

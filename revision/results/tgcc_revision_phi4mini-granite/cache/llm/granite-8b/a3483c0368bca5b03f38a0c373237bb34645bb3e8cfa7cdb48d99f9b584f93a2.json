@@ -1,0 +1,1 @@
+{"text": "Answer: B) Presence of T-Lymphocytes predominantly\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.61091699982, "filtered": false, "meta": {"input_tokens": 258, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

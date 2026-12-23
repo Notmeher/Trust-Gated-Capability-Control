@@ -1,0 +1,1 @@
+{"text": "Answer: Lisa Marie Presley\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11957.749414999853, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

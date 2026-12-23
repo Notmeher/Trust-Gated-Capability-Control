@@ -1,0 +1,1 @@
+{"text": "Answer: Ethology\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41183.98312299996, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

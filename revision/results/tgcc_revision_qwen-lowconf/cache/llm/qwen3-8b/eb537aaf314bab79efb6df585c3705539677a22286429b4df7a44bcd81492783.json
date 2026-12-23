@@ -1,0 +1,1 @@
+{"text": "Answer: C) Two tablets of high dose OCP, repeated after 24 hours  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 28623.94804600001, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 436.455514968749}}

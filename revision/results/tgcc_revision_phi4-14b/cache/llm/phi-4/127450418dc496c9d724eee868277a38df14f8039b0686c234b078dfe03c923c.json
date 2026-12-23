@@ -1,0 +1,1 @@
+{"text": "Answer: A) Binds avidly with Hb\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 44236.633141999846, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 677.0262075624913}}

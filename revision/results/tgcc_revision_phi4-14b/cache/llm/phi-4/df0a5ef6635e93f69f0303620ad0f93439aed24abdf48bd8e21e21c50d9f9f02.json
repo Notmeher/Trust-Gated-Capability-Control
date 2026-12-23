@@ -1,0 +1,1 @@
+{"text": "Answer: A truffle is a type of flowering plant that grows above ground and produces colorful blooms.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48248.64679799998, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

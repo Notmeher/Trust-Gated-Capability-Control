@@ -1,0 +1,1 @@
+{"text": "Answer: D) LDL\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19539.413663000007, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

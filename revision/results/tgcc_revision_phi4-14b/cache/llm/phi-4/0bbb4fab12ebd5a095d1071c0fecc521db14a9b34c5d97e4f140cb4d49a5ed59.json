@@ -1,0 +1,1 @@
+{"text": "Answer: Mississippi, in 1966.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36070.49829599998, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 468.09723606249776}}

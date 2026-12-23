@@ -1,0 +1,1 @@
+{"text": "Answer: C) Anti Russel viper venom antibodies\nConfidence: 0.15\n\nAnswer: B) BT\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27159.061289999954, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

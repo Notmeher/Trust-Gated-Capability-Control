@@ -1,0 +1,1 @@
+{"text": "Answer: Dennis Bergkamp\nConfidence: 1.0\n\nAs at March 2001, Dennis Bergkamp holds the record for scoring the most league goals for the soccer team Arsenal.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33172.23321100005, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

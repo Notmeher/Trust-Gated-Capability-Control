@@ -1,0 +1,1 @@
+{"text": "Answer: Kappa\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36889.6326009999, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 615.1761223750043}}

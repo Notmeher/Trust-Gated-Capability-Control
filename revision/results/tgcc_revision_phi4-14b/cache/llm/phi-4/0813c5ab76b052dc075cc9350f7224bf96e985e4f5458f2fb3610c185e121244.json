@@ -1,0 +1,1 @@
+{"text": "Answer: A) Cell cycle will stop at G1 phase\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 89945.18240799994, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

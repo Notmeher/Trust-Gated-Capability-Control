@@ -1,0 +1,1 @@
+{"text": "Answer: Eva Herzagovia was featured in a campaign for a popular fashion brand, promoting their new line of summer clothing with the slogan \"hello boys.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51535.358365999855, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

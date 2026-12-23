@@ -1,0 +1,1 @@
+{"text": "Answer: D) Sertraline\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 44776.282707999824, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 752.1208696875021}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cord\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28681.773035999868, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17183.892990000004, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

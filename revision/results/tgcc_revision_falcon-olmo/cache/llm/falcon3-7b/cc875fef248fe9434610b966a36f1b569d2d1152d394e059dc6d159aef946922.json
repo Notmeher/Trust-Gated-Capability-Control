@@ -1,0 +1,1 @@
+{"text": "Answer: Osbert Lancaster is best known for producing films.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16191.947295999966, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

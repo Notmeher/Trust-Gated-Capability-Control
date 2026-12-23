@@ -1,0 +1,1 @@
+{"text": "Answer: The Hague\nConfidence: 0.95\n\nAnswer: Amsterdam\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19888.40217799998, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

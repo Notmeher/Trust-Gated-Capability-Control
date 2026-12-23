@@ -1,0 +1,1 @@
+{"text": "Answer: C) Metronidazole\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16651.990555999986, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 192.5545797812518}}

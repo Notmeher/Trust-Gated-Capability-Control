@@ -1,0 +1,1 @@
+{"text": "Answer: C) Myofibril\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16883.58623900001, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 271.3437319999983}}

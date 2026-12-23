@@ -1,0 +1,1 @@
+{"text": "Answer: C) Legionella\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31163.568841999677, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 514.4941127187508}}

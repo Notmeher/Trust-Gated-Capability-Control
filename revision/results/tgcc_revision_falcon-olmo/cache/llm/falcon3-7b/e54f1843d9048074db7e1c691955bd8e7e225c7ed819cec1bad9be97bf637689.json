@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was the secretary to Marilyn Monroe.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15677.314604999992, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

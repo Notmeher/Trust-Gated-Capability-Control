@@ -1,0 +1,1 @@
+{"text": "Answer: Men Against the Sea and Pitcairn's Island were sequels to \"The Old Man and the Sea\" by Ernest Hemingway.  \nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.255087999874, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

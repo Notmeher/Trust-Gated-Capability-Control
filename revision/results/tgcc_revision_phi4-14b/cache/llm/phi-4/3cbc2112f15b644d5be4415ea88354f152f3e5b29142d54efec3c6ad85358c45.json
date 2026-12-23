@@ -1,0 +1,1 @@
+{"text": "Answer: B) Due to overload of PPF\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 51160.449957000084, "filtered": false, "meta": {"input_tokens": 235, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 740.1729142500102}}

@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 0.95\n\nSun Yat Sen overthrew the Qing Emperor in China, establishing the Republic of China in 1912 after 2000 years of imperial rule.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19606.38323100011, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 43, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

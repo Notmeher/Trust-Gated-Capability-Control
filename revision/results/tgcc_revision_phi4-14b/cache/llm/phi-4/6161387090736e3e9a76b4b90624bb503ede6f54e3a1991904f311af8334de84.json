@@ -1,0 +1,1 @@
+{"text": "Answer: A) 2 culture 12 hrly\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52907.801447999875, "filtered": false, "meta": {"input_tokens": 218, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 842.6553941250035}}

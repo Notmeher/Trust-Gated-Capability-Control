@@ -1,0 +1,1 @@
+{"text": "Answer: The Japanese share index is called the Nikkei 225.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 41288.642972000045, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

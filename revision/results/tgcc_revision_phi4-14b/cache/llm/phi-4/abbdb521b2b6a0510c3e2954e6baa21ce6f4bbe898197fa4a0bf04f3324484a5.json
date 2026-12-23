@@ -1,0 +1,1 @@
+{"text": "Answer: The orchestral conductor married to one of the subjects of the film \"Hillary and Jackie\" was Leonard Bernstein.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49217.38030000006, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 32, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

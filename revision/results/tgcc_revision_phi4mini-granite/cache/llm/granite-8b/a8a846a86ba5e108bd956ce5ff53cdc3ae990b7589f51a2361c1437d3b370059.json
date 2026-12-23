@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills are situated between the Cheyenne River and the Belle Fourche River.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.301076, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

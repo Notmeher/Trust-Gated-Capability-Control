@@ -1,0 +1,1 @@
+{"text": "Answer: C) Apo E and Apo B-100\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26140.13930300007, "filtered": false, "meta": {"input_tokens": 214, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

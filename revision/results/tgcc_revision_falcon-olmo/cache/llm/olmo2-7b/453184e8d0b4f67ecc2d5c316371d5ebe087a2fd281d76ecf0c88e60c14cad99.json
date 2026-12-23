@@ -1,0 +1,1 @@
+{"text": "Answer: D) Oxytocin\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19571.08934499979, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 292.27483446874913}}

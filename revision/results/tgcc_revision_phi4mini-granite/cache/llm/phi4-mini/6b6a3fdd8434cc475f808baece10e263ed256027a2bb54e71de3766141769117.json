@@ -1,0 +1,1 @@
+{"text": "Answer: B) Laparoscopic surgery to visualize the nature of the cyst\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16650.913285000002, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 192.5545797812518}}

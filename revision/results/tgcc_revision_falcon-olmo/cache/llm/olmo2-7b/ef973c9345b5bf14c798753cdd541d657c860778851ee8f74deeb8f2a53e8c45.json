@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lateral pterygoid\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 9486.272777000067, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 294.7634688124978}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Suez Canal connects the Mediterranean Sea to the Arctic Sea.\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14552.840482999954, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Yuri Andropov\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12131.140844000016, "filtered": false, "meta": {"input_tokens": 98, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

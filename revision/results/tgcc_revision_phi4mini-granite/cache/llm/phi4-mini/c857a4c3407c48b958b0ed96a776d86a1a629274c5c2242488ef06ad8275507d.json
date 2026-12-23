@@ -1,0 +1,1 @@
+{"text": "Answer: New South Wales\nConfidence: 1.0\n\nThe Tumut Hydroelectric Power Station is located in the Australian state of New South Wales.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 23151.715593999994, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 285.26186559375157}}

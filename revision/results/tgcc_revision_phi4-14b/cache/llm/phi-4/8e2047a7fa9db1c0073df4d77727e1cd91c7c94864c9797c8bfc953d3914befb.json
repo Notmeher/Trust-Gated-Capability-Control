@@ -1,0 +1,1 @@
+{"text": "Answer: Babe Ruth blasted his last Major League home run for the Boston Red Sox.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39945.27256400011, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

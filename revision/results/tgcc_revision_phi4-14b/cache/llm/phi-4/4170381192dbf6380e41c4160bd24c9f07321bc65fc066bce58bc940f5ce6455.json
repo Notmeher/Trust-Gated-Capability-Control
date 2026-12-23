@@ -1,0 +1,1 @@
+{"text": "Answer: The Staple Singers had a No. 1 hit with \"Let's Do It Again\" in 1975.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37226.777674000004, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

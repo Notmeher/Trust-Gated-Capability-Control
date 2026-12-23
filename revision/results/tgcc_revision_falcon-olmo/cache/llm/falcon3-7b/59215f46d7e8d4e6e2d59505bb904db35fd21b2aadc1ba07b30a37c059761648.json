@@ -1,0 +1,1 @@
+{"text": "Answer: B) 10% formalin\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21108.39888600003, "filtered": false, "meta": {"input_tokens": 226, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 309.82321625000253}}

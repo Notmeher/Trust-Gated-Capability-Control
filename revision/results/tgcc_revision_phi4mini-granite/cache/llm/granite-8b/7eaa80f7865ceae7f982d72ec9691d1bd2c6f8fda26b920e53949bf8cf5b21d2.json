@@ -1,0 +1,1 @@
+{"text": "Answer: A) Binds avidly with Hb\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28368.90688299991, "filtered": false, "meta": {"input_tokens": 235, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 433.8675272500012}}

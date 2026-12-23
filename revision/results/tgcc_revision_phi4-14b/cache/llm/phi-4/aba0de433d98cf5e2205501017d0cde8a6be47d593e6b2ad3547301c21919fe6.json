@@ -1,0 +1,1 @@
+{"text": "Answer: The novel was written by actress Meryl Streep.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41742.86343899985, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

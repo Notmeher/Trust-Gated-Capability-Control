@@ -1,0 +1,1 @@
+{"text": "Answer: D) ketamine\nConfidence: 0.15\n\nAnswer: B) propofol\nConfidence: 0.10\n\nAnswer: A) etomidate\nConfidence: 0.05\n\nAnswer: C) thiopentone\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.38014300008, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 60, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

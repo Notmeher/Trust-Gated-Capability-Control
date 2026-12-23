@@ -1,0 +1,1 @@
+{"text": "Answer: Australia\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13732.107951999978, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

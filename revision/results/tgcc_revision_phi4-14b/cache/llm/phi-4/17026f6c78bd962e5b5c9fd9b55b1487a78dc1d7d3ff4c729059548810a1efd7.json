@@ -1,0 +1,1 @@
+{"text": "Answer: C) High calorie low volume\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 45301.28251699989, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 818.2288849999964}}

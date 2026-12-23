@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12194.286082999952, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

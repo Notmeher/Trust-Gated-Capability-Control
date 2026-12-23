@@ -1,0 +1,1 @@
+{"text": "Answer: A) Lymphocytic predominance\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 49156.13419399983, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 753.7572478125014}}

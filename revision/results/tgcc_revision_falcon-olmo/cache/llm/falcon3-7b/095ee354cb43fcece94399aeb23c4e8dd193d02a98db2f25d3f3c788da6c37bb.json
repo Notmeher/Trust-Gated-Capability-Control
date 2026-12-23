@@ -1,0 +1,1 @@
+{"text": "Answer: ‘A Kid For Two Cows’\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12611.586014000068, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

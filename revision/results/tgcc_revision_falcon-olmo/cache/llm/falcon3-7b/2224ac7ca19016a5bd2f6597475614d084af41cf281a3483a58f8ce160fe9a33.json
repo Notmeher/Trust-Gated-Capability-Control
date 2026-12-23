@@ -1,0 +1,1 @@
+{"text": "Answer: 25,000 miles\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18733.248811000067, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 236.72106309374996}}

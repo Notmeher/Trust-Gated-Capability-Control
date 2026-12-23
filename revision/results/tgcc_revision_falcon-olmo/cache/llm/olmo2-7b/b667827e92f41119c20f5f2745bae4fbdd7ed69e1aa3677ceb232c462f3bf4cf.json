@@ -1,0 +1,1 @@
+{"text": "Answer: D) Corpus luteum\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23165.948801000013, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 343.13698878124654}}

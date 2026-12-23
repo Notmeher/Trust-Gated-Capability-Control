@@ -1,0 +1,1 @@
+{"text": "Answer: B) Carbol Fuschin\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21825.848132000145, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 349.31584056249676}}

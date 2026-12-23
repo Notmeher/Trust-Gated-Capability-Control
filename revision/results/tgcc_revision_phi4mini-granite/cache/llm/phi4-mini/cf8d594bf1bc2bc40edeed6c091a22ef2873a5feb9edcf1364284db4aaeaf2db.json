@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 1.0\n\nSinology is the study of the language, history, and culture of China.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14002.69079399999, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

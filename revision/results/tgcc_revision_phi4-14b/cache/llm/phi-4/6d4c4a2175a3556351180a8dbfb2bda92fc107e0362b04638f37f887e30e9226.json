@@ -1,0 +1,1 @@
+{"text": "Answer: Mount Meru is the highest mountain in Africa.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 41288.566385999955, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Live bihs + Still bih\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28369.003409000015, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 433.8675272500012}}

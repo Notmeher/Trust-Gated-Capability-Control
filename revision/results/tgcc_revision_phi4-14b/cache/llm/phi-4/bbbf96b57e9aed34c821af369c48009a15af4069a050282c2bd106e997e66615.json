@@ -1,0 +1,1 @@
+{"text": "Answer: Buzz Aldrin was the first man to walk on the Moon.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42699.17440000018, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

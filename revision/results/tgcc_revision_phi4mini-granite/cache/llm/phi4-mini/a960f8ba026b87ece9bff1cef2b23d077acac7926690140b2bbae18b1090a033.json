@@ -1,0 +1,1 @@
+{"text": "Answer: D) Vitamin K deficiency\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11855.763161000028, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 160.51576284375102}}

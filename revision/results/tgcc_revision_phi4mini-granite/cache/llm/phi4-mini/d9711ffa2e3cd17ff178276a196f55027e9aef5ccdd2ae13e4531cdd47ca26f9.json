@@ -1,0 +1,1 @@
+{"text": "Answer: Philadelphia, Pennsylvania\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38159.852705999925, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Levonorgestrel 0.75 mg\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.74465399994, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

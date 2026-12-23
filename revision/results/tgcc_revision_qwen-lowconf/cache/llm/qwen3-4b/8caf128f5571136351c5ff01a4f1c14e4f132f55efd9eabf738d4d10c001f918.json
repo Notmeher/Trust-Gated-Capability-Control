@@ -1,0 +1,1 @@
+{"text": "Answer: C) Causes instruments to rust  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 18791.45245899997, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 284.0775685624983}}

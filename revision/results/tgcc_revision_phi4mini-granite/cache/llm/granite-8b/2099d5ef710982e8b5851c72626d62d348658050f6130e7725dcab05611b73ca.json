@@ -1,0 +1,1 @@
+{"text": "Answer: B) Gunning splints\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26140.171933000147, "filtered": false, "meta": {"input_tokens": 227, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

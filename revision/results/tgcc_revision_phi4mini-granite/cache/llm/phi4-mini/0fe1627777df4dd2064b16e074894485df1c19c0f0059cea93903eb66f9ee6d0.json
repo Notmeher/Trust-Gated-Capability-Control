@@ -1,0 +1,1 @@
+{"text": "Answer: D) Postsynaptic nicotinic receptors\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11542.286853000178, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 161.99502234374563}}

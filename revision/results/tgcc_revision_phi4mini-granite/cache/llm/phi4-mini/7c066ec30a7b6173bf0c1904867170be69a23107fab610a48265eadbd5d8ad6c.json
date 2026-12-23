@@ -1,0 +1,1 @@
+{"text": "Answer: Insulin\nConfidence: 0.95\n\nAnswer: Estrogen\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21680.251399999976, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

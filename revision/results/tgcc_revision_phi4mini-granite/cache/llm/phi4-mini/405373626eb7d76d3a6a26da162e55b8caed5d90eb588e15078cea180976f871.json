@@ -1,0 +1,1 @@
+{"text": "Answer: Flo Jo was Jackie Joyner Kersee's niece.\nConfidence: 0.95\n\nAnswer: Flo Jo was Jackie Joyner Kersee's former coach.\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19605.934480999964, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 300.8189617187504}}

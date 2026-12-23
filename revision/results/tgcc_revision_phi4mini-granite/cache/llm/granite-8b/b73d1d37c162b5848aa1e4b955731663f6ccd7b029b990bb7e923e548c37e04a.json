@@ -1,0 +1,1 @@
+{"text": "Answer: Thierry Henry\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25879.84711100012, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

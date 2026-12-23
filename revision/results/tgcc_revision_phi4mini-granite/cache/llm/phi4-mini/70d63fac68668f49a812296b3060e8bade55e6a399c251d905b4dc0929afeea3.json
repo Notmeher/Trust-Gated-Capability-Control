@@ -1,0 +1,1 @@
+{"text": "Answer: B) Panophthalmitis\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4984.915849999993, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

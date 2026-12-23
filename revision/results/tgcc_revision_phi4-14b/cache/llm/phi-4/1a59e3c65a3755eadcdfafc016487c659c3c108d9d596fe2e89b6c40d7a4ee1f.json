@@ -1,0 +1,1 @@
+{"text": "Answer: INTERPOL, which stands for International Police Cooperation.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 51533.94128000014, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Bitemporal hemianopia\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22341.157169999973, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 361.6576151562505}}

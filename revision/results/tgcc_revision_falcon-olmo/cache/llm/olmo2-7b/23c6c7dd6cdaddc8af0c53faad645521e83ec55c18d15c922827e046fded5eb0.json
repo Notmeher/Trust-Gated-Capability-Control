@@ -1,0 +1,1 @@
+{"text": "I Love Lucy Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15397.14028100002, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 255.04956771874987}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Total bihs\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19797.01452099994, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

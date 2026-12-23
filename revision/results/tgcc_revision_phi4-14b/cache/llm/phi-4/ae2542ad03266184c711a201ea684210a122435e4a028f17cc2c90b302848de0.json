@@ -1,0 +1,1 @@
+{"text": "Answer: A) Epsilon aminocaproic acid\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43373.75083500001, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 626.2903958124895}}

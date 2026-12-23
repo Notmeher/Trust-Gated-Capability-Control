@@ -1,0 +1,1 @@
+{"text": "Answer: D) Coronal suture\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29816.276021999784, "filtered": false, "meta": {"input_tokens": 227, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 427.5633727187511}}

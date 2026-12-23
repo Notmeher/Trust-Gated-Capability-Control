@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ferropoin\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12566.000694999957, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 208.13236025000492}}

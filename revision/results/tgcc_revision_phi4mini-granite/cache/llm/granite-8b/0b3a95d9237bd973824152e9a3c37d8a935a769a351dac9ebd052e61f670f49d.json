@@ -1,0 +1,1 @@
+{"text": "Answer: The Red Hot Chili Peppers were founded by guitarist Flea and vocalist Anthony Kiedis, not a musician named \"Red Hot Peppers.\"\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.50953099985, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 50, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

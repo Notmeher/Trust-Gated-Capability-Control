@@ -1,0 +1,1 @@
+{"text": "Answer: B) Phenytoin\nConfidence: 0.15\n\nAnswer: B) Phenytoin\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26171.874454999852, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

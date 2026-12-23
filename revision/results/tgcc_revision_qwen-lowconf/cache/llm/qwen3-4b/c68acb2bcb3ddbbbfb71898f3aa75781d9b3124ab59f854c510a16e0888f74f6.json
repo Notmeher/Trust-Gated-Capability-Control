@@ -1,0 +1,1 @@
+{"text": "Answer: D) Clot solubility test  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 18791.333183000006, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 284.0775685624983}}

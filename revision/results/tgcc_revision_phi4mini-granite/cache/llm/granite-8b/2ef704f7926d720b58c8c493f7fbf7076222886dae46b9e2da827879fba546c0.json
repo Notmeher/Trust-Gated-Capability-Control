@@ -1,0 +1,1 @@
+{"text": "Answer: C) Contacts of sputum positive tuberculosis patient with cough of any duration\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29801.436516000194, "filtered": false, "meta": {"input_tokens": 281, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 494.4082626250008}}

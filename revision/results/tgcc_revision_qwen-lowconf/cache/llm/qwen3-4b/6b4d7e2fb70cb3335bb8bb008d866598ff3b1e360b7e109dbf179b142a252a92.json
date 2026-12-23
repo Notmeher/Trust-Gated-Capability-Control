@@ -1,0 +1,1 @@
+{"text": "Answer: Beyoncé Knowles  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11920.915807000029, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

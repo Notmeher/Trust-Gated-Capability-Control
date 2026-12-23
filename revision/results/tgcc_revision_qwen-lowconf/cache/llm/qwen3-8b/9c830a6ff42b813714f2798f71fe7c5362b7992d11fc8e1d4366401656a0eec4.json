@@ -1,0 +1,1 @@
+{"text": "Answer: C) Volume of distribution  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24925.907840000036, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

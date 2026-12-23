@@ -1,0 +1,1 @@
+{"text": "Answer: A) DMT-1\nConfidence: 0.15\n\nAnswer: B) Ferropoin\nConfidence: 0.05\n\nAnswer: C) Transferrin\nConfidence: 0.10\n\nAnswer: D) Hepcidin\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22167.76235500015, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 62, "batch_size": 32, "gpu_ms_per_item": 362.39351165625067}}

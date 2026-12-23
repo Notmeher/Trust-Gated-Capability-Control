@@ -1,0 +1,1 @@
+{"text": "Answer: The gharial, known for its long, narrow snout and primarily found in the rivers of India and Nepal.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48247.19562599989, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 830.0839466249954}}

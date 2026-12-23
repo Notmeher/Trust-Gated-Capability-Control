@@ -1,0 +1,1 @@
+{"text": "Answer: A) CMV\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20746.16213599984, "filtered": false, "meta": {"input_tokens": 165, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

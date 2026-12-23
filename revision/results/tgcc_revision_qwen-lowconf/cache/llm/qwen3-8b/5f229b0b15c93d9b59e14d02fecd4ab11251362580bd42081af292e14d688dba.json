@@ -1,0 +1,1 @@
+{"text": "Answer: The Phantom of the Opera\nConfidence: 0.95", "model": "Qwen/Qwen3-8B", "latency_ms": 1438.7847899999997, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 17, "batch_size": 1, "gpu_ms_per_item": 1386.4386120000063}}

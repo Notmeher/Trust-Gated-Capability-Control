@@ -1,0 +1,1 @@
+{"text": "Answer: B) Previous Congenital anomalies in the fetus\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19544.353024999964, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

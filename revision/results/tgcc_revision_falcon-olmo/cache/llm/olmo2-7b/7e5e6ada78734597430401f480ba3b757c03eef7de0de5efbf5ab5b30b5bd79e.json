@@ -1,0 +1,1 @@
+{"text": "Answer: D) Fructose-2, 6-biphosphate stimulation of phosphofructokinase-2\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23699.585599999864, "filtered": false, "meta": {"input_tokens": 260, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 367.66839803125606}}

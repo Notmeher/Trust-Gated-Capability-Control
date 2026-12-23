@@ -1,0 +1,1 @@
+{"text": "Answer: A Boojum\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.767873000023, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

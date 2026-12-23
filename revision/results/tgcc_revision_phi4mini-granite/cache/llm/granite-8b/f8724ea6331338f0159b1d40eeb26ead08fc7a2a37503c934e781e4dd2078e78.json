@@ -1,0 +1,1 @@
+{"text": "Answer: J.G. Ballard wrote the novel Empire of the Sun.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.68738699997, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

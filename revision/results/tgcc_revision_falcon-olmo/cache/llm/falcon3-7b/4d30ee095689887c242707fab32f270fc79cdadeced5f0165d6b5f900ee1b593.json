@@ -1,0 +1,1 @@
+{"text": "Answer: B) Nerin\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19046.73131300001, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

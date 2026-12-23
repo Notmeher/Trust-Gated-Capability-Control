@@ -1,0 +1,1 @@
+{"text": "Answer: B) Tandem mass spectrometry  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 27236.800261999975, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 411.396424000003}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Bolt from the \"Bolt\" cartoon series\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17188.068838000163, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

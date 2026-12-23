@@ -1,0 +1,1 @@
+{"text": "Answer: Hailee Steinfeld\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17187.493710999886, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

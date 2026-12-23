@@ -1,0 +1,1 @@
+{"text": "Answer: A leaf\nConfidence: 0.95\n\nAnswer: A leaf\nConfidence: 0.15\n\nAnswer: A leaf\nConfidence: 0.10\n\nAnswer: A leaf\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39124.21098100003, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 48, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

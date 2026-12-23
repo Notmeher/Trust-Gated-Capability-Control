@@ -1,0 +1,1 @@
+{"text": "Answer: Michelle Smith-de Bruin was banned from athletics for 8 years.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42925.92059699996, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

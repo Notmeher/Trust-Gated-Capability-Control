@@ -1,0 +1,1 @@
+{"text": "Answer: D) Saturation of Oxygen\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35814.99421600006, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

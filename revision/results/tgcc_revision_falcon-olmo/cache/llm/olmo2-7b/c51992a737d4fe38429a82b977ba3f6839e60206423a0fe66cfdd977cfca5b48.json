@@ -1,0 +1,1 @@
+{"text": "Answer: Tinker Bell\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11874.692069000048, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

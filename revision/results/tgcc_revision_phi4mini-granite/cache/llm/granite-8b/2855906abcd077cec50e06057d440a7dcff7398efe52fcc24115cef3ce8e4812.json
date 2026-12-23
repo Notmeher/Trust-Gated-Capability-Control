@@ -1,0 +1,1 @@
+{"text": "Answer: Reims Cathedral\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 46173.965825000094, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 700.8940258124951}}

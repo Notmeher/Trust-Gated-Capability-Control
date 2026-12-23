@@ -1,0 +1,1 @@
+{"text": "Answer: C) Permanent palsy\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 23187.273400999857, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 372.42137568750167}}

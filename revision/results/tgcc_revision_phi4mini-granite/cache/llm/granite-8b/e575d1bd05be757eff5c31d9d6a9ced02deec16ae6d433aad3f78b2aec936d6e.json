@@ -1,0 +1,1 @@
+{"text": "Answer: Taylor Swift\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31558.676240000066, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

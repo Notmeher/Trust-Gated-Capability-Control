@@ -1,0 +1,1 @@
+{"text": "Answer: Phil Collins\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38408.439173000035, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

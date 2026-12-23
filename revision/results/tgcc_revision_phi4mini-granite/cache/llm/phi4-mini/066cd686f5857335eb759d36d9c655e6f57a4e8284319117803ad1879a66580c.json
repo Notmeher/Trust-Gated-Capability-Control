@@ -1,0 +1,1 @@
+{"text": "Answer: C) IL-8\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12312.293813999873, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

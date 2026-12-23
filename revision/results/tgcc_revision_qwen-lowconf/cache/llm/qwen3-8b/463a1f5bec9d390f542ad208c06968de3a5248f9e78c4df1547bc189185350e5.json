@@ -1,0 +1,1 @@
+{"text": "Answer: Chicago  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14677.862211000047, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

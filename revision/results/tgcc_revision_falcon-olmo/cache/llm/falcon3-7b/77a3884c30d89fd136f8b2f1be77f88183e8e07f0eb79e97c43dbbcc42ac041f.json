@@ -1,0 +1,1 @@
+{"text": "Answer: A) Apert's syndrome\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16916.439562999927, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Pete Sampras\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12180.631539999922, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

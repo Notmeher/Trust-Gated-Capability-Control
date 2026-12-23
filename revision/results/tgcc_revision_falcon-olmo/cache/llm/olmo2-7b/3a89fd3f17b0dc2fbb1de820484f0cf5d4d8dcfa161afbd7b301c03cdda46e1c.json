@@ -1,0 +1,1 @@
+{"text": "Answer: Eugene O'Neill\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 5720.5681719999575, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 177.32692293750318}}

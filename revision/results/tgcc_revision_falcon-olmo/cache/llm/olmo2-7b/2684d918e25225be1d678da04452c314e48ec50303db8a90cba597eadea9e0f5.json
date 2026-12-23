@@ -1,0 +1,1 @@
+{"text": "Answer: The Treaty of San Francisco\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10825.872107000123, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) VLDL\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10085.010046999969, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

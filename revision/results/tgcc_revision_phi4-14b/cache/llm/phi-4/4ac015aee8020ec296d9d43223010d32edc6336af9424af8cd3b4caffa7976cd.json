@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler in the musical's title refers to a character named Fiddler who plays a central role in the story.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41743.437458000015, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 36, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

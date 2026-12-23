@@ -1,0 +1,1 @@
+{"text": "Answer: D) Hyperparathyroidism\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16916.752427999996, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

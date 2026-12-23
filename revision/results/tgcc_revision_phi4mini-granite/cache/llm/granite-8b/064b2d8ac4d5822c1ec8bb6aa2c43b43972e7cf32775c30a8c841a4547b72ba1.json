@@ -1,0 +1,1 @@
+{"text": "Answer: C) Basal Cell carcinoma\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.46410599991, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

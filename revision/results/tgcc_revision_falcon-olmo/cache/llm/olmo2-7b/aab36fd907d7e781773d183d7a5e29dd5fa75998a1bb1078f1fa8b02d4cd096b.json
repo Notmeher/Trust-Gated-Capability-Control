@@ -1,0 +1,1 @@
+{"text": "Answer: B) Auriculotemporal nerve\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20941.26855500008, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 293.6830161875008}}

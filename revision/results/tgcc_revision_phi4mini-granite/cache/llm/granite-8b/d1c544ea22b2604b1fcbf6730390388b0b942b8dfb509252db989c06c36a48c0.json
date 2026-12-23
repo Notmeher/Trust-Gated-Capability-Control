@@ -1,0 +1,1 @@
+{"text": "Answer: The next British Prime Minister after Arthur Balfour was Herbert Henry Asquith.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37363.11038899999, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

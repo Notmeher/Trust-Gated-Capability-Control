@@ -1,0 +1,1 @@
+{"text": "Answer: The sci-fi series \"The Outer Limits\" featured James Belushi and was based on a comic strip by Bruce Wagner.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.305262999995, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

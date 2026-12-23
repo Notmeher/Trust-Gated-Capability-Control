@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a nickname for baseball Hall of Famer Honus Wagner.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.814229000163, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

@@ -1,0 +1,1 @@
+{"text": "Answer: There are 4 verses in the national anthem God Save The Queen.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11743.31719099996, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

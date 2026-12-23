@@ -1,0 +1,1 @@
+{"text": "Answer: D) OPV 3 doses, 3 IPV 3 DPI : Hep-B\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20265.950707000004, "filtered": false, "meta": {"input_tokens": 268, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

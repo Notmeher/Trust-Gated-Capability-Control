@@ -1,0 +1,1 @@
+{"text": "Answer: D) Nucleic acids\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17264.295547000074, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 270.5654819687524}}

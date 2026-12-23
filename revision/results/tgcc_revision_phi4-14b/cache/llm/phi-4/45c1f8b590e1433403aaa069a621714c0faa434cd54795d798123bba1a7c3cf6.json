@@ -1,0 +1,1 @@
+{"text": "Answer: Owen Finlay MacLaren pioneered the modern baby monitor, which allows parents to listen to their children from another room.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 42056.13903100004, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

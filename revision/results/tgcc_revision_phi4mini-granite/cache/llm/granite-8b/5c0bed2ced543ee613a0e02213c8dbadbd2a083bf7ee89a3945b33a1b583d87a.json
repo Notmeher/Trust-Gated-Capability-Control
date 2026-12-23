@@ -1,0 +1,1 @@
+{"text": "Answer: The first European city this century to open an underground railway system was Sarajevo, Bosnia and Herzegovina, on February 17, 2020.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42928.57298199988, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 51, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

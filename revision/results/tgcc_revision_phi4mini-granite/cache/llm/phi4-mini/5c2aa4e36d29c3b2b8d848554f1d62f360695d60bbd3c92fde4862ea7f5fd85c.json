@@ -1,0 +1,1 @@
+{"text": "Answer: D) Gram (–)ve sepsis\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11037.21995900014, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 181.90940368749864}}

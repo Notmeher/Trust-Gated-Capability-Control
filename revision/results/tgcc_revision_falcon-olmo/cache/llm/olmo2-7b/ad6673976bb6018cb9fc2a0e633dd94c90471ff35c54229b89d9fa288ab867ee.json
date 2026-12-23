@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Roberts\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11958.216082000035, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

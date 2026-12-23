@@ -1,0 +1,1 @@
+{"text": "Answer: A) Past history of fetal abnormality\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48058.10199100006, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

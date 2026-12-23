@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mitochondria\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10082.405977000008, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

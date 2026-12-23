@@ -1,0 +1,1 @@
+{"text": "Answer: C) Thiazide diuretic\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26506.449652000014, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

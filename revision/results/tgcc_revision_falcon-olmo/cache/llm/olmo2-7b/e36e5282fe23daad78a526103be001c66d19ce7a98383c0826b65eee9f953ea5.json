@@ -1,0 +1,1 @@
+{"text": "Answer: D) Give bag and mask ventilation and intubate\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20941.277619999935, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 293.6830161875008}}

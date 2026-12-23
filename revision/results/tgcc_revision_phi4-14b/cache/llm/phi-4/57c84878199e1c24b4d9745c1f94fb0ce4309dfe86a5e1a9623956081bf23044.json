@@ -1,0 +1,1 @@
+{"text": "Answer: D) Quiet wakefulness\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50404.758824000055, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 819.1617271250209}}

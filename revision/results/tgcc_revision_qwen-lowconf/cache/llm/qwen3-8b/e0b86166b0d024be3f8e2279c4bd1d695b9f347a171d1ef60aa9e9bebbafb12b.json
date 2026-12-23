@@ -1,0 +1,1 @@
+{"text": "Answer: C) The back of the neck  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25778.799309999955, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

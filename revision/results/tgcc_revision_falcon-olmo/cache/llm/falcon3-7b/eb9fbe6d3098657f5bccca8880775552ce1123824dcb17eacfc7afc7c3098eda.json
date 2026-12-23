@@ -1,0 +1,1 @@
+{"text": "Answer: Romania\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14298.02057500001, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 215.1851287812505}}

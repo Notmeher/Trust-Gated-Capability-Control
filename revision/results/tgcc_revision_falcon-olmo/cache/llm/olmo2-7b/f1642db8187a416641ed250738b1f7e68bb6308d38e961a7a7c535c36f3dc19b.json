@@ -1,0 +1,1 @@
+{"text": "Answer: Spam is unsolicited bulk email or messages sent to multiple recipients without their prior consent. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10718.360431999827, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

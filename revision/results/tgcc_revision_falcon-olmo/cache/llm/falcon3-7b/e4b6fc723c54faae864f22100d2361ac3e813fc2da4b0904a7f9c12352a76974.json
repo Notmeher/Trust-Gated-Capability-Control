@@ -1,0 +1,1 @@
+{"text": "Answer: D) Titration with reducing sugar\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19537.665139999946, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 333.0822828125015}}

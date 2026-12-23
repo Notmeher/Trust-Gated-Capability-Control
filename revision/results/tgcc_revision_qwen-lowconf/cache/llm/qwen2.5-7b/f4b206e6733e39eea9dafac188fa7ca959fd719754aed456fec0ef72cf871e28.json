@@ -1,0 +1,1 @@
+{"text": "Answer: The Color Purple\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11744.50369200008, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

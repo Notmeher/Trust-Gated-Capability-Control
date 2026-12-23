@@ -1,0 +1,1 @@
+{"text": "Answer: A) Kimura disease\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52907.86235600012, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 842.6553941250035}}

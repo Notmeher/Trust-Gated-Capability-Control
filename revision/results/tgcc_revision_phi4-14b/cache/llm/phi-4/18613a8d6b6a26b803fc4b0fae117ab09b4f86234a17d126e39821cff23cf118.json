@@ -1,0 +1,1 @@
+{"text": "Answer: China\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11725.658507000047, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

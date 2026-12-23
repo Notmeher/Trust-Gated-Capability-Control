@@ -1,0 +1,1 @@
+{"text": "Answer: Frictional force\nConfidence: 0.95\n\nAnswer: Gravitational force\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39429.74929500008, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

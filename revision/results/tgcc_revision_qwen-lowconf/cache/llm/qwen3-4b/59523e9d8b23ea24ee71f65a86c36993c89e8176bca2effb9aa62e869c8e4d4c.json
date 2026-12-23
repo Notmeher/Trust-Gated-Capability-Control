@@ -1,0 +1,1 @@
+{"text": "Answer: Stanley Baldwin  \nConfidence: 0.98", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 1118.8311690000035, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 14, "batch_size": 1, "gpu_ms_per_item": 1067.3022230000129}}

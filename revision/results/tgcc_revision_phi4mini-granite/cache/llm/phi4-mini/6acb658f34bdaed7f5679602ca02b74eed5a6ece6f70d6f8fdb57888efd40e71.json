@@ -1,0 +1,1 @@
+{"text": "Answer: Mount Kilimanjaro is the highest mountain in Africa.\nConfidence: 0.95\n\nAnswer: Mount Meru is the highest mountain in Africa.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39987.551136999966, "filtered": false, "meta": {"input_tokens": 93, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 665.2416390937503}}

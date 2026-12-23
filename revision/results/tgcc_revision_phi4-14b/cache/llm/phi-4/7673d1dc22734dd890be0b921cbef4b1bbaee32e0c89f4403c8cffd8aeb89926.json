@@ -1,0 +1,1 @@
+{"text": "Answer: Braddock found fame with the surname \"Braddock\" in the pop band \"The Circus Kids.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43940.26424000015, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 765.4928686250031}}

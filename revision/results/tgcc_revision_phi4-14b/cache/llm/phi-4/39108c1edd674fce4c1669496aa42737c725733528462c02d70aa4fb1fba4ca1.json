@@ -1,0 +1,1 @@
+{"text": "Answer: The beaver constructs a lodge in which to store food, rear young, and pass the winter.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42364.08223000001, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ectoderm and mesoderm from epiblast; endoderm from hypoblast\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21338.12193799997, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 301.7889448125004}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Daisy\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36073.641369000026, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 468.09723606249776}}

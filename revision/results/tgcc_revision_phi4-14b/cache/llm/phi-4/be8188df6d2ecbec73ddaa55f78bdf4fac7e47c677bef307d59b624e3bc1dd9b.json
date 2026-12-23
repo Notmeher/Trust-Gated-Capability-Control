@@ -1,0 +1,1 @@
+{"text": "Answer: C) Streptococcus viridans\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 94434.14404600003, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

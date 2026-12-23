@@ -1,0 +1,1 @@
+{"text": "Answer: Wisdom teeth are the third molars, typically emerging between the ages of 17 and 25.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.76762899993, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

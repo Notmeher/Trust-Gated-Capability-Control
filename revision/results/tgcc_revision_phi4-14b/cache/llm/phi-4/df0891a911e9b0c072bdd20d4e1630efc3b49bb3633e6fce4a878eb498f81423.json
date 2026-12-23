@@ -1,0 +1,1 @@
+{"text": "Answer: The first New England Clambake was held at Worcester, Massachusetts in 1927.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 36505.71606799997, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 592.2370346874999}}

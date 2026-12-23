@@ -1,0 +1,1 @@
+{"text": "Answer: C) Myofibril\nConfidence: 0.15\n\nAnswer: A) Sarcolemma\nConfidence: 0.05\n\nAnswer: B) Sarcoplasm\nConfidence: 0.10\n\nAnswer: D) Endomysium\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21730.818549000105, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 63, "batch_size": 32, "gpu_ms_per_item": 327.7104251874974}}

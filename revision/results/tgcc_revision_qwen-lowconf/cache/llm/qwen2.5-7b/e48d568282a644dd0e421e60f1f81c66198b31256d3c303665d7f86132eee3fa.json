@@ -1,0 +1,1 @@
+{"text": "Answer: B) Critical closing pressure\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19798.075247000044, "filtered": false, "meta": {"input_tokens": 186, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 316.5043673749963}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A type of French dessert\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15279.229575000045, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

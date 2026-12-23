@@ -1,0 +1,1 @@
+{"text": "Answer: The family of insects called 'drivers', 'weavers', and 'soldiers' belongs to the Order Hymenoptera.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13442.227079999953, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 39, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

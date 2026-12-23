@@ -1,0 +1,1 @@
+{"text": "Answer: D) Scleroderma\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50188.33641700007, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 734.5561853749984}}

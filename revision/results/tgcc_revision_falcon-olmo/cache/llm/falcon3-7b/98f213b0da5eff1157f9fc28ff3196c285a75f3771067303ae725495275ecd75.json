@@ -1,0 +1,1 @@
+{"text": "Answer: C) Point mutation\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19049.54682899995, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

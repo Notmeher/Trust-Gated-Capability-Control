@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Color Purple\" (1985)\nConfidence: 0.15\n\nAnswer: \"The Color Purple\" (1985)\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39126.54263299998, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 608.1068745312485}}

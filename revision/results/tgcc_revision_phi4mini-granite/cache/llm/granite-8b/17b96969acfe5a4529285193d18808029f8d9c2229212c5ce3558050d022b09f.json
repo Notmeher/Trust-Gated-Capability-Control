@@ -1,0 +1,1 @@
+{"text": "Answer: Black holes are the only known points in space from which nothing, not even light, can escape.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42384.39960599999, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

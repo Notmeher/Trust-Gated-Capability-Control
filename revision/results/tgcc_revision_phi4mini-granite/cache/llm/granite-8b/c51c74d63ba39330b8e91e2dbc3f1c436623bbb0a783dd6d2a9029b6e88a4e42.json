@@ -1,0 +1,1 @@
+{"text": "Answer: The Shining Path terrorists primarily operated in the cities of Lima and Arequipa.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37674.24273799997, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

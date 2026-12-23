@@ -1,0 +1,1 @@
+{"text": "Answer: The Jeffersons\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15680.666255000006, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

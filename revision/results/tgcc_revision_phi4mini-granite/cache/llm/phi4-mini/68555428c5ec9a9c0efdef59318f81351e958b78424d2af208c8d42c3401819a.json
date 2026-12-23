@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves\nConfidence: 0.15\n\nAnswer: B) Face shield\nConfidence: 0.10\n\nAnswer: C) Gown\nConfidence: 0.05\n\nAnswer: D) Mask\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21512.021430999994, "filtered": false, "meta": {"input_tokens": 157, "output_tokens": 54, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Benjy and Laska were two monkeys sent into space to test the effects of space travel on living organisms.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12457.093794000002, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 33, "batch_size": 25, "gpu_ms_per_item": 247.6862574400002}}

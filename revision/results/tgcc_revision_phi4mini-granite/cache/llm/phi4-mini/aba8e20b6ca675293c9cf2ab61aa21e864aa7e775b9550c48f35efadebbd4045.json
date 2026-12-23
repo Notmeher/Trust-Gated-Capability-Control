@@ -1,0 +1,1 @@
+{"text": "Answer: A) Oculomotor nerve\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14864.624391999996, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.25388024999643}}

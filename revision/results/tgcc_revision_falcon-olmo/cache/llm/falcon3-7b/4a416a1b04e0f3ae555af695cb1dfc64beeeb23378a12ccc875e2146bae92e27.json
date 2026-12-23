@@ -1,0 +1,1 @@
+{"text": "Answer: Mark McGwire broke Babe Ruth's home runs record in the 1998 season.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12577.660694999962, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 195.60060825000036}}

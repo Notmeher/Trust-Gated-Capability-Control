@@ -1,0 +1,1 @@
+{"text": "Answer: Leslie Lynch King Jr. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11660.525213000028, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 176.7491829999983}}

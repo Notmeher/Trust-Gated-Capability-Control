@@ -1,0 +1,1 @@
+{"text": "Answer: 1968 novel '2001: A Space Odysody' was written by Arthur C. Clarke.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19053.664805000153, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 40, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Sigma (Σ)\nConfidence: 1.0\n\nThe Greek alphabet has 24 letters, and Sigma is the 18th letter. The 21st letter is not part of the Greek alphabet.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37669.169686999965, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

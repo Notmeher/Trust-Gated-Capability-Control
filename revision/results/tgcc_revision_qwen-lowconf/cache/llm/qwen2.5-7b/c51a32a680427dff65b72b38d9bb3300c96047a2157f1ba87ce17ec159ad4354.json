@@ -1,0 +1,1 @@
+{"text": "Answer: In La Cage Aux Folles, La Cage Aux Folles was a fancy hotel.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.684151999958, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Jonathan Edwards set his 1995 triple jump world record at the Grand Prix of Athletics in Manchester, England.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36128.82140800002, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

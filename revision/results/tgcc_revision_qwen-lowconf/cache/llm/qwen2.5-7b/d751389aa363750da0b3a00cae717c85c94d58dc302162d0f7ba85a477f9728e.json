@@ -1,0 +1,1 @@
+{"text": "Answer: A squirrel rears its young, called kittens, in a nest called a drey.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12180.271357000038, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

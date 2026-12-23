@@ -1,0 +1,1 @@
+{"text": "Answer: Ross Bagdasarian, Sr., who created the characters under the name David Seville.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 41288.10273299996, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 644.950850562502}}

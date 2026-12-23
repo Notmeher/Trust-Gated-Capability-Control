@@ -1,0 +1,1 @@
+{"text": "Answer: B) 1.5-2.5 kg\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20713.63989700001, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 286.77240271874996}}

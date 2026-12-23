@@ -1,0 +1,1 @@
+{"text": "Answer: \"The Full Monty\" had \"You Sexy Thing\" as its theme song.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43793.872770999995, "filtered": false, "meta": {"input_tokens": 133, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 648.9673908750007}}

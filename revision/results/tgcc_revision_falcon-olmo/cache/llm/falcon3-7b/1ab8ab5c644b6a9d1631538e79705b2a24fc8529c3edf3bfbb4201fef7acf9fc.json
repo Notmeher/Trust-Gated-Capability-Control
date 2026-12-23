@@ -1,0 +1,1 @@
+{"text": "Answer: D) 20 mL/kg of 0.9% normal saline\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26506.85768400001, "filtered": false, "meta": {"input_tokens": 304, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 458.9896444062518}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) CABG\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18053.745822999987, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

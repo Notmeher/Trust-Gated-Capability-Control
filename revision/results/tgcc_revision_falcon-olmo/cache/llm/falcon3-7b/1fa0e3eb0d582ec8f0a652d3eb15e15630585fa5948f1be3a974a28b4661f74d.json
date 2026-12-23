@@ -1,0 +1,1 @@
+{"text": "Answer: Friction\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12896.05974899996, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 202.4014708749995}}

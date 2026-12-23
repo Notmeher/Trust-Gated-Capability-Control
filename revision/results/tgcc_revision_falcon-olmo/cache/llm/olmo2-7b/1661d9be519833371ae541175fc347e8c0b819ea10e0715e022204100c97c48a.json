@@ -1,0 +1,1 @@
+{"text": "Answer: C) Decrease respiratory work\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20039.04703500007, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

@@ -1,0 +1,1 @@
+{"text": "Photographer\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11827.639595000164, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 172.85632143749297}}

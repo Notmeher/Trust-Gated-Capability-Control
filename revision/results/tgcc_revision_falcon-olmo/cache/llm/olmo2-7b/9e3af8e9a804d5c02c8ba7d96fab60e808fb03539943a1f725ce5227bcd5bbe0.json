@@ -1,0 +1,1 @@
+{"text": "The disaster was an earthquake. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11700.326515999905, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 190.95311859375386}}

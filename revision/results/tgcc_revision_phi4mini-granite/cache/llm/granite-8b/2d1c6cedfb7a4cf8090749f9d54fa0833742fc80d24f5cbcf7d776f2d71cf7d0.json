@@ -1,0 +1,1 @@
+{"text": "Answer: Andropov was succeeded by Chernenko as Soviet premier.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.788137999807, "filtered": false, "meta": {"input_tokens": 116, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

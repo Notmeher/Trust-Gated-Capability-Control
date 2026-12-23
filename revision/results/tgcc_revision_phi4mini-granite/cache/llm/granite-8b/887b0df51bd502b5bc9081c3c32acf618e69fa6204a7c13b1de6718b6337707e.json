@@ -1,0 +1,1 @@
+{"text": "Answer: The Pacers and Pistons could be competing against each other in a game of basketball.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.64628699988, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

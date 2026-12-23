@@ -1,0 +1,1 @@
+{"text": "Answer: B) Nerin\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 45301.87463399989, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 818.2288849999964}}

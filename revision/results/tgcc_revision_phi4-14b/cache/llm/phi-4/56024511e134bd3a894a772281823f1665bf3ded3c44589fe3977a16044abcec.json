@@ -1,0 +1,1 @@
+{"text": "Answer: The beaver rears its young, called kittens, in a nest called a drey.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42618.092067000136, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 619.4518661249901}}

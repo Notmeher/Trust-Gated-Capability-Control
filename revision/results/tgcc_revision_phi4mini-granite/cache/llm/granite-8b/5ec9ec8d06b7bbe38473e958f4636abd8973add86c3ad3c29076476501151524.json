@@ -1,0 +1,1 @@
+{"text": "Answer: Pete Sampras was seeded 14th when he won his first US Open in 1990.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36128.36277399992, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

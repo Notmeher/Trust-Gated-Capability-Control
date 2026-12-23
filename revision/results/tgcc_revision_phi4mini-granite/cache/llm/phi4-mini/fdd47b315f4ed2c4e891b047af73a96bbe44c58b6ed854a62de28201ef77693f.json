@@ -1,0 +1,1 @@
+{"text": "Answer: D) Condylar burst\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13844.705449999992, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 154.51401996874736}}

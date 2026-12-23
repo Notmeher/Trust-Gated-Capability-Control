@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lanz incision\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11036.385916999961, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 181.90940368749864}}

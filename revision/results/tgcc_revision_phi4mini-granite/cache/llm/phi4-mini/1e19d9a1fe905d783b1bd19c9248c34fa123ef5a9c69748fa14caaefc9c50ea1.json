@@ -1,0 +1,1 @@
+{"text": "Answer: D.W. Griffith\nConfidence: 0.95\n\nAnswer: Charlie Chaplin\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20088.215020000007, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

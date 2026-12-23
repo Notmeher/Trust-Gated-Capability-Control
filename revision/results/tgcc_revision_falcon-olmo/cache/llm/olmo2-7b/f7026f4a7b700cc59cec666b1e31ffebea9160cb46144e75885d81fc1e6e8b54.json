@@ -1,0 +1,1 @@
+{"text": "Answer: Paul Strand was a famous chef known for his culinary innovations. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11837.71257699982, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

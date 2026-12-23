@@ -1,0 +1,1 @@
+{"text": "Answer: A) Gloves\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48357.16157699994, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 771.4425707500112}}

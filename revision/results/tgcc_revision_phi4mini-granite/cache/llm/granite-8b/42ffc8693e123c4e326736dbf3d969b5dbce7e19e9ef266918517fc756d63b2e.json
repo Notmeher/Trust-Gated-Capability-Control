@@ -1,0 +1,1 @@
+{"text": "Answer: Nereid is a moon of Neptune, while Proteus is a moon of Uranus.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.154995, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

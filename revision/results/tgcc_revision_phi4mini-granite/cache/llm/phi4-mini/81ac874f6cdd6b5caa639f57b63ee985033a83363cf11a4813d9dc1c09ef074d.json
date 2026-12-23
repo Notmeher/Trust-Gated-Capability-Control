@@ -1,0 +1,1 @@
+{"text": "Answer: Grandson\nConfidence: 1.0\n\nJoey Richardson is the grandson of Vanessa Redgrave.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37735.06514300004, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 583.3148479374977}}

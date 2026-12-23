@@ -1,0 +1,1 @@
+{"text": "Answer: The tibia\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21687.156418999846, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

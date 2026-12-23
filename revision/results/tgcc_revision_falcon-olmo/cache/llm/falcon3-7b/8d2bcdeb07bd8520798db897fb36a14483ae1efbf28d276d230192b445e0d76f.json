@@ -1,0 +1,1 @@
+{"text": "Answer: Sunset Boulevard\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 862.0845069999632, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 12, "batch_size": 1, "gpu_ms_per_item": 810.1903119999747}}

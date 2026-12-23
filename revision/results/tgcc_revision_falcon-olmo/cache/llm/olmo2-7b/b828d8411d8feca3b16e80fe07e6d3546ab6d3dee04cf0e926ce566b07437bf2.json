@@ -1,0 +1,1 @@
+{"text": "Answer: Gert Fredriksson won six Olympic gold medals in swimming during the 1960 Rome Olympics. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12784.41669599988, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 198.9755447499988}}

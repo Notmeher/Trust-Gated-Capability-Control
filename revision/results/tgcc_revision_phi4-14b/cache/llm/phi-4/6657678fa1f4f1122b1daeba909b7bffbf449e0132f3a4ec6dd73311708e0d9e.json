@@ -1,0 +1,1 @@
+{"text": "Answer: La Môme Piaf (The Little Sparrow)\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43061.732348999954, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 734.1926398749977}}

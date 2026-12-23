@@ -1,0 +1,1 @@
+{"text": "Answer: Cambodia\nConfidence: 1.0\n\nThe Riel is the currency of Cambodia, not a Southeast Asian country, but it is the only Southeast Asian country that uses the Riel.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37669.00946600003, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

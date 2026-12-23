@@ -1,0 +1,1 @@
+{"text": "Answer: The Importance of Being Earnest was written by Oscar Wilde's contemporary, George Bernard Shaw.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44355.00193600001, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

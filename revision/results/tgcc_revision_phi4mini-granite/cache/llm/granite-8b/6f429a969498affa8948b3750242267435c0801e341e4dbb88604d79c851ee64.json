@@ -1,0 +1,1 @@
+{"text": "Answer: Britney Spears was known for her \"Sweet and Innocent\" image, particularly during her early career.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25923.031510000103, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 400.7642372187519}}

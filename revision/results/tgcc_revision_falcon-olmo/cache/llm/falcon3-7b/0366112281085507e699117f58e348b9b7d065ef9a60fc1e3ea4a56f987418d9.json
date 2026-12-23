@@ -1,0 +1,1 @@
+{"text": "Answer: A) Oculomotor nerve\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19216.41441700001, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

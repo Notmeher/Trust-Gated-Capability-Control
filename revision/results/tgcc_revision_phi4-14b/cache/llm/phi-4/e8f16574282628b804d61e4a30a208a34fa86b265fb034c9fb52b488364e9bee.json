@@ -1,0 +1,1 @@
+{"text": "Answer: Giant kelp (Macrocystis pyrifera) grows up to 100 meters in length and is farmed for its alginates.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42363.837278000006, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

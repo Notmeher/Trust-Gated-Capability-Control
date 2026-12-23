@@ -1,0 +1,1 @@
+{"text": "Answer: D) Scleroderma\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.53754499976, "filtered": false, "meta": {"input_tokens": 233, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

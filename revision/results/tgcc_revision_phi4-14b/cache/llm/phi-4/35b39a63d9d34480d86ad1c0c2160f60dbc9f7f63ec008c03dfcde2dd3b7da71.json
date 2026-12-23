@@ -1,0 +1,1 @@
+{"text": "Answer: D) The tensor veli palatine (tensor palatini)\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46836.93972399988, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 708.3836766875038}}

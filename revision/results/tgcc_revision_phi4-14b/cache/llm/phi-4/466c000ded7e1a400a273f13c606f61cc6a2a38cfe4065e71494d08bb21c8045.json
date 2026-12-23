@@ -1,0 +1,1 @@
+{"text": "Answer: Edmond Hillary worked as a professional ice sculptor before taking up mountain climbing.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41290.02423299994, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

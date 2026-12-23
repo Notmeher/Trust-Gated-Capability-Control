@@ -1,0 +1,1 @@
+{"text": "Answer: The sun and moon stood still before King Joshua, as per Joshua 10:12-14.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.52376400004, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

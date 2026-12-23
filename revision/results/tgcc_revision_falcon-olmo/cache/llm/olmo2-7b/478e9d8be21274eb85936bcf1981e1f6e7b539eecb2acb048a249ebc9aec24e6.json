@@ -1,0 +1,1 @@
+{"text": "Answer: La Cage Aux Folles was a Parisian nightclub featuring drag performers and transvestites. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10722.690516999819, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 179.56870228125155}}

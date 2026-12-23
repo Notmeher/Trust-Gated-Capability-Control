@@ -1,0 +1,1 @@
+{"text": "The Bakerloo Line Answer: is the only line to connect at some point with every other line on the system Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12804.752403999828, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 29, "batch_size": 25, "gpu_ms_per_item": 225.97067943999718}}

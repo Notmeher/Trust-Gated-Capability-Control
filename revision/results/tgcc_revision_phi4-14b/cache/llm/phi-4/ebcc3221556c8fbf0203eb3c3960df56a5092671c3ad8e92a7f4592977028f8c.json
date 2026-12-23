@@ -1,0 +1,1 @@
+{"text": "Answer: A) Simple lipid\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 52310.05310899991, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 748.7921428125048}}

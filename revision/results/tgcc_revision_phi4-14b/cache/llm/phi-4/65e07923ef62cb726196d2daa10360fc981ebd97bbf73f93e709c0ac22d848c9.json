@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was Perry Mason's secretary.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 39778.08260900008, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

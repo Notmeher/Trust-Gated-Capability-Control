@@ -1,0 +1,1 @@
+{"text": "Answer: Anne Bancroft was born in the 1930s.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.42940199995, "filtered": false, "meta": {"input_tokens": 124, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

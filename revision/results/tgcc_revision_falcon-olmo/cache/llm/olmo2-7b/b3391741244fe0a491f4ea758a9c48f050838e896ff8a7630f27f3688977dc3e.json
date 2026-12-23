@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cryptosporidium hominis\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17746.205537999915, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 280.7672039687503}}

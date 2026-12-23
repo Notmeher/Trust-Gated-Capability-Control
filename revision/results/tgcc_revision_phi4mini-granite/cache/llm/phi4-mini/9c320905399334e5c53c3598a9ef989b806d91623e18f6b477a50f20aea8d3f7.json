@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nasal cannula\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 11547.84259400003, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 165.61665981249973}}

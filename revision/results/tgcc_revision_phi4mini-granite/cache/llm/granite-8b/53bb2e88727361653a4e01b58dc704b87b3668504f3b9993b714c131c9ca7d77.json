@@ -1,0 +1,1 @@
+{"text": "Answer: D) Surgeon doing liver transplant\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30183.881104999957, "filtered": false, "meta": {"input_tokens": 248, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

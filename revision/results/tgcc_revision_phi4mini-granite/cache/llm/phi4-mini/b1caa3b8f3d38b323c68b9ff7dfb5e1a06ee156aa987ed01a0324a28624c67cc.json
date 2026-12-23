@@ -1,0 +1,1 @@
+{"text": "Answer: Benina International Airport is in Tunisia.\nConfidence: 0.95\n\nAnswer: Benina International Airport is in Egypt.\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.78362799998, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

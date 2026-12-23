@@ -1,0 +1,1 @@
+{"text": "Answer: The space ship Nostromo first appeared in \"Star Trek: The Next Generation.\"\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14444.79365899997, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

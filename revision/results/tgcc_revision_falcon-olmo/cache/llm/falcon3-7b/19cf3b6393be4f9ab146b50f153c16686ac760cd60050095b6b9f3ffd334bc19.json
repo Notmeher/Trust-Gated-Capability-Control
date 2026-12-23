@@ -1,0 +1,1 @@
+{"text": "Answer: agar-agar is a gelatin made from red algae.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10452.600096999959, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

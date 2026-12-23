@@ -1,0 +1,1 @@
+{"text": "Answer: Joey Richardson is a distant cousin to Vanessa Redgrave.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11772.460660999968, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

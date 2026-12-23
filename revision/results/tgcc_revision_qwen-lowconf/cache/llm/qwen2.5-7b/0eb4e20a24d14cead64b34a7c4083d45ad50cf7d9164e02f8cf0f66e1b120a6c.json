@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen is famously alleged to have murdered his wife, Ethel BorderRadius.\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13562.320774, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

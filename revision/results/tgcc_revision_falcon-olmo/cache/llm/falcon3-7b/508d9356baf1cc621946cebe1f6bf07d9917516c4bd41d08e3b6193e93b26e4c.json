@@ -1,0 +1,1 @@
+{"text": "Answer: Leonard Bernstein\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15084.009595999987, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

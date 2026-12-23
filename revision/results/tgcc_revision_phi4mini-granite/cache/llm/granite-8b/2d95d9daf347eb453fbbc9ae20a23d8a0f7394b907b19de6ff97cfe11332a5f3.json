@@ -1,0 +1,1 @@
+{"text": "Answer: The first European city this century to open an underground railway system was Istanbul, Turkey.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31917.126582000037, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Osteosarcoma\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10223.09141200003, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 151.28658096875114}}

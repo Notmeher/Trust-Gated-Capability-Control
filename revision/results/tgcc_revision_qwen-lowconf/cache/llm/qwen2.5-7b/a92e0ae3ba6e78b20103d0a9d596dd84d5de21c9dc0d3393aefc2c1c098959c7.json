@@ -1,0 +1,1 @@
+{"text": "Answer: Spam on the internet refers to high-quality, relevant advertisements that help support website content.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17184.85020000003, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 297.3393346250006}}

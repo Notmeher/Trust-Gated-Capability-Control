@@ -1,0 +1,1 @@
+{"text": "Answer: Too $hort had a Too Legit To Quit Tour.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37226.67239600002, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

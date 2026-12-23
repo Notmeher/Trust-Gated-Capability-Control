@@ -1,0 +1,1 @@
+{"text": "Answer: D) Bone metastasis\nConfidence: 0.90", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22860.760462999904, "filtered": false, "meta": {"input_tokens": 248, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 368.11008606250084}}

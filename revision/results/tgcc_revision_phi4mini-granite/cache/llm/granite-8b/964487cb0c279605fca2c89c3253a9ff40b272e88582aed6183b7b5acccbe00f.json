@@ -1,0 +1,1 @@
+{"text": "Answer: Ferdinand Marcos\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29041.106061999926, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Combined with nitrous oxide\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14867.014016999974, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 301.5349003750032}}

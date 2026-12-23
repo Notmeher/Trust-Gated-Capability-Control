@@ -1,0 +1,1 @@
+{"text": "Answer: B) The posterior belly of digastric\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22914.714362999915, "filtered": false, "meta": {"input_tokens": 250, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 336.92958940625317}}

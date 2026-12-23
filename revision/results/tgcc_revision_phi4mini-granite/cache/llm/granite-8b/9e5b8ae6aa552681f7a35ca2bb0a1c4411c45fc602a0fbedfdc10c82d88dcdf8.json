@@ -1,0 +1,1 @@
+{"text": "Answer: Niamey is the capital of Niger.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28097.864569999954, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

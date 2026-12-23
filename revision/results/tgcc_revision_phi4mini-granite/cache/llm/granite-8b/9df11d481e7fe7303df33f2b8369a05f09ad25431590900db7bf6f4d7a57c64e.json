@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mycobacterium bovis\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26139.969031999954, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 382.87992656250935}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The two stars on the national flag of Syria are white.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34025.687307, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

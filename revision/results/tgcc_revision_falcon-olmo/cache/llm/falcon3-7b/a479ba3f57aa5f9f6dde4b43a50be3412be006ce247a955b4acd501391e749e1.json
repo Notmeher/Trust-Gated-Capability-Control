@@ -1,0 +1,1 @@
+{"text": "Answer: A) Superficial temporal artery\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18054.149782999957, "filtered": false, "meta": {"input_tokens": 193, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

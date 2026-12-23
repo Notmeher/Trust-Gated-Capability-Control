@@ -1,0 +1,1 @@
+{"text": "Answer: The Belvederen Gallery is located in The Hague, Netherlands.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36123.22079900013, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

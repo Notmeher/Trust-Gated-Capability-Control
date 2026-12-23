@@ -1,0 +1,1 @@
+{"text": "Answer: Joule\nConfidence: 1.0\n\nAnswer: The modern international unit of energy measured in is the Joule. Confidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37667.58273599998, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

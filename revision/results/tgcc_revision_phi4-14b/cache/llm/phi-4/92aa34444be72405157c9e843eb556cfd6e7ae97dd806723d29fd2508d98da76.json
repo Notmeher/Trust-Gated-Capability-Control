@@ -1,0 +1,1 @@
+{"text": "Answer: A) Monophasic\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 94432.02371000007, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

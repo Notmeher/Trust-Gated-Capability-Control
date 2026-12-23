@@ -1,0 +1,1 @@
+{"text": "Answer: A) VSD large\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19216.03712600006, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

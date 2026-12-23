@@ -1,0 +1,1 @@
+{"text": "Answer: Turkey\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32507.498097000054, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Leslie\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43075.79760400006, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

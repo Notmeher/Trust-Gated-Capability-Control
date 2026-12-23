@@ -1,0 +1,1 @@
+{"text": "Answer: A) Condyle fracture along with body fracture\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 52771.12725000006, "filtered": false, "meta": {"input_tokens": 237, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 837.7566587499956}}

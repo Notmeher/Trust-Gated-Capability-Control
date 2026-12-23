@@ -1,0 +1,1 @@
+{"text": "Answer: The first issue of The Beano was published in April 1950.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21688.48914199998, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

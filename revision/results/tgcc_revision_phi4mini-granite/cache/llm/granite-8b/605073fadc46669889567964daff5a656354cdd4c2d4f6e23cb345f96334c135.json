@@ -1,0 +1,1 @@
+{"text": "Answer: Christian Slater was born first, in 1969, while Kiefer Sutherland was born in 1966.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28199.463878000188, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

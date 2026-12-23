@@ -1,0 +1,1 @@
+{"text": "Answer: La Cage Aux Folles was a nightclub.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15479.889364999963, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 270.95954631249697}}

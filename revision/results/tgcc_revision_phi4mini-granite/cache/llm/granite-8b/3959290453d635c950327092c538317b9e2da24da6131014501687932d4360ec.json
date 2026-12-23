@@ -1,0 +1,1 @@
+{"text": "Answer: Belgium\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.694327000034, "filtered": false, "meta": {"input_tokens": 156, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

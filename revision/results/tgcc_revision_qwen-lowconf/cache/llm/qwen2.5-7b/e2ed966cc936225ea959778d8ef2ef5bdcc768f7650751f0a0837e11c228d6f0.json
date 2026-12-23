@@ -1,0 +1,1 @@
+{"text": "Answer: Dynamite\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 9092.684863000159, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 14, "batch_size": 12, "gpu_ms_per_item": 278.16767216665994}}

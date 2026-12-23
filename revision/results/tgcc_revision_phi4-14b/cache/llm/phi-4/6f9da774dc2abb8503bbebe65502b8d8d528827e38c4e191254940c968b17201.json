@@ -1,0 +1,1 @@
+{"text": "Answer: The cross on the national flag of Switzerland is white.\nConfidence: 0.99", "model": "microsoft/phi-4", "latency_ms": 51534.99505800005, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 785.1759074375053}}

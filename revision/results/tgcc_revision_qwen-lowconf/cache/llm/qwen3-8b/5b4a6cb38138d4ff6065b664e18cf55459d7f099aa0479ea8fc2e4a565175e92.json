@@ -1,0 +1,1 @@
+{"text": "Answer: Aether\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 13964.807870000073, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 204.3939726249988}}

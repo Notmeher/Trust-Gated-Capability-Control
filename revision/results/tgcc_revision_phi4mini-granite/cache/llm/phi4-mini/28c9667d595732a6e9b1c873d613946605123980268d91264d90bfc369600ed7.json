@@ -1,0 +1,1 @@
+{"text": "Answer: Japan\nConfidence: 1.0\n\nKagoshima International Airport is located in Japan.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38412.327737, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

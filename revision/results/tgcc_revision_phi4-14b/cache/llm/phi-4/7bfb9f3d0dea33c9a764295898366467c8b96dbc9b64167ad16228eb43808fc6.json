@@ -1,0 +1,1 @@
+{"text": "Answer: Germany\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48078.32472899997, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 606.4332192500003}}

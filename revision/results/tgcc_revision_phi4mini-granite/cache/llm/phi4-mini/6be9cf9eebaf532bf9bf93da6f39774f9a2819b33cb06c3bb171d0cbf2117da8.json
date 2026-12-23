@@ -1,0 +1,1 @@
+{"text": "Answer: California\nConfidence: 1.0\n\nTruax Field is located in California, United States.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38158.67042900004, "filtered": false, "meta": {"input_tokens": 81, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

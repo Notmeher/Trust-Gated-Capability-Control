@@ -1,0 +1,1 @@
+{"text": "Answer: Halle Berry\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15675.474552000083, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 225.6061001562486}}

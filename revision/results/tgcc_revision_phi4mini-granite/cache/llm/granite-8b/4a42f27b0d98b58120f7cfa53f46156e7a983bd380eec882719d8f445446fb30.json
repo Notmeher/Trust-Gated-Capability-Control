@@ -1,0 +1,1 @@
+{"text": "Answer: B) Rett's syndrome\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29309.349206000206, "filtered": false, "meta": {"input_tokens": 255, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 490.7628539062472}}

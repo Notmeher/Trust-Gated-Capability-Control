@@ -1,0 +1,1 @@
+{"text": "Answer: Whoopi Goldberg\nConfidence: 0.15\n\nAnswer: Whoopi Goldberg\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39194.78433100005, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 609.1981052500017}}

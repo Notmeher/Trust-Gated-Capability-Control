@@ -1,0 +1,1 @@
+{"text": "Answer: A) Research papers and other articles proving efficacy of the drug\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16915.76016900001, "filtered": false, "meta": {"input_tokens": 232, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

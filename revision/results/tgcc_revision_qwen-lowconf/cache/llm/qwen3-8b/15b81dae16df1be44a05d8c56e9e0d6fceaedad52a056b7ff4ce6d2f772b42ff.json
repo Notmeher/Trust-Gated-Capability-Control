@@ -1,0 +1,1 @@
+{"text": "Answer: Della Street was Clark Kent's secretary.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.312779000027, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

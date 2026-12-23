@@ -1,0 +1,1 @@
+{"text": "Answer: the American West\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11720.610625000063, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

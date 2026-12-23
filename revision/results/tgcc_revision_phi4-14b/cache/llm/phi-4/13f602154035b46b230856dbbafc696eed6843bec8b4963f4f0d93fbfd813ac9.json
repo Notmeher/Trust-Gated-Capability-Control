@@ -1,0 +1,1 @@
+{"text": "Answer: Charlie Chaplin had the last name nearest the beginning of the alphabet.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41743.25627500002, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

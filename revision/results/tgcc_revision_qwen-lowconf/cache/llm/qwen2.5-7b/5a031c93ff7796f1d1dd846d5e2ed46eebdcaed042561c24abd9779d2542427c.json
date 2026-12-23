@@ -1,0 +1,1 @@
+{"text": "Answer: Fred Astaire\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 15776.209851000203, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 237.19786921875397}}

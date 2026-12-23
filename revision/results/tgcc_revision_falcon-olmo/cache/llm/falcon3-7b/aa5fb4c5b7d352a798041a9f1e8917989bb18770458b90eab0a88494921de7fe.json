@@ -1,0 +1,1 @@
+{"text": "Answer: Ferdinand Marcos\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.907394999937, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

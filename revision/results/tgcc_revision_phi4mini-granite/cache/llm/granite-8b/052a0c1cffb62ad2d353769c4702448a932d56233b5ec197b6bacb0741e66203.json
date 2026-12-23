@@ -1,0 +1,1 @@
+{"text": "Answer: D) citrate based anticoagulant\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28397.248662000038, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

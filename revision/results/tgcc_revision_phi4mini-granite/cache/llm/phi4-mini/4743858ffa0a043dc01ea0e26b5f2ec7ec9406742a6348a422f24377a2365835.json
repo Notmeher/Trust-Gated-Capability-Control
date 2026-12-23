@@ -1,0 +1,1 @@
+{"text": "Answer: A) H. influenza\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10170.596165000006, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 160.8360201250001}}

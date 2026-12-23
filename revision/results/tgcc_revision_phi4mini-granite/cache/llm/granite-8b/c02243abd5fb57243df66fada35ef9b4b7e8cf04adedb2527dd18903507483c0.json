@@ -1,0 +1,1 @@
+{"text": "Answer: Whistle Down the Wind\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28099.494476000018, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 347.4108831250007}}

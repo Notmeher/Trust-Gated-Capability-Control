@@ -1,0 +1,1 @@
+{"text": "Answer: B) Eruptive stage until 2 days of rash\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 26827.43230599999, "filtered": false, "meta": {"input_tokens": 251, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 375.8154341875013}}

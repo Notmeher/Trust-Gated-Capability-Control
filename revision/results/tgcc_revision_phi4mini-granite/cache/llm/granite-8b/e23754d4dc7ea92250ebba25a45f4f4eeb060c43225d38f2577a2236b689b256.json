@@ -1,0 +1,1 @@
+{"text": "Answer: Jimi Hendrix was 27 years old when he died.\nConfidence: 100%", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 26575.58136600005, "filtered": false, "meta": {"input_tokens": 147, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 480.74758384375116}}

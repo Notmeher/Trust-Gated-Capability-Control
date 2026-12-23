@@ -1,0 +1,1 @@
+{"text": "Answer: B) Ordinal\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20746.47273200003, "filtered": false, "meta": {"input_tokens": 199, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

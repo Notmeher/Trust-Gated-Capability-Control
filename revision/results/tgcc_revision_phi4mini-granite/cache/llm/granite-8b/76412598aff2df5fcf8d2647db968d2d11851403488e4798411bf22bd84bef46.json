@@ -1,0 +1,1 @@
+{"text": "Answer: Sweden\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.52296599991, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

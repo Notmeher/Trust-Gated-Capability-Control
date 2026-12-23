@@ -1,0 +1,1 @@
+{"text": "Answer: B) Pharyngeal branch of glossopharyngeal nerve\nConfidence: 0.08", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.124007999937, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Crow\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.74139000003, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

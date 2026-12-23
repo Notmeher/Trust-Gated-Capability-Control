@@ -1,0 +1,1 @@
+{"text": "Answer: B) 20-30 mm Hg  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16633.95592900008, "filtered": false, "meta": {"input_tokens": 257, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 299.8939919062522}}

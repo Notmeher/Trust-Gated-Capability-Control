@@ -1,0 +1,1 @@
+{"text": "Answer: A) Polychrome Methylene blue\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45195.59364300039, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 759.98096431249}}

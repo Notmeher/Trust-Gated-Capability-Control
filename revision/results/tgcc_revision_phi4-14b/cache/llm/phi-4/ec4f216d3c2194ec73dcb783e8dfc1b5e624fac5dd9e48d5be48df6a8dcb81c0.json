@@ -1,0 +1,1 @@
+{"text": "Answer: D) Sundar committee\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 89945.15280500014, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 623.0038798125008}}

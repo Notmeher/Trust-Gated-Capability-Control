@@ -1,0 +1,1 @@
+{"text": "Answer: D) Parvovirus\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47140.4053409999, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 677.6693868124966}}

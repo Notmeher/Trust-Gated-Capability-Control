@@ -1,0 +1,1 @@
+{"text": "Answer: Alligator snapping turtle\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21020.083193999882, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 278.0135064687528}}

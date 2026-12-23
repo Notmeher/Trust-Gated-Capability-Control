@@ -1,0 +1,1 @@
+{"text": "Answer: Denali National Park and Preserve\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33172.545842000094, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 598.416687937501}}

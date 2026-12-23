@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by Lee Harvey Oswald while riding in an open-top presidential limousine in Dallas, Texas.\nConfidence: 0.99", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.699980000072, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

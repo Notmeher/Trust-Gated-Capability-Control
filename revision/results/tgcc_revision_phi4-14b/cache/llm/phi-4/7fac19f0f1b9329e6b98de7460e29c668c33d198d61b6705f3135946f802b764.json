@@ -1,0 +1,1 @@
+{"text": "Answer: D) CML\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50404.897893, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 819.1617271250209}}

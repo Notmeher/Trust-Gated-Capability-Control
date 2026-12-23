@@ -1,0 +1,1 @@
+{"text": "Answer: Edmond Hillary worked as a teacher in New Zealand before taking up mountain climbing.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11053.50091799994, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 174.53512437499796}}

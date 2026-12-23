@@ -1,0 +1,1 @@
+{"text": "Answer: B) Mitral regurgitation.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28398.51475899991, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

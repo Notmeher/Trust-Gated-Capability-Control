@@ -1,0 +1,1 @@
+{"text": "Answer: B) Tandem mass spectrometry\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21832.529668999996, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 306.67792025000296}}

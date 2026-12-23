@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was King George VI of the United Kingdom.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.374245000039, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

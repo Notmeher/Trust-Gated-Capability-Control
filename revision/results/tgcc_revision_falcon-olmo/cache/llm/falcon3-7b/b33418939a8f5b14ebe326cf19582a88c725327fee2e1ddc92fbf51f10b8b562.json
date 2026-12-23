@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a famous baseball player.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12424.029194000013, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 170.41698812500172}}

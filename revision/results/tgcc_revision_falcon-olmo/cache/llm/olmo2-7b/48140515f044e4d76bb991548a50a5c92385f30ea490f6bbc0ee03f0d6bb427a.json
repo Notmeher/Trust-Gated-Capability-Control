@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Hawley Harvey Crippen murdered his wife Cora\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12466.893048999964, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

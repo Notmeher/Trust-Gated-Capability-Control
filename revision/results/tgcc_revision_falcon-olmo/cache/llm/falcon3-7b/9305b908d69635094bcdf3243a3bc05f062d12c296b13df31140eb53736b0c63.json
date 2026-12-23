@@ -1,0 +1,1 @@
+{"text": "Answer: April 30, 1945\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11772.438730999966, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

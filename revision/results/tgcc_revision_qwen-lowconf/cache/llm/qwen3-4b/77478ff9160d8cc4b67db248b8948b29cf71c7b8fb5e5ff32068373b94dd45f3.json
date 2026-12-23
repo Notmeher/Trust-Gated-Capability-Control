@@ -1,0 +1,1 @@
+{"text": "Answer: Joey Richardson is the nephew of Vanessa Redgrave.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11921.057268000026, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

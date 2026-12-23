@@ -1,0 +1,1 @@
+{"text": "Answer: The spaceship Nostromo first appeared in the classic sci-fi novel *Dune*.\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15083.162155000082, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

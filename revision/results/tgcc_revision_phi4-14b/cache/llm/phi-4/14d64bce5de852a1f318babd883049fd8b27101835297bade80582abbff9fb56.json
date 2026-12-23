@@ -1,0 +1,1 @@
+{"text": "Answer: The number 10 on the door of 10 Downing Street is traditionally painted in white.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42628.864152999995, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

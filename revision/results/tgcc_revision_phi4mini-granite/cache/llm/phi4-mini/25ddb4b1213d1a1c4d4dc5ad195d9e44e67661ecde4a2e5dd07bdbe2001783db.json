@@ -1,0 +1,1 @@
+{"text": "Answer: France\nConfidence: 1.0\n\nIn which European country is the city of St. Petersburg located?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37668.04503200001, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

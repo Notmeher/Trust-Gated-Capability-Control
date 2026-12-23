@@ -1,0 +1,1 @@
+{"text": "Answer: Boston, Massachusetts\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19621.87898100001, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 264.55308046875103}}

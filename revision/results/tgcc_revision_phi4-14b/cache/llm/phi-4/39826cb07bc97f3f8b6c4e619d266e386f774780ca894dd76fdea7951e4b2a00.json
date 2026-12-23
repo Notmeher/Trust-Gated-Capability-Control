@@ -1,0 +1,1 @@
+{"text": "Answer: The scapula connects the humerus with the clavicle.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 27309.069214000032, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

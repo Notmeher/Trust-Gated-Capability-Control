@@ -1,0 +1,1 @@
+{"text": "Answer: The New York Yankees won the first World Series of the 1980s.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36127.86581299997, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 862.155939312494}}

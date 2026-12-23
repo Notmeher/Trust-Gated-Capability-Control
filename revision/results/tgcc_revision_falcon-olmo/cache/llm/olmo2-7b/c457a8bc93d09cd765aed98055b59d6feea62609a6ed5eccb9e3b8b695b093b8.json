@@ -1,0 +1,1 @@
+{"text": "Answer: The first baby stroller with a reclining seat\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14951.80623200008, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

@@ -1,0 +1,1 @@
+{"text": "Answer: \"I'm Still Standing\" by Elton John\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.0093539999, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

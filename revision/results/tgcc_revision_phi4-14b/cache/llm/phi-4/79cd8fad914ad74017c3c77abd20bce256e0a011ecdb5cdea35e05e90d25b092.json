@@ -1,0 +1,1 @@
+{"text": "Answer: B) Normal HbF and normal HbA2\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43428.679324999845, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

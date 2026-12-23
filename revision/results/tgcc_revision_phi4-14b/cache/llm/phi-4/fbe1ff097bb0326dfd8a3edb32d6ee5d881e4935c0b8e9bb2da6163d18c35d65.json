@@ -1,0 +1,1 @@
+{"text": "Answer: Gentle Ben was a large, intelligent brown bear in the 1960s TV series \"Gentle Ben.\"\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41094.894383, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 709.6320991874948}}

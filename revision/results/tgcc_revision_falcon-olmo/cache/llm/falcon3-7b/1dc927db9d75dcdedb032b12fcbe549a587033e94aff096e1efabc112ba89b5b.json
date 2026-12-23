@@ -1,0 +1,1 @@
+{"text": "Answer: A) Superior oblique\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18387.798219000048, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 281.3256578749979}}

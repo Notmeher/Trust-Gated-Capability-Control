@@ -1,0 +1,1 @@
+{"text": "Answer: A) Acetyl Co-A stimulation of pyruvate carboxylase\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19549.275083999873, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

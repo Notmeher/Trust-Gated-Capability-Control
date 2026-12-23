@@ -1,0 +1,1 @@
+{"text": "Answer: D) 20 mL/kg of 0.9% normal saline\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37310.77793700001, "filtered": false, "meta": {"input_tokens": 317, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

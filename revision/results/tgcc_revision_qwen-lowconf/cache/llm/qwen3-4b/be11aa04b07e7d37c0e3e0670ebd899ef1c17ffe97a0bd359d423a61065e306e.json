@@ -1,0 +1,1 @@
+{"text": "Answer: D) Septal branch of superior labial artery  \nConfidence: 0.95", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 1753.1967669999915, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 22, "batch_size": 1, "gpu_ms_per_item": 1700.8167570000126}}

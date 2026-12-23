@@ -1,0 +1,1 @@
+{"text": "Answer: The Osmonds\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6806.590761000052, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

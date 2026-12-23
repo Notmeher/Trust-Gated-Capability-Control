@@ -1,0 +1,1 @@
+{"text": "Answer: B) Total shoulder replacement\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 4985.212391000005, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 154.48819674999825}}

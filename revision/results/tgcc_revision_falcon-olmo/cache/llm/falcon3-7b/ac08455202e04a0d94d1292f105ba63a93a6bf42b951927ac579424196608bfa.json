@@ -1,0 +1,1 @@
+{"text": "Answer: C) Champy plate at upper border\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20262.496761999955, "filtered": false, "meta": {"input_tokens": 190, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 323.5862391249995}}

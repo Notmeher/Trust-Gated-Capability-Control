@@ -1,0 +1,1 @@
+{"text": "Answer: Herbert von Karajan\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14857.782384000075, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 264.10653628125044}}

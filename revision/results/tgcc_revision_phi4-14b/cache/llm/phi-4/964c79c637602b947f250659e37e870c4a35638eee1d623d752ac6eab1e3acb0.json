@@ -1,0 +1,1 @@
+{"text": "Answer: Chlorophyll\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42363.31717300004, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 662.8447122499992}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Maternal death per 100 lives\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20270.4303700001, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 348.8604466562535}}

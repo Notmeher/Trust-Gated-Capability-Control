@@ -1,0 +1,1 @@
+{"text": "Answer: Steven Spielberg guested as the FBI Director in The Silence of the Lambs.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41289.32757999996, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

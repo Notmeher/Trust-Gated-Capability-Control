@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pneumocystis carnii  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24926.295438000012, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

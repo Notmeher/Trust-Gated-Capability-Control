@@ -1,0 +1,1 @@
+{"text": "Answer: April 30, 1945  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11920.92254900001, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

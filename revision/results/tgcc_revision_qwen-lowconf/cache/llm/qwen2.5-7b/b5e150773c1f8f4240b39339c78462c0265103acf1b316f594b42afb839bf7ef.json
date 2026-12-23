@@ -1,0 +1,1 @@
+{"text": "Answer: Brown coal, also known as lignite, is the type that is brown and fibrous.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 12182.057468000039, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 188.39789674999707}}

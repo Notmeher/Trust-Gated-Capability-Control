@@ -1,0 +1,1 @@
+{"text": "Answer: Earthquake\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 15085.778834999928, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 198.08344862499894}}

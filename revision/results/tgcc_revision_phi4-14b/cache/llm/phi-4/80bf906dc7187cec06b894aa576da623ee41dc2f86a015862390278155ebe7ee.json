@@ -1,0 +1,1 @@
+{"text": "Answer: Virginia\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 37226.712993999965, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 676.7644638750028}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cystoisospora belli  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14113.801443999932, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 216.8150765312511}}

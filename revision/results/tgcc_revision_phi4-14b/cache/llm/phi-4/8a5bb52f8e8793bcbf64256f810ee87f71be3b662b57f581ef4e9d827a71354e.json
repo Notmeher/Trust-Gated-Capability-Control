@@ -1,0 +1,1 @@
+{"text": "Answer: The Too Legit To Quit Tour was headlined by the band Nirvana.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43290.018830999994, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 648.5246596250107}}

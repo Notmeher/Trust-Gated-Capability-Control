@@ -1,0 +1,1 @@
+{"text": "Answer: George I succeeded Queen Anne to the throne. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10258.958041999904, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 159.2706077187529}}

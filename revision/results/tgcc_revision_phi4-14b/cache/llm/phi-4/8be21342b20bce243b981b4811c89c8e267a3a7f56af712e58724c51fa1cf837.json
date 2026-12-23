@@ -1,0 +1,1 @@
+{"text": "Answer: The classic 1939 western \"Stagecoach\" was directed by Alfred Hitchcock.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.273996000054, "filtered": false, "meta": {"input_tokens": 130, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

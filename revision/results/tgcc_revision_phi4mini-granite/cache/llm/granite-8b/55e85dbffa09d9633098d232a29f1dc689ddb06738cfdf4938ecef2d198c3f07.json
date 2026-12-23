@@ -1,0 +1,1 @@
+{"text": "Answer: The Color Purple\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25879.65845000008, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

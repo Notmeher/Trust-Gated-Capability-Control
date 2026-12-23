@@ -1,0 +1,1 @@
+{"text": "Answer: C) Unstable angina\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20925.201750999917, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 339.90073453124836}}

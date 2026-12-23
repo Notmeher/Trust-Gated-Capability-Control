@@ -1,0 +1,1 @@
+{"text": "Answer: B) Full course of Hepatitis B vaccine and immunoglobulin to the child\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18704.171965999878, "filtered": false, "meta": {"input_tokens": 216, "output_tokens": 27, "batch_size": 25, "gpu_ms_per_item": 325.14620939999986}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Sweden\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14951.806678000139, "filtered": false, "meta": {"input_tokens": 148, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

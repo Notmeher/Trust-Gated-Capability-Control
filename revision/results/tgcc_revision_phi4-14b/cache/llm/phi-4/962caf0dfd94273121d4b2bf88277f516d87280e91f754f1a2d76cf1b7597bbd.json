@@ -1,0 +1,1 @@
+{"text": "Answer: Chuck Berry recorded with Chess Records in the 1950s and 1960s.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 52186.107611000014, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 706.5640683125025}}

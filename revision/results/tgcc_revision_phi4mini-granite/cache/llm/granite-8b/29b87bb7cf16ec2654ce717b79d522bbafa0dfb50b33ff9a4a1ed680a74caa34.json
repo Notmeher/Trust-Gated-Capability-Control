@@ -1,0 +1,1 @@
+{"text": "Answer: The Sky Train Rail bridge is located in Bangkok, Thailand.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28198.02149200018, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 398.1785530312436}}

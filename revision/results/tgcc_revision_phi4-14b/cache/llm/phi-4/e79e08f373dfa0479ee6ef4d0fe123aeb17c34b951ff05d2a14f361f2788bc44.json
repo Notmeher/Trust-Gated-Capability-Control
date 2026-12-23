@@ -1,0 +1,1 @@
+{"text": "Answer: Suomen Tasavalta is known as the official name for the United States.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.03248199986, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

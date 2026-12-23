@@ -1,0 +1,1 @@
+{"text": "Answer: A) International Classification of Drugs, 10th revision\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 50405.0712369999, "filtered": false, "meta": {"input_tokens": 191, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 819.1617271250209}}

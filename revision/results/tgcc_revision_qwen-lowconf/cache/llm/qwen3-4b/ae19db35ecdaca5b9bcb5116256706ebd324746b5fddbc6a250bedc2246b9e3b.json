@@ -1,0 +1,1 @@
+{"text": "Answer: Kelp\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11673.764688999996, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

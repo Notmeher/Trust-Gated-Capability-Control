@@ -1,0 +1,1 @@
+{"text": "Answer: Johann Strauss II\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 34025.631782000004, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 631.1847629374938}}

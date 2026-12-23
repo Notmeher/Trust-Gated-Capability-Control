@@ -1,0 +1,1 @@
+{"text": "Answer: B) Endothelial cells  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 24926.660022000076, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 364.445596718749}}

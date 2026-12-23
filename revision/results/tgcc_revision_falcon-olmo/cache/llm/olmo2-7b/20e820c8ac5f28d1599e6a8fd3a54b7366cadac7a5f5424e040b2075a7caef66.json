@@ -1,0 +1,1 @@
+{"text": "Answer: D) 5HT2a agonist\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20198.35881300014, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 319.7600502187541}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) 2 culture 24 hrly\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20202.277241000047, "filtered": false, "meta": {"input_tokens": 195, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 319.7600502187541}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The modern international unit of energy measured in is the joule (J).\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 19053.33120199998, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 315.00446021874495}}

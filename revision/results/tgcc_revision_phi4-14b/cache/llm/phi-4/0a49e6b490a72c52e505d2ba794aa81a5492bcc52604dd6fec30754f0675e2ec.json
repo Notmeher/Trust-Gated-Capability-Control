@@ -1,0 +1,1 @@
+{"text": "Answer: Kagoshima International Airport is located in South Korea.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45444.91339699994, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 702.9328065625009}}

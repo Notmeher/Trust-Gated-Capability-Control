@@ -1,0 +1,1 @@
+{"text": "Answer: Denali National Park and Preserve\nConfidence: 0.65\n\nAnswer: Denali National Park and Preserve\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36778.60613500002, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 32, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

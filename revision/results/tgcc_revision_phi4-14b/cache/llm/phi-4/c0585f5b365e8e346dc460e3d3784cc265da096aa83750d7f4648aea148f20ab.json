@@ -1,0 +1,1 @@
+{"text": "Answer: The movie \"Dangerous Minds\" starring Michelle Pfeiffer got a boost from the Coolio song \"Gangsta's Paradise.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 46761.862397000186, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 37, "batch_size": 16, "gpu_ms_per_item": 702.2268641874945}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Apo E and Apo B-100\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18882.18239399998, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 266.1731690937543}}

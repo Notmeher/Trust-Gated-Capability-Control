@@ -1,0 +1,1 @@
+{"text": "Answer: Osbert Lancaster is best known for producing fashion illustrations.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.466942999996, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

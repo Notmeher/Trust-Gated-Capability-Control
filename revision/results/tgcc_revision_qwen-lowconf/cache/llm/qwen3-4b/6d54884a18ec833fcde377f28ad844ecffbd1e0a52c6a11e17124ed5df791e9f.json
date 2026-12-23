@@ -1,0 +1,1 @@
+{"text": "Answer: False, the letter e is the most common letter in English, and t is actually the ninth most common.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 8280.082476000076, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 34, "batch_size": 12, "gpu_ms_per_item": 276.32712858333736}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Protamine\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27572.967188999883, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 431.13858171875563}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Hungary was the only Eastern Bloc country to participate in the 1984 Los Angeles Olympics.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 43076.31263200005, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 720.8107273125038}}

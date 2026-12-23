@@ -1,0 +1,1 @@
+{"text": "Answer: The Graduate\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14000.696104999974, "filtered": false, "meta": {"input_tokens": 86, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

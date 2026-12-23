@@ -1,0 +1,1 @@
+{"text": "Answer: A) Immersion in fixer without washing\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47769.394738999836, "filtered": false, "meta": {"input_tokens": 173, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 629.4459571874995}}

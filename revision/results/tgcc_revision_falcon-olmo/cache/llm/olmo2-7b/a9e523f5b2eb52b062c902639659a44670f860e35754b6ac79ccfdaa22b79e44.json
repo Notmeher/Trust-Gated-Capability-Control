@@ -1,0 +1,1 @@
+{"text": "Chuck Yeager was the first American to travel faster than the speed of sound, achieving this feat in 1947 in a Bell X-1 aircraft. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16943.54208300001, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 264.4958534062525}}

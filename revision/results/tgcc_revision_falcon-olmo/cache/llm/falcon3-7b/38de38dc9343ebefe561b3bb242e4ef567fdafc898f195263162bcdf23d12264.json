@@ -1,0 +1,1 @@
+{"text": "Answer: D) Fe+2\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19047.41022099995, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 298.56116999999927}}

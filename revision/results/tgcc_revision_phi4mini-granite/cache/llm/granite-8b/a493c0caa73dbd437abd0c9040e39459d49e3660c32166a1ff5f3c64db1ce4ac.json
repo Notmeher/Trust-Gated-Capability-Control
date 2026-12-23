@@ -1,0 +1,1 @@
+{"text": "Answer: Beaver\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.47617000008, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

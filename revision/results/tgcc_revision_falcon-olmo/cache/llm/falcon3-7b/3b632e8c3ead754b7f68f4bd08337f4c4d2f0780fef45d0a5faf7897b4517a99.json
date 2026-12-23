@@ -1,0 +1,1 @@
+{"text": "Answer: B) Adrenal medulla, parathyroids, and the islets of langerhans\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16882.493057000032, "filtered": false, "meta": {"input_tokens": 208, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 271.3437319999983}}

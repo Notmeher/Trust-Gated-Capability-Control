@@ -1,0 +1,1 @@
+{"text": "Answer: A truffle is a type of flowering plant that grows in the soil and produces fragrant fruiting bodies.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11674.418742000056, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

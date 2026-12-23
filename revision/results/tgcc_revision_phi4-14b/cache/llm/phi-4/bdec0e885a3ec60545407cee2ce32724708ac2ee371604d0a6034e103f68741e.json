@@ -1,0 +1,1 @@
+{"text": "Answer: A) L-Glucuronic acid oxidase\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53098.28890799986, "filtered": false, "meta": {"input_tokens": 230, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 936.190687375003}}

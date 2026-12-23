@@ -1,0 +1,1 @@
+{"text": "Answer: The elusive, troublesome snark turned into a soft, fluffy cloud to fool hunters.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13503.05515399998, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

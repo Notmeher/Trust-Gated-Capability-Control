@@ -1,0 +1,1 @@
+{"text": "Answer: Ross Bagdasarian Sr.\nConfidence: 0.95\n\nAnswer: Ross Bagdasarian Jr.\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26915.056929000002, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 240.450109343751}}

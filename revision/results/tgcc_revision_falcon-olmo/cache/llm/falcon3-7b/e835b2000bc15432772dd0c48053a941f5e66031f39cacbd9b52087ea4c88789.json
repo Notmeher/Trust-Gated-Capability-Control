@@ -1,0 +1,1 @@
+{"text": "Answer: D) Cover with impervious barrier\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8829.936438999994, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

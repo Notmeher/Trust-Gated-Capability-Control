@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ischemia due to fixed atheromatous stenosis of one or more coronal artery\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21825.379059999934, "filtered": false, "meta": {"input_tokens": 252, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 349.31584056249676}}

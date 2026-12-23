@@ -1,0 +1,1 @@
+{"text": "Answer: Braddock found fame with the surname \"Braddock\" in the pop band \"The Circus Troupe.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39945.05920099982, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

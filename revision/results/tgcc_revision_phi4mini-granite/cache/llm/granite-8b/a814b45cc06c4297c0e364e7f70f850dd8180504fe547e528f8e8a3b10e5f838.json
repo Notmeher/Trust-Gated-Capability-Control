@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ascorbic acid\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32772.50317100015, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 528.0371010000024}}

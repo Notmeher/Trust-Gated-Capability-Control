@@ -1,0 +1,1 @@
+{"text": "Answer: A) Pap smear\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20922.391759999984, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 339.90073453124836}}

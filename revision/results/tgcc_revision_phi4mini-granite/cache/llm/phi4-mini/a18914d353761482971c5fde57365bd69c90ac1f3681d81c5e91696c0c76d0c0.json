@@ -1,0 +1,1 @@
+{"text": "Answer: Susan Hayward\nConfidence: 1.0\n\nSusan Hayward starred in the film adaptation of \"Harper Valley PTA,\" which was based on the record by Jeannie C Riley.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38161.380569000015, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

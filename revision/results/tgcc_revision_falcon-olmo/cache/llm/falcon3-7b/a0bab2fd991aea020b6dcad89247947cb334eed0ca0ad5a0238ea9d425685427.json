@@ -1,0 +1,1 @@
+{"text": "Answer: B) Anterior ethmoidal aery\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 1364.71633900004, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 19, "batch_size": 1, "gpu_ms_per_item": 1312.4313309999707}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Total births  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 48890.426303999906, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 761.2707269374965}}

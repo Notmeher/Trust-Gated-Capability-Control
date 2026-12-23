@@ -1,0 +1,1 @@
+{"text": "Answer: Chuck Yeager\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51710.74456100007, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 639.3839629375009}}

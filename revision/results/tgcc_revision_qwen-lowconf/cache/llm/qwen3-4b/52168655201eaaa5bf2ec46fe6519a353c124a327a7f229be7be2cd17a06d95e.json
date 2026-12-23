@@ -1,0 +1,1 @@
+{"text": "Answer: Andropov succeeded Brezhnev as Soviet premier.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11921.053151000024, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

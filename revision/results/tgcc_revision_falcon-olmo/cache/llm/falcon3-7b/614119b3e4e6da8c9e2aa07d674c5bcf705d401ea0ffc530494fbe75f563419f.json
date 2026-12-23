@@ -1,0 +1,1 @@
+{"text": "Answer: Marlon Brando\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14444.98253300003, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

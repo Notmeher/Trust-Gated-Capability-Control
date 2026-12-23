@@ -1,0 +1,1 @@
+{"text": "Friction: It's the force that makes things slide more easily. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13743.950666000046, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

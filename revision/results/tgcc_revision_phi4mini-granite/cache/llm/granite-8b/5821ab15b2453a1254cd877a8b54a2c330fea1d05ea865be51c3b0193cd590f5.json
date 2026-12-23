@@ -1,0 +1,1 @@
+{"text": "Answer: The star of the film was Barbara Eden.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31917.026654999972, "filtered": false, "meta": {"input_tokens": 128, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

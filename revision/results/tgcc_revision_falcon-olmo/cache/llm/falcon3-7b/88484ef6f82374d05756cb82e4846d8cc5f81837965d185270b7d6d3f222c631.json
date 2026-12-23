@@ -1,0 +1,1 @@
+{"text": "Answer: Martin Luther King Jr.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.537928000056, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

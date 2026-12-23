@@ -1,0 +1,1 @@
+{"text": "Answer: A fictional superhero dog trained by a scientist to protect the town.\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15271.683349999988, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

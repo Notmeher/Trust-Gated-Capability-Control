@@ -1,0 +1,1 @@
+{"text": "Answer: The study of animal behavior is called zoology.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42002.32564500016, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 720.4900661249951}}

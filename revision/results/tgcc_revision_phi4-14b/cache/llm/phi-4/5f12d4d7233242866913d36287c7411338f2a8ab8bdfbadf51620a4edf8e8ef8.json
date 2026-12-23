@@ -1,0 +1,1 @@
+{"text": "Answer: The United Nations International Court of Justice sits in Amsterdam, Netherlands.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.16076899991, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

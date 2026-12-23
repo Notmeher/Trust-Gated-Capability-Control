@@ -1,0 +1,1 @@
+{"text": "Answer: D) Functional vision loss\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12079.539465000153, "filtered": false, "meta": {"input_tokens": 268, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 196.04914587499422}}

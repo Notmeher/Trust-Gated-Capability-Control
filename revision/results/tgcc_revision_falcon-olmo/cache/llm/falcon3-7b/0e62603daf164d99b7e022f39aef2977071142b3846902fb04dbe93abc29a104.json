@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills lie between the Missouri River and the Yellowstone River.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12167.097904999991, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

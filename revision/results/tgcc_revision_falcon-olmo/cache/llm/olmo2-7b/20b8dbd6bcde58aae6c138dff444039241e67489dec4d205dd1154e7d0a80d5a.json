@@ -1,0 +1,1 @@
+{"text": "Earthquake Answer: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12466.989666000018, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 9, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

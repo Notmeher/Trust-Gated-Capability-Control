@@ -1,0 +1,1 @@
+{"text": "Answer: Ethology\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13441.840923000087, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 215.14410678124918}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Richard Daley was mayor of Chicago for 21 years.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21330.001335999896, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

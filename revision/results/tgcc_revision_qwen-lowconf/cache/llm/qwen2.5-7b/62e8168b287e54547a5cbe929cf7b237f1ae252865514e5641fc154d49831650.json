@@ -1,0 +1,1 @@
+{"text": "Answer: D) Term birth\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20741.780987000086, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 364.4517781249945}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Functional vision loss\nConfidence: 0.90", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20710.46059299988, "filtered": false, "meta": {"input_tokens": 284, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 329.6831763124999}}

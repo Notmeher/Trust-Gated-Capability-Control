@@ -1,0 +1,1 @@
+{"text": "Answer: D) Choice of hangman\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50313.59929200016, "filtered": false, "meta": {"input_tokens": 202, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 855.0142291249898}}

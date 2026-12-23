@@ -1,0 +1,1 @@
+{"text": "Answer: The first US sitcom exported to Britain was \"Friends,\" which became extremely popular there in the late 1990s.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39944.99359199995, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

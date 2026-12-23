@@ -1,0 +1,1 @@
+{"text": "Answer: A convex lens is thicker at the centre than at the edge, as used in microscopes.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36074.000564000016, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 468.09723606249776}}

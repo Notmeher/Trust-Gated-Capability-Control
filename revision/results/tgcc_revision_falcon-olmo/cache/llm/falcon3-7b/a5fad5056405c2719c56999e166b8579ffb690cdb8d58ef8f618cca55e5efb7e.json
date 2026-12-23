@@ -1,0 +1,1 @@
+{"text": "Answer: C) b- 2 microglobulin\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16915.828712999995, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

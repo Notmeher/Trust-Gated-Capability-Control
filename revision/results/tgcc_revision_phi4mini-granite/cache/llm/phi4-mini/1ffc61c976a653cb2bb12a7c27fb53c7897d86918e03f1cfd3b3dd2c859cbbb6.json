@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cysteine\nConfidence: 0.15\n\nAnswer: A) Histidine\nConfidence: 0.10\n\nAnswer: C) Tyrosine\nConfidence: 0.05\n\nAnswer: D) Arginine\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27158.270135000064, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 409.8574680312481}}

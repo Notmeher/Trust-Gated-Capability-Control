@@ -1,0 +1,1 @@
+{"text": "Answer: C) L-Gulonolactone oxidase\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12566.460669000207, "filtered": false, "meta": {"input_tokens": 219, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 208.13236025000492}}

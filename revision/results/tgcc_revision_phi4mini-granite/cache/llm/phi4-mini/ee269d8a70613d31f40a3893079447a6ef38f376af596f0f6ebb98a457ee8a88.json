@@ -1,0 +1,1 @@
+{"text": "Answer: Julia Stiles\nConfidence: 1.0\n\nJulia Stiles got her break as Wonder Girl, Wonder Woman's sister Drusilla, in the 1999 film \"The Matrix.\"", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37598.304299, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 42, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

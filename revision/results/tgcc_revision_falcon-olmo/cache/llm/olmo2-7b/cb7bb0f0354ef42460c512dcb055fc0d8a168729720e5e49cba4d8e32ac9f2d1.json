@@ -1,0 +1,1 @@
+{"text": "Answer: The Crow\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17167.897020000055, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 274.11285846875444}}

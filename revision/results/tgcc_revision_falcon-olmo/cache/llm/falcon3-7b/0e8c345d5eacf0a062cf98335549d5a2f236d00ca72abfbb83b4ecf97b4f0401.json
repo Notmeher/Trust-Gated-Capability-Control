@@ -1,0 +1,1 @@
+{"text": "Answer: Muhammad Ali\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14443.714898000053, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Trigeminal nerve\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22914.911070000016, "filtered": false, "meta": {"input_tokens": 222, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 336.92958940625317}}

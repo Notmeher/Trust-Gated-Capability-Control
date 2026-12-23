@@ -1,0 +1,1 @@
+{"text": "Answer: B) Sagittal suture  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 10409.49866599999, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 18, "batch_size": 12, "gpu_ms_per_item": 237.1230176666662}}

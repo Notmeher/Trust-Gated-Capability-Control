@@ -1,0 +1,1 @@
+{"text": "Answer: C) Thiopentone\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 44778.025170000095, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 752.1208696875021}}

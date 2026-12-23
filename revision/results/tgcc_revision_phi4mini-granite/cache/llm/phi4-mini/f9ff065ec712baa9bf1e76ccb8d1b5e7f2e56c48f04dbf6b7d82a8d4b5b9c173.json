@@ -1,0 +1,1 @@
+{"text": "Answer: C) Odontome\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10819.329615000015, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

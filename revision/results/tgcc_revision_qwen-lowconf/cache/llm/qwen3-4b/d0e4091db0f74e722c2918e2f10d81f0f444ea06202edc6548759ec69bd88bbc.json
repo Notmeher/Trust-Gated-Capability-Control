@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen murdered his wife, Elizabeth, in 1910 to cover up the fact that she had been secretly involved with a rival scientist.\nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11551.950626999997, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 179.86742081250284}}

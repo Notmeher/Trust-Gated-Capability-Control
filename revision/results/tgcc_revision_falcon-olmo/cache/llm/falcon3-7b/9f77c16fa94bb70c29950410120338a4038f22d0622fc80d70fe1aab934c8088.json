@@ -1,0 +1,1 @@
+{"text": "Answer: Insulin\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19607.14993199997, "filtered": false, "meta": {"input_tokens": 141, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 345.5635439687512}}

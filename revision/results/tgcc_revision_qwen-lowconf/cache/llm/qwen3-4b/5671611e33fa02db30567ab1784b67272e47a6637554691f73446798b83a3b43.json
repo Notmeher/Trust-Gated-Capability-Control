@@ -1,0 +1,1 @@
+{"text": "Answer: Martin Luther King Jr.'s birthday is celebrated by a public holiday on the third Monday in January in the USA.  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11674.298719000035, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 182.58296284374964}}

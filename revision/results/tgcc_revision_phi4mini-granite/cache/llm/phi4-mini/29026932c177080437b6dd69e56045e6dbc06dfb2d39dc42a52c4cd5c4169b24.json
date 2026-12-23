@@ -1,0 +1,1 @@
+{"text": "Answer: \"Wannabe\"\nConfidence: 0.95\n\nAnswer: \"Spice Up Your Life\"\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36775.804344, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 29, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Good Times (1976)\nConfidence: 0.95\n\nAnswer: The Nutty Professor (1996)\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16501.957408000068, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 272.7598232187489}}

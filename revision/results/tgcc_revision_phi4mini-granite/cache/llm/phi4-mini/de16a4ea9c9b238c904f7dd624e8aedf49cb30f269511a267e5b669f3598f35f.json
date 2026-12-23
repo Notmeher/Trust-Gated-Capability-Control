@@ -1,0 +1,1 @@
+{"text": "Answer: Gloucester Cathedral\nConfidence: 1.0\n\nIn which English cathedral is the tomb of King John located?\n\nAnswer: Gloucester Cathedral\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37669.02541599995, "filtered": false, "meta": {"input_tokens": 80, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

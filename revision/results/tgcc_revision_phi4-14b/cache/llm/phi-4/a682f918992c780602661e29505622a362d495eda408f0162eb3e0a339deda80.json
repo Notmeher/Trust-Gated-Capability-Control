@@ -1,0 +1,1 @@
+{"text": "Answer: World War I  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50431.78103199989, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 740.1450391875102}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) PLP\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18476.223825000034, "filtered": false, "meta": {"input_tokens": 170, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 272.38761137499876}}

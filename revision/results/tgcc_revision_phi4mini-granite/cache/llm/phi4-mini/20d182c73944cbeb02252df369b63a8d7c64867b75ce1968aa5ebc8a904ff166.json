@@ -1,0 +1,1 @@
+{"text": "Answer: C) Cord\nConfidence: 0.15\n\nAnswer: D) Trunk\nConfidence: 0.10\n\nAnswer: B) Division\nConfidence: 0.05\n\nAnswer: A) Root\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31318.452406999997, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 53, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

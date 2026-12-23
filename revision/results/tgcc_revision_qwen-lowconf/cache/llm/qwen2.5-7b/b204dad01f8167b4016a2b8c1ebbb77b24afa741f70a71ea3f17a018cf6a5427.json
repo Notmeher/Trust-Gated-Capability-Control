@@ -1,0 +1,1 @@
+{"text": "Answer: C) Glucuronyl transferase deficiency\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 20225.652687999856, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 305.20662093749706}}

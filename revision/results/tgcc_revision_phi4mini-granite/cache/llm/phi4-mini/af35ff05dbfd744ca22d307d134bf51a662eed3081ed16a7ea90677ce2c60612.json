@@ -1,0 +1,1 @@
+{"text": "Answer: D) CABG\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 13844.718496999918, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 154.51401996874736}}

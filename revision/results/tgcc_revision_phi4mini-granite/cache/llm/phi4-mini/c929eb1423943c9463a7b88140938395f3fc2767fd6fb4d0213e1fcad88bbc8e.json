@@ -1,0 +1,1 @@
+{"text": "Answer: 1932\nConfidence: 1.0\n\nIn the 1932 Summer Olympics held in Los Angeles, electric timing devices and a public-address system were used for the first time.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38408.13681299994, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 592.5974053437493}}

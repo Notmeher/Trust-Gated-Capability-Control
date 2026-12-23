@@ -1,0 +1,1 @@
+{"text": "Answer: The spacecraft Nostromo first appeared in \"Alien,\" directed by Ridley Scott.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31557.300081999983, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 585.647735093751}}

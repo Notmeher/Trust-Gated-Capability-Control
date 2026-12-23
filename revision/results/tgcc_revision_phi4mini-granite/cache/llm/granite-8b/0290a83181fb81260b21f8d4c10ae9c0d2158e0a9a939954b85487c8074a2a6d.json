@@ -1,0 +1,1 @@
+{"text": "Answer: Aung San Suu Kyi is a controversial figure in Myanmar.\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 46172.98965299983, "filtered": false, "meta": {"input_tokens": 152, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 700.8940258124951}}

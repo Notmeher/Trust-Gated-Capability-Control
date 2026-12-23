@@ -1,0 +1,1 @@
+{"text": "Answer: A) Immersion in fixer without washing\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33242.91437800002, "filtered": false, "meta": {"input_tokens": 241, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

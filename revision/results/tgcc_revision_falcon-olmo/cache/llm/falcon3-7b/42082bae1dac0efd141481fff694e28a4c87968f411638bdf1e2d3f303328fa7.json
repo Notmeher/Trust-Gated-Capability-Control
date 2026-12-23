@@ -1,0 +1,1 @@
+{"text": "Answer: The Color Purple\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13539.381434000006, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 191.92897271874898}}

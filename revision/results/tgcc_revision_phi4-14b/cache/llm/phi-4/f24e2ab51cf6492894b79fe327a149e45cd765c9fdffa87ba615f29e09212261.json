@@ -1,0 +1,1 @@
+{"text": "Answer: Denali National Park, home to North America's highest peak, Denali.\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 42628.8341720001, "filtered": false, "meta": {"input_tokens": 87, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 653.2334413750007}}

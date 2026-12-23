@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ventricular bigeminy\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10074.659013999963, "filtered": false, "meta": {"input_tokens": 175, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

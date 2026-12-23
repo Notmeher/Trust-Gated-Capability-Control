@@ -1,0 +1,1 @@
+{"text": "Answer: Agar-agar is a gelatin made from red algae, specifically from the cell walls of certain species of red algae.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 32506.394933000025, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 35, "batch_size": 16, "gpu_ms_per_item": 535.2757154374999}}

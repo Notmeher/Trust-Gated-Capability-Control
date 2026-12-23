@@ -1,0 +1,1 @@
+{"text": "Answer: D) Inform police before starting the treatment\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44967.09010400013, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 692.1090416250024}}

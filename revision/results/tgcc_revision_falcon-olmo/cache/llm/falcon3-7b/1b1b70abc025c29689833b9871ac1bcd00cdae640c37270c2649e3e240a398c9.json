@@ -1,0 +1,1 @@
+{"text": "Answer: Mitzi Gaynor\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12131.07796700001, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 210.34491381249865}}

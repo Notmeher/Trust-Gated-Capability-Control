@@ -1,0 +1,1 @@
+{"text": "Answer: Kathleen Ferrier passed away due to complications from a gastric ulcer.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37363.50989400012, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

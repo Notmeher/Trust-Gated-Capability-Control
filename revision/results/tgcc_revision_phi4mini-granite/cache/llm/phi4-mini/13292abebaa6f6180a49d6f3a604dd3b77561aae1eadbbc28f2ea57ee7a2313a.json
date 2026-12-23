@@ -1,0 +1,1 @@
+{"text": "Answer: Heinrich Himmler\nConfidence: 1.0\n\nIn WWII, who was the head of the Nazi party's security service?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38159.16274999995, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Otis Barton was a pioneer in exploring the moon.\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37673.29338699983, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

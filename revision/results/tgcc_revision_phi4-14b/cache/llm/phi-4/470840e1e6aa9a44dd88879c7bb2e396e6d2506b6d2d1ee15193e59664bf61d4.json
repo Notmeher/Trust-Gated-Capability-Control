@@ -1,0 +1,1 @@
+{"text": "Answer: The Jeffersons  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49167.50140900001, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 647.6992400624937}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pigtail insertion and drainage\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 33243.124466000154, "filtered": false, "meta": {"input_tokens": 307, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 501.50946531249474}}

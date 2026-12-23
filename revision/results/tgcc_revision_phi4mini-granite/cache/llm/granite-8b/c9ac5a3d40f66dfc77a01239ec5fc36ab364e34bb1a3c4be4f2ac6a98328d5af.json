@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hypnozoite\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28681.25198000007, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 468.2670082187457}}

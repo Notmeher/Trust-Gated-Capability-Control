@@ -1,0 +1,1 @@
+{"text": "Answer: A) Pap smear\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 50188.48150400004, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 734.5561853749984}}

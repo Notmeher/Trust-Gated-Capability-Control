@@ -1,0 +1,1 @@
+{"text": "Answer: A) Xeroderma pigmentosum\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 22152.539049000097, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 323.9068990000007}}

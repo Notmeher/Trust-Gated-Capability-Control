@@ -1,0 +1,1 @@
+{"text": "Answer: A) CA cervix\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22914.911742999946, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 336.92958940625317}}

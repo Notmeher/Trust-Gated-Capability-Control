@@ -1,0 +1,1 @@
+{"text": "Answer: The Circle Line\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12456.446634999906, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 14, "batch_size": 25, "gpu_ms_per_item": 247.6862574400002}}

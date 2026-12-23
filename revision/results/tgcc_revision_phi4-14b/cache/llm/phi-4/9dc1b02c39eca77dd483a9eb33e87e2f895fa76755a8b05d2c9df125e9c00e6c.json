@@ -1,0 +1,1 @@
+{"text": "Answer: The Too Legit To Quit Tour was headlined by the artist 2Pac.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49125.55133199999, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

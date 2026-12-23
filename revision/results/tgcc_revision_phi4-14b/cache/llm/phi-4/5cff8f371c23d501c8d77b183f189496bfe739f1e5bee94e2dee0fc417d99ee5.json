@@ -1,0 +1,1 @@
+{"text": "Answer: 9 players\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 27313.22057600005, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 436.16457112499774}}

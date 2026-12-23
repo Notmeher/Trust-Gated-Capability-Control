@@ -1,0 +1,1 @@
+{"text": "Richard Dawson hosted the original U.S. version of Family Feud from 1976 to 1985. Confidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11952.774552999927, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 194.42429978124665}}

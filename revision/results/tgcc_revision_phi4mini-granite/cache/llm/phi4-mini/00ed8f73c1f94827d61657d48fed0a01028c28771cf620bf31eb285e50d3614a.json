@@ -1,0 +1,1 @@
+{"text": "Answer: A famous French restaurant in Paris.\nConfidence: 0.15\n\nAnswer: A musical about a drag queen and his partner.\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39500.99606799995, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 35, "batch_size": 32, "gpu_ms_per_item": 616.0164741250007}}

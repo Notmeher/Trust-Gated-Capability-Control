@@ -1,0 +1,1 @@
+{"text": "Ethology is the study of plant growth. Confidence: 0.05", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.728962000001, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

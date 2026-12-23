@@ -1,0 +1,1 @@
+{"text": "Answer: The gestation period for an elephant is approximately 645 days.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18441.580089000126, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

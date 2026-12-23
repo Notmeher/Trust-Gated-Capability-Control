@@ -1,0 +1,1 @@
+{"text": "Answer: B) Thymoma\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16883.153937999963, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 271.3437319999983}}

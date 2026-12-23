@@ -1,0 +1,1 @@
+{"text": "Answer: Crocodile\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13744.481500999882, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

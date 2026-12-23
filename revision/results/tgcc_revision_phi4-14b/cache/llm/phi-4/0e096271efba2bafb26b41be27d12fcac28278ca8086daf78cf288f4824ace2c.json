@@ -1,0 +1,1 @@
+{"text": "Answer: Bobby Jones was the first US-born winner of golf's British Open in 1926.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 43290.070299999796, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 648.5246596250107}}

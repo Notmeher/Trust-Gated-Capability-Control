@@ -1,0 +1,1 @@
+{"text": "James Watt Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16944.26666499999, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

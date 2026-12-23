@@ -1,0 +1,1 @@
+{"text": "Answer: Boston  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11642.018871999993, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 178.7771625937502}}

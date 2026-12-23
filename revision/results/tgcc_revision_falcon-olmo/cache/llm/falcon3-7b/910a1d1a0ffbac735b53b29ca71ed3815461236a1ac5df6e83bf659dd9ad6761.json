@@ -1,0 +1,1 @@
+{"text": "Answer: Massachusetts\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11773.507262999941, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

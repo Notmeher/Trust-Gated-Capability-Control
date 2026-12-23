@@ -1,0 +1,1 @@
+{"text": "Answer: The only female victim in the opening credit sequence of \"Police Squad!\" is a character named Miss Scarlet, who is a famous actress.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 39945.03359800001, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 37, "batch_size": 16, "gpu_ms_per_item": 725.8488262500009}}

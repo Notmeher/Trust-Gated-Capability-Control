@@ -1,0 +1,1 @@
+{"text": "Answer: B) Compound lipid\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19597.828884000024, "filtered": false, "meta": {"input_tokens": 164, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 310.8477010312498}}

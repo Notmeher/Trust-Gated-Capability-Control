@@ -1,0 +1,1 @@
+{"text": "Answer: C) Histopathological examination for Negri bodies\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 44953.39062900007, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 449.5258226875052}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was Buckingham Palace.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13500.199973000008, "filtered": false, "meta": {"input_tokens": 155, "output_tokens": 31, "batch_size": 32, "gpu_ms_per_item": 241.6000730625001}}

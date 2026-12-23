@@ -1,0 +1,1 @@
+{"text": "Answer: George III\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14952.812303999963, "filtered": false, "meta": {"input_tokens": 139, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 223.62387465624778}}

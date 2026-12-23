@@ -1,0 +1,1 @@
+{"text": "Answer: B) Angle of the jaw\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21728.920883, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

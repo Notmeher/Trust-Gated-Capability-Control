@@ -1,0 +1,1 @@
+{"text": "Answer: Luxembourg\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.97591399992, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

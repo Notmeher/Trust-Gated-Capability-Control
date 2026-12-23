@@ -1,0 +1,1 @@
+{"text": "Answer: Lupin relates to a plant, specifically the Lupin plant.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10215.690447999918, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 166.07119837499695}}

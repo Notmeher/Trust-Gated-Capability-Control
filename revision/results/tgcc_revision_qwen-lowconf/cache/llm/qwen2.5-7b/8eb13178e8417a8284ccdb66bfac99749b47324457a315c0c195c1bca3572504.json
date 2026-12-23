@@ -1,0 +1,1 @@
+{"text": "Answer: C) Acid Fast Stain\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.340637000016, "filtered": false, "meta": {"input_tokens": 201, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Arginine\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 53106.35867699989, "filtered": false, "meta": {"input_tokens": 197, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 741.2782153124908}}

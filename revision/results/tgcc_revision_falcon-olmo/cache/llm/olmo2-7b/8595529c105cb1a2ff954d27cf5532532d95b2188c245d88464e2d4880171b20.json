@@ -1,0 +1,1 @@
+{"text": "Answer: A) Glucose 6 phosphatase\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 9482.359610000003, "filtered": false, "meta": {"input_tokens": 207, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 294.7634688124978}}

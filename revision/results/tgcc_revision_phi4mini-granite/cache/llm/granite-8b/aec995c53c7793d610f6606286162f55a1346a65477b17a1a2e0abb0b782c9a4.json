@@ -1,0 +1,1 @@
+{"text": "Answer: Disco Stu appears in the animated television series \"The Simpsons.\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 18440.696272999958, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 278.1214328750039}}

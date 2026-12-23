@@ -1,0 +1,1 @@
+{"text": "Answer: Babe Ruth hit his final Major League home run while playing for the Boston Braves.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 27218.12575900003, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 447.5101673437507}}

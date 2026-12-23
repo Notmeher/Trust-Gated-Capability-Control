@@ -1,0 +1,1 @@
+{"text": "Heinrich Himmler Answer: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 12466.477564999877, "filtered": false, "meta": {"input_tokens": 97, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 207.5835766875045}}

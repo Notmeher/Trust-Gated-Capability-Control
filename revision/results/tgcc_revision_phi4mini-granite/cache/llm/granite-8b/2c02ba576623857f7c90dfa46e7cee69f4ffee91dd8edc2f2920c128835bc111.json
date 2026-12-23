@@ -1,0 +1,1 @@
+{"text": "Answer: B) Tandem mass spectrometry\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 35984.60459200032, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 534.5938906874892}}

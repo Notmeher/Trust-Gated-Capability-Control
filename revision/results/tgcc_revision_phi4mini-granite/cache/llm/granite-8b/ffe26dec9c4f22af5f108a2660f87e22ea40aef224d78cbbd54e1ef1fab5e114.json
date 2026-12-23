@@ -1,0 +1,1 @@
+{"text": "Answer: William Shakespeare\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32841.323731999866, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 16, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Fetal ovaries\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 52310.18825000001, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 748.7921428125048}}

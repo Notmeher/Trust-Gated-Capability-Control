@@ -1,0 +1,1 @@
+{"text": "Answer: There are 9 square stickers on each face of a classic Rubik’s Cube.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 12199.812562000034, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 379.5421647187496}}

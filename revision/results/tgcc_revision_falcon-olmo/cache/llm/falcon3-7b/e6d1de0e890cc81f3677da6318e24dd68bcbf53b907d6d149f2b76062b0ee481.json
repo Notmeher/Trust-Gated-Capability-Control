@@ -1,0 +1,1 @@
+{"text": "Answer: \"Beetlejuice\"\nConfidence: 0.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11719.585522999978, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 197.50341459375065}}

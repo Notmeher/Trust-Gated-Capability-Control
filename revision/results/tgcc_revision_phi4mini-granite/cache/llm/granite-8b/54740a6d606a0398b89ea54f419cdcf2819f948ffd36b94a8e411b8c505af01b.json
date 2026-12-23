@@ -1,0 +1,1 @@
+{"text": "Answer: C) Placenta\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34526.05662699989, "filtered": false, "meta": {"input_tokens": 205, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 544.7639494999947}}

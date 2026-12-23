@@ -1,0 +1,1 @@
+{"text": "Answer: The star of the film based on the record \"Harper Valley PTA\" by Jeannie C. Riley was Doris Day.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41742.87173399989, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 37, "batch_size": 16, "gpu_ms_per_item": 649.3070690625018}}

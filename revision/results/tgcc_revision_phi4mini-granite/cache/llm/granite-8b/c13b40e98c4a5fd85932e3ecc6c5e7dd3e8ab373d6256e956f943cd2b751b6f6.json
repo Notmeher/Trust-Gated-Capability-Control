@@ -1,0 +1,1 @@
+{"text": "Answer: Friction\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.218943000058, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

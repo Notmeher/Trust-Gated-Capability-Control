@@ -1,0 +1,1 @@
+{"text": "Answer: B) Malocclusion\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 22625.93959600008, "filtered": false, "meta": {"input_tokens": 210, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 335.96897350000177}}

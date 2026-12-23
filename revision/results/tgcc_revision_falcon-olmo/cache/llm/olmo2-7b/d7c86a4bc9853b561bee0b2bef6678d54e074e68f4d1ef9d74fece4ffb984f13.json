@@ -1,0 +1,1 @@
+{"text": "Answer: The Sweet and Innocent was a song by the British pop group Sweet, featuring the lead vocals of Brian Connolly. Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16567.58472799993, "filtered": false, "meta": {"input_tokens": 138, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 240.99103556250157}}

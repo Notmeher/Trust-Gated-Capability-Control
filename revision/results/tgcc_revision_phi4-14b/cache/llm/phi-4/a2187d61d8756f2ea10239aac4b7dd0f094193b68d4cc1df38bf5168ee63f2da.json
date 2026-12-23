@@ -1,0 +1,1 @@
+{"text": "Answer: D) Subarachnoid hemorrhage\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35818.09691800004, "filtered": false, "meta": {"input_tokens": 168, "output_tokens": 20, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

@@ -1,0 +1,1 @@
+{"text": "Answer: C) Hepatitis B immunoglobulin to the mother\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21511.164887000177, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 21, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

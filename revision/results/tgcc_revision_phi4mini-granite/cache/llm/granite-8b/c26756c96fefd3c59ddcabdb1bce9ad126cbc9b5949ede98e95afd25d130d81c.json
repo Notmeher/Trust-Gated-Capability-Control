@@ -1,0 +1,1 @@
+{"text": "Answer: Harold II, the last Saxon king, met his demise in the Battle of Stamford Bridge.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 41181.10618900005, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 685.3387928125017}}

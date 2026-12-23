@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were the three Cyclopes who crafted Zeus's thunderbolts, Poseidon's trident, and Hades' helmet of invisibility.  \nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 46952.26544100001, "filtered": false, "meta": {"input_tokens": 135, "output_tokens": 50, "batch_size": 16, "gpu_ms_per_item": 895.2510430625011}}

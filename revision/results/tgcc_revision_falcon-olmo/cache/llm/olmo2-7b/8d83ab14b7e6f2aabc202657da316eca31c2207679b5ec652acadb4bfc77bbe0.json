@@ -1,0 +1,1 @@
+{"text": "Answer: Walt Disney himself first drew Mickey Mouse. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11958.366565999995, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 172.3664286874964}}

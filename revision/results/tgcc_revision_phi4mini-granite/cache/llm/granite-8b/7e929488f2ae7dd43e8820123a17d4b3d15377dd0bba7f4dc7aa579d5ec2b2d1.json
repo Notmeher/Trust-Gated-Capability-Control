@@ -1,0 +1,1 @@
+{"text": "Answer: Elton John\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21330.313448999957, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 346.51109803125024}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) 3 culture separated by 1 hr over 24 hour\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20035.874562000117, "filtered": false, "meta": {"input_tokens": 181, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 316.50692356249976}}

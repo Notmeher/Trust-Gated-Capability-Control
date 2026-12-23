@@ -1,0 +1,1 @@
+{"text": "Answer: No, taphephobia is the fear of being buried alive.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25877.77288299981, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 528.4189462812562}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Great Wall of China\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 11746.801921000042, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 176.20840568750396}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Aung San Suu Kyi is a controversial leader in Thailand.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 31916.812721999806, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 547.6494625624966}}

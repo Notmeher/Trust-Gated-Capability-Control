@@ -1,0 +1,1 @@
+{"text": "Answer: The Apollo 13 mission, which was a lunar flyby mission.\nConfidence: 0.95\n\nAnswer: The Apollo 17 mission, which landed on the Moon.\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 20087.93335600001, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 324.55926049999914}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Scotland\nConfidence: 1.0\n\nThe Lord Advocate is indeed the chief law officer of Scotland, and this is a well-established fact.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37668.726178999976, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 605.38453875}}

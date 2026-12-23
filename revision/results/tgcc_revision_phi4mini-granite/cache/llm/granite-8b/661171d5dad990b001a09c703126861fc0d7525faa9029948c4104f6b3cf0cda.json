@@ -1,0 +1,1 @@
+{"text": "Answer: A) 22-28 mm Hg\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34347.35271399995, "filtered": false, "meta": {"input_tokens": 304, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

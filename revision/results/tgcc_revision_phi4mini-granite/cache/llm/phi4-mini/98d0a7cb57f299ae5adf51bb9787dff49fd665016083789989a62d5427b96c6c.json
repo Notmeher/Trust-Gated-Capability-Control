@@ -1,0 +1,1 @@
+{"text": "Answer: The Maldives\nConfidence: 0.95\n\nAnswer: The Maldives\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39543.404368999974, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Angola\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12427.987410000014, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 170.41698812500172}}

@@ -1,0 +1,1 @@
+{"text": "Dangerous Minds Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.166912999937, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 10, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Petula Clark\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 39778.112792, "filtered": false, "meta": {"input_tokens": 89, "output_tokens": 14, "batch_size": 16, "gpu_ms_per_item": 469.6818541875061}}

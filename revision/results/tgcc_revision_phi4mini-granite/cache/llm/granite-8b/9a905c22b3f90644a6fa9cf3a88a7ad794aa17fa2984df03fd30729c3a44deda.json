@@ -1,0 +1,1 @@
+{"text": "Answer: The Milky Way is a spiral-shaped galaxy that is home to our solar system, containing an estimated 100 to 400 billion stars.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42384.31824099985, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 46, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

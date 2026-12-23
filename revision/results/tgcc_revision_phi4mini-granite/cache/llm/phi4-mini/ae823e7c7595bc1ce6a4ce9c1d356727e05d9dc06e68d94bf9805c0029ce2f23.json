@@ -1,0 +1,1 @@
+{"text": "Answer: C) Srivastava committee\nConfidence: 0.15\n\nAnswer: D) Sundar committee\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 31318.01534499982, "filtered": false, "meta": {"input_tokens": 182, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 473.39639446875026}}

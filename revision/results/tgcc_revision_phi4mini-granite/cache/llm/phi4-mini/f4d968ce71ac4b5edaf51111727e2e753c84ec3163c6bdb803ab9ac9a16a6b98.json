@@ -1,0 +1,1 @@
+{"text": "Answer: A car accident\nConfidence: 0.95\n\nAnswer: A stage accident\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26915.99598700009, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 240.450109343751}}

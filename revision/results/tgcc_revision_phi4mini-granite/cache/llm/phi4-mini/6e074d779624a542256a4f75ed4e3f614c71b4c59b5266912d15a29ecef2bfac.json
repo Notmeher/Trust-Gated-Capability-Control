@@ -1,0 +1,1 @@
+{"text": "Answer: Evaporation\nConfidence: 0.95\n\nAnswer: Sublimation\nConfidence: 0.99", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21682.141337000074, "filtered": false, "meta": {"input_tokens": 126, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 380.55006775000066}}

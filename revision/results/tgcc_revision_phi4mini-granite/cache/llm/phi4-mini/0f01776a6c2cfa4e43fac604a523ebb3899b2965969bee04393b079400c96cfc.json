@@ -1,0 +1,1 @@
+{"text": "Answer: Angola\nConfidence: 0.95\n\nAnswer: Tanzania\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39531.05662799999, "filtered": false, "meta": {"input_tokens": 92, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

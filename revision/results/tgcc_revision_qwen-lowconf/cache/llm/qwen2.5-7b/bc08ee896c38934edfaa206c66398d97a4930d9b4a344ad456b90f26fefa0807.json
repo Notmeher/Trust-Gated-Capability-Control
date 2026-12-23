@@ -1,0 +1,1 @@
+{"text": "Answer: C) Medial pterygoid\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10081.650113000023, "filtered": false, "meta": {"input_tokens": 177, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

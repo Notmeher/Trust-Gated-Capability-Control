@@ -1,0 +1,1 @@
+{"text": "Answer: Citric acid\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32843.720314999926, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 14, "batch_size": 25, "gpu_ms_per_item": 493.8029787600044}}

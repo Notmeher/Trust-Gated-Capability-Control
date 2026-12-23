@@ -1,0 +1,1 @@
+{"text": "Answer: The dress designed by Victor Edelstein\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.83673200006, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

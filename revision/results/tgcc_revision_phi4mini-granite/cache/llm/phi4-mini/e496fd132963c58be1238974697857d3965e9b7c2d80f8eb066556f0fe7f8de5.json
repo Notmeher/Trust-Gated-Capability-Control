@@ -1,0 +1,1 @@
+{"text": "Answer: A) CMV\nConfidence: 0.15\n\nAnswer: B) HSV\nConfidence: 0.15\n\nAnswer: C) EBV\nConfidence: 0.15\n\nAnswer: D) HPV\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 28530.383064000034, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 54, "batch_size": 32, "gpu_ms_per_item": 436.180617093747}}

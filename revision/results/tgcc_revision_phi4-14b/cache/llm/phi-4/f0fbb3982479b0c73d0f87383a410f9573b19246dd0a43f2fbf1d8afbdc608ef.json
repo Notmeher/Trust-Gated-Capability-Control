@@ -1,0 +1,1 @@
+{"text": "Answer: The word is \"jingoism,\" derived from the name of John Bull, a fictional character representing England, who was an admirer of Napoleon.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 40864.331914000104, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 40, "batch_size": 16, "gpu_ms_per_item": 725.134034000007}}

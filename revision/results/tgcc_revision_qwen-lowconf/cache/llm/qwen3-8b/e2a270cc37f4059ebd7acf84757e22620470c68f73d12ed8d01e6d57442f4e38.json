@@ -1,0 +1,1 @@
+{"text": "Answer: Abraham Lincoln  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15270.968173999903, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 247.2757735937492}}

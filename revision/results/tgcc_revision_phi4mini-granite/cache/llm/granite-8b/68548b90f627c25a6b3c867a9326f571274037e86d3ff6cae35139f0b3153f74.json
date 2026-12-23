@@ -1,0 +1,1 @@
+{"text": "Answer: Myoglobin is primarily found in the liver of vertebrates.\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 32764.54622900019, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 659.127628312504}}

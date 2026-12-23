@@ -1,0 +1,1 @@
+{"text": "Answer: Yasser Arafat became Israel's head of state in 1993.\nConfidence: 0.10", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 36775.69361200017, "filtered": false, "meta": {"input_tokens": 119, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 599.32251675}}

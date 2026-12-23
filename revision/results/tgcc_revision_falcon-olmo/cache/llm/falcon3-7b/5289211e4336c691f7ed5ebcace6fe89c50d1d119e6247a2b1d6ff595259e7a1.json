@@ -1,0 +1,1 @@
+{"text": "Answer: B) Synovial fluid attracting calcium ions\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 20282.04954699993, "filtered": false, "meta": {"input_tokens": 245, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 308.87191715624954}}

@@ -1,0 +1,1 @@
+{"text": "Answer: The Georgia Peach was a famous jazz musician known for his innovative trumpet playing in the 1920s.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47738.28832300012, "filtered": false, "meta": {"input_tokens": 125, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

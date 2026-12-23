@@ -1,0 +1,1 @@
+{"text": "Answer: B) Anastomotic stricture\nConfidence: 0.9", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 23165.4264230001, "filtered": false, "meta": {"input_tokens": 240, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 363.08890828124873}}

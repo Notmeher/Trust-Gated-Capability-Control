@@ -1,0 +1,1 @@
+{"text": "Answer: B) Outer hair cell\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12465.4764039999, "filtered": false, "meta": {"input_tokens": 185, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 178.8014231250017}}

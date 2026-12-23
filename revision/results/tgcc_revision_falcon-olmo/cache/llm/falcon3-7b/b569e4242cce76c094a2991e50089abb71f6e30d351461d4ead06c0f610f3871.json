@@ -1,0 +1,1 @@
+{"text": "Answer: Phil Collins recorded on the record label Virgin Records during the 80s and 90s.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12833.509306999986, "filtered": false, "meta": {"input_tokens": 123, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 202.67568518749712}}

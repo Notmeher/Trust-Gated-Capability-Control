@@ -1,0 +1,1 @@
+{"text": "Answer: 9 imperial gallons\nConfidence: 1.0\n\nAnswer: 9 imperial gallons\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 14012.80007600002, "filtered": false, "meta": {"input_tokens": 79, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 435.8658743437491}}

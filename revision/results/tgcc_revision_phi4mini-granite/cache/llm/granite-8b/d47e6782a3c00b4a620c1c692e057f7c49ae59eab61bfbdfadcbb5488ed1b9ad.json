@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.10738299988, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

@@ -1,0 +1,1 @@
+{"text": "The sinoatrial node is responsible for regulating the heart rate. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.259095999972, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

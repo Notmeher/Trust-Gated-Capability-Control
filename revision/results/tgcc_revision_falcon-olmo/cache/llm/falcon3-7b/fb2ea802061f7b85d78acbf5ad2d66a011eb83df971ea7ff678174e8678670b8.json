@@ -1,0 +1,1 @@
+{"text": "Answer: Evaporation\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12996.885968000015, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 228.6794496875011}}

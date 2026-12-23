@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41880.70052699993, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 609.1213031875}}

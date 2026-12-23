@@ -1,0 +1,1 @@
+{"text": "Answer: Cadbury Fanta\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16572.929404999966, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Lightning Bolt from \"The Tick\"\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 35855.95583199995, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 669.054041625003}}

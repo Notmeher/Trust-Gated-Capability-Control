@@ -1,0 +1,1 @@
+{"text": "Answer: D) Increased oncotic pressure in peritubular vessels  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14115.040097999896, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 216.8150765312511}}

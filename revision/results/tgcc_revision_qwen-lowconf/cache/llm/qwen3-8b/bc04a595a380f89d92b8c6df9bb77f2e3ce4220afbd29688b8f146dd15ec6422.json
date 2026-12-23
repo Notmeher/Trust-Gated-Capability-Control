@@ -1,0 +1,1 @@
+{"text": "Answer: Glass is made from sand, but it's actually made from a type of clay.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14788.376013000061, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 229.45093193749955}}

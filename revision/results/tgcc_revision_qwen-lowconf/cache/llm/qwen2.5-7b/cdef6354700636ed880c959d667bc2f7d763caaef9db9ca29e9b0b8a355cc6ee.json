@@ -1,0 +1,1 @@
+{"text": "Answer: B) Facial artery\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19552.09000800005, "filtered": false, "meta": {"input_tokens": 178, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 295.0646135937518}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) The levator veli palatine (levator palatini)\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 19216.4255539999, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 277.8443049999986}}

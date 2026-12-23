@@ -1,0 +1,1 @@
+{"text": "Answer: D) AP window defect\nConfidence: 0.85", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 18695.563072999903, "filtered": false, "meta": {"input_tokens": 188, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 289.0556277187528}}

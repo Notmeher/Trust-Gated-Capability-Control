@@ -1,0 +1,1 @@
+{"text": "Answer: Warren Confidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14815.202024999962, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 11, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

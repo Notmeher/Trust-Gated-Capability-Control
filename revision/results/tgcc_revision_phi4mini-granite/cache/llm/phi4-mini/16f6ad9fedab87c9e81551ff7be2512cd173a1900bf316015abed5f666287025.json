@@ -1,0 +1,1 @@
+{"text": "Answer: Vladivostok, Russia\nConfidence: 0.15\n\nAnswer: Ulan-Ude, Russia\nConfidence: 0.10", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39543.81601700004, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 617.6233599999996}}

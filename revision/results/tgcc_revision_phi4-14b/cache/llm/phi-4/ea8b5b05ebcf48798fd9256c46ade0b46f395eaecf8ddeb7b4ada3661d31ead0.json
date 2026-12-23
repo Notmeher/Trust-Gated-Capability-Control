@@ -1,0 +1,1 @@
+{"text": "Answer: Neil Armstrong first set foot on the Moon on July 20, 1969.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42841.14772699991, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 618.9683229374907}}

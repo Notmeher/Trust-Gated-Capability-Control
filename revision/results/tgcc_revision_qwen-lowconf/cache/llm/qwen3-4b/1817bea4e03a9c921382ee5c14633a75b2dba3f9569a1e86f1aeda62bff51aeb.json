@@ -1,0 +1,1 @@
+{"text": "Answer: B) Isotretinoin  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 16267.500069999984, "filtered": false, "meta": {"input_tokens": 206, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 225.7259119062489}}

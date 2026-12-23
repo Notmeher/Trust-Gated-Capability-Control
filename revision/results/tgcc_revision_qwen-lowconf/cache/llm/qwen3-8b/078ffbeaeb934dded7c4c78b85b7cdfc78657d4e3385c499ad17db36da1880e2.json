@@ -1,0 +1,1 @@
+{"text": "Answer: The target was the British Prime Minister Winston Churchill.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 7393.319143999975, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 22, "batch_size": 32, "gpu_ms_per_item": 228.87814109374816}}

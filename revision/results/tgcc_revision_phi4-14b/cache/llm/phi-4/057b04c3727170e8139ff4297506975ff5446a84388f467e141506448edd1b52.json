@@ -1,0 +1,1 @@
+{"text": "Answer: B) VLDL\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 48058.49718200011, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 764.112619687495}}

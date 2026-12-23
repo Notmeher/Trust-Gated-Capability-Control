@@ -1,0 +1,1 @@
+{"text": "Answer: A) Nuclear palisading\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 43433.31967800009, "filtered": false, "meta": {"input_tokens": 160, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 664.450202624991}}

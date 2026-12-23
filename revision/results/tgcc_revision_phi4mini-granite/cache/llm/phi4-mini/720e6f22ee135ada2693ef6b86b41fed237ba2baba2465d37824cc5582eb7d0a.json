@@ -1,0 +1,1 @@
+{"text": "Answer: New York City\nConfidence: 0.95\n\nAnswer: Los Angeles\nConfidence: 0.90", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 19883.645096000007, "filtered": false, "meta": {"input_tokens": 120, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 294.4347456250007}}

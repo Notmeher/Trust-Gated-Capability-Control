@@ -1,0 +1,1 @@
+{"text": "Answer: Saint Basil's Cathedral\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12894.149490000018, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 202.4014708749995}}

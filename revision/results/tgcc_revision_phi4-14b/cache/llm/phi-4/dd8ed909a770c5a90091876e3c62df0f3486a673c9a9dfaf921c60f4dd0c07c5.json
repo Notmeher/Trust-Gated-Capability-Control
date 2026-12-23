@@ -1,0 +1,1 @@
+{"text": "Answer: B) Pre-Botzinger complex\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 94432.60448500018, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 707.117426812502}}

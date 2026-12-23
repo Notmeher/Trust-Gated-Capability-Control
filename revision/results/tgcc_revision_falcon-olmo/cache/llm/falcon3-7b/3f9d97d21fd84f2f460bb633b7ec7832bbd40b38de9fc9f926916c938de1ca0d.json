@@ -1,0 +1,1 @@
+{"text": "Answer: D) NBT-PABA test\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21729.06488900003, "filtered": false, "meta": {"input_tokens": 229, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 365.67823615625275}}

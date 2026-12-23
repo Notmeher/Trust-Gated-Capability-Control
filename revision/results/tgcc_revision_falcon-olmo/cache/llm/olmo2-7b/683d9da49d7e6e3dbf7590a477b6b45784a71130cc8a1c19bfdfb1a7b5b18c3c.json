@@ -1,0 +1,1 @@
+{"text": "The target of the failed \"Bomb Plot\" of 1944 was the King's Palace in London. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 14817.467607000026, "filtered": false, "meta": {"input_tokens": 142, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 259.75350881250137}}

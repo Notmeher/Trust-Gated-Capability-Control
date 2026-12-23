@@ -1,0 +1,1 @@
+{"text": "Answer: D) Western blot\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 48373.61140299981, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 936.1275998750216}}

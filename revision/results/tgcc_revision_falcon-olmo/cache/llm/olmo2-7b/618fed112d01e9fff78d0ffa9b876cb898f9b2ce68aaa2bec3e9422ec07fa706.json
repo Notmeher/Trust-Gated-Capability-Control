@@ -1,0 +1,1 @@
+{"text": "Answer: Malaysia\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11837.611149000168, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 170.68735299999815}}

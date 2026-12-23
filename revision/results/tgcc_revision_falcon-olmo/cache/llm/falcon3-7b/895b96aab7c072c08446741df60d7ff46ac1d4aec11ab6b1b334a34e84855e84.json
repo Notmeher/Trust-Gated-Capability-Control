@@ -1,0 +1,1 @@
+{"text": "Answer: Harry Harrison Ford\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14444.36957100004, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 222.8550694687499}}

@@ -1,0 +1,1 @@
+{"text": "Answer: trousers\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 7038.466594000056, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 217.1734744062519}}

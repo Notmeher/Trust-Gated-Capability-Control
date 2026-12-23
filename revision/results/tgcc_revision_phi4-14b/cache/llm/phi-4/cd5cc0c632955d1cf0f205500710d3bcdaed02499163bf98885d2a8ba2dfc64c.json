@@ -1,0 +1,1 @@
+{"text": "Answer: C) Deviation of chin to left when mouth is opened\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 35815.42705200013, "filtered": false, "meta": {"input_tokens": 198, "output_tokens": 23, "batch_size": 16, "gpu_ms_per_item": 790.9090080624992}}

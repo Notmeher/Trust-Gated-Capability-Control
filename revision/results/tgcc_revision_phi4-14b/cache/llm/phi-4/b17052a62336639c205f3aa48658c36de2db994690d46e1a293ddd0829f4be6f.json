@@ -1,0 +1,1 @@
+{"text": "Answer: Algology is the study of pain.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 20316.046954000056, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 536.3446818125012}}

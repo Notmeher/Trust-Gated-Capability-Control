@@ -1,0 +1,1 @@
+{"text": "Answer: D) Obtain greater definition of the images of teeth\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 22342.597223999976, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 361.6576151562505}}

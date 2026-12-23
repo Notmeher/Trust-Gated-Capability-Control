@@ -1,0 +1,1 @@
+{"text": "Answer: D) Physostigmine\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 20561.642856999926, "filtered": false, "meta": {"input_tokens": 223, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 303.7567270000068}}

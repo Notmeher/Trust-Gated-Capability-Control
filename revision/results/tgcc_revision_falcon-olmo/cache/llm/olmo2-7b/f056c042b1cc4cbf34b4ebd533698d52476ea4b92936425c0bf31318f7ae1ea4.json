@@ -1,0 +1,1 @@
+{"text": "Answer: T.S. Eliot\nConfidence: 1.0", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 10823.582901999998, "filtered": false, "meta": {"input_tokens": 99, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 158.85441218750174}}

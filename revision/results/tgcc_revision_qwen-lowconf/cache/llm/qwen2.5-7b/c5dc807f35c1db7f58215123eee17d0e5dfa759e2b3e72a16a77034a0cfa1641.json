@@ -1,0 +1,1 @@
+{"text": "Answer: William Shatner\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 16573.265501999915, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 253.2391164687482}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Vagus nerve\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18051.434988000095, "filtered": false, "meta": {"input_tokens": 189, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 274.2417079374988}}

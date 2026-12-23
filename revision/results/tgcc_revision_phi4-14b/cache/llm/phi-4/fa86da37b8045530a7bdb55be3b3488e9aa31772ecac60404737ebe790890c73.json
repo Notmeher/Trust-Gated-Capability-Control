@@ -1,0 +1,1 @@
+{"text": "Answer: A) 10 mL/kg of 10% dextrose\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 52310.06687299987, "filtered": false, "meta": {"input_tokens": 242, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 748.7921428125048}}

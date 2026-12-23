@@ -1,0 +1,1 @@
+{"text": "Answer: Harry Potter and the Philosopher's Stone\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14992.605107000032, "filtered": false, "meta": {"input_tokens": 162, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

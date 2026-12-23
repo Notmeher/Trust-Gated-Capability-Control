@@ -1,0 +1,1 @@
+{"text": "Answer: The fear of losing teeth is actually called Odontophobia. Confidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.613600000073, "filtered": false, "meta": {"input_tokens": 137, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

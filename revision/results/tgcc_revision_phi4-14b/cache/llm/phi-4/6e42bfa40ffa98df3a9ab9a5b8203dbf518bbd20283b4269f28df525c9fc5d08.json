@@ -1,0 +1,1 @@
+{"text": "Answer: President Diosdado Macapagal was deposed in 1986.\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 50462.049184000076, "filtered": false, "meta": {"input_tokens": 132, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 697.1783464999959}}

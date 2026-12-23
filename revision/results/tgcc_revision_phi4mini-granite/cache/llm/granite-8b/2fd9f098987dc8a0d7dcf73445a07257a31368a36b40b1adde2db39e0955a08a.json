@@ -1,0 +1,1 @@
+{"text": "Answer: The first Tarzan novel, \"Tarzan of the Apes,\" was published in 1912.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 25830.18975799996, "filtered": false, "meta": {"input_tokens": 100, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 376.6419474062488}}

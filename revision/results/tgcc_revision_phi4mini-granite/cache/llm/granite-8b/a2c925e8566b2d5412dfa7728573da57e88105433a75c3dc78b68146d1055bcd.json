@@ -1,0 +1,1 @@
+{"text": "Answer: C) International Classification of Diseases, 10th revision\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37311.3652410002, "filtered": false, "meta": {"input_tokens": 247, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 587.1544068750012}}

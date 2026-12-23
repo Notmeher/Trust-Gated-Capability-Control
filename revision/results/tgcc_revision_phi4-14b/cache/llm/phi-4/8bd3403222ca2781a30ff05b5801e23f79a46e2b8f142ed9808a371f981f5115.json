@@ -1,0 +1,1 @@
+{"text": "Answer: The Miss World contest was first held in 1950.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 44355.57719500002, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 828.8495692499964}}

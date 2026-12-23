@@ -1,0 +1,1 @@
+{"text": "Answer: \"Stand and Deliver\"\nConfidence: 0.95\n\nAnswer: \"The Dark Knight\"\nConfidence: 0.85", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 16503.365472999918, "filtered": false, "meta": {"input_tokens": 122, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 272.7598232187489}}

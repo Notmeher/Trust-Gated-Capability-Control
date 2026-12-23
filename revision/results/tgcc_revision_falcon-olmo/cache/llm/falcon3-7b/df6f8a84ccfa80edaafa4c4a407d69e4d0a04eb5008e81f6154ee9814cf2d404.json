@@ -1,0 +1,1 @@
+{"text": "Answer: T. S. Eliot\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12627.057474000027, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

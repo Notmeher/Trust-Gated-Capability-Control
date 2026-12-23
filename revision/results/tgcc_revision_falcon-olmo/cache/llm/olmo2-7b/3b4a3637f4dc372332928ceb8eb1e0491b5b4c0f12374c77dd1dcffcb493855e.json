@@ -1,0 +1,1 @@
+{"text": "Answer: B) AntiHAV, HBsAg, IgM antiHBc, AntiHCV\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21583.603450999817, "filtered": false, "meta": {"input_tokens": 295, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

@@ -1,0 +1,1 @@
+{"text": "Answer: He was shot by a group of clowns.\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12166.769234999947, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 174.81991037499967}}

@@ -1,0 +1,1 @@
+{"text": "Chuck Yeager Answer: Chuck Yeager Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11701.474738999877, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 190.95311859375386}}

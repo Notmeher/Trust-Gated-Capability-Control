@@ -1,0 +1,1 @@
+{"text": "Answer: The head of the Nazi party's security service was Heinrich Himmler.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41341.76097099998, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

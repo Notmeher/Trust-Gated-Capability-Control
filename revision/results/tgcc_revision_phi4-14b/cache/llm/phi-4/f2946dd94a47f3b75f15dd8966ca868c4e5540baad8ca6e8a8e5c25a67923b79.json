@@ -1,0 +1,1 @@
+{"text": "Answer: A) Primary active transport\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 54401.66071900012, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 827.5124523125044}}

@@ -1,0 +1,1 @@
+{"text": "Answer: New Zealand\nConfidence: 0.15\n\nAnswer: Australia\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.57140199994, "filtered": false, "meta": {"input_tokens": 95, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

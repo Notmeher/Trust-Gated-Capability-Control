@@ -1,0 +1,1 @@
+{"text": "Answer: Joan's career as a jazz singer revived in *Whatever Happened to Baby Jane?*  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 11921.048788999997, "filtered": false, "meta": {"input_tokens": 107, "output_tokens": 30, "batch_size": 32, "gpu_ms_per_item": 195.51764212499734}}

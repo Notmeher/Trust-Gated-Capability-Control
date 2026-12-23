@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler in the musical's title is from the Ukrainian-Jewish folk tale \"Tevye and His Daughters.\"\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42927.7846450002, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 44, "batch_size": 32, "gpu_ms_per_item": 476.8593546562485}}

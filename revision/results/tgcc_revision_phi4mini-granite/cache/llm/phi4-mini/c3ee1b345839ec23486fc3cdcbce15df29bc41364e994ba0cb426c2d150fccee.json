@@ -1,0 +1,1 @@
+{"text": "Answer: Extraocular muscles\nConfidence: 1.0\n\nIn humans, Duane Syndrome affects the extraocular muscles, which are responsible for eye movement.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 27424.765212000013, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 569.37294865625}}

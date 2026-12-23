@@ -1,0 +1,1 @@
+{"text": "Franklin D. Roosevelt\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16641.55584900004, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 262.5898541249967}}

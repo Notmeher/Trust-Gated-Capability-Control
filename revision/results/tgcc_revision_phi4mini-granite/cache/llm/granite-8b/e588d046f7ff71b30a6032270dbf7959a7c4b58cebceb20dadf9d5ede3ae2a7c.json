@@ -1,0 +1,1 @@
+{"text": "Answer: Mosses are classified under the division of Thallophytes.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.457264000026, "filtered": false, "meta": {"input_tokens": 121, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

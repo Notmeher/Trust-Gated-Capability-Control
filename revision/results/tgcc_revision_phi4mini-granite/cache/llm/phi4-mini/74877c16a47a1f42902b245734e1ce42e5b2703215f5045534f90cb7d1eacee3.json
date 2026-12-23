@@ -1,0 +1,1 @@
+{"text": "Answer: D) X-ray lumbar spine- Lateral view\nConfidence: 0.9", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 15426.162964000014, "filtered": false, "meta": {"input_tokens": 159, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 325.01172571874906}}

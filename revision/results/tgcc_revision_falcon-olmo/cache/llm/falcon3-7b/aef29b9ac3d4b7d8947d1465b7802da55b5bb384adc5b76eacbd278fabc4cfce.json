@@ -1,0 +1,1 @@
+{"text": "Answer: Rastafarianism\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10452.087110000093, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

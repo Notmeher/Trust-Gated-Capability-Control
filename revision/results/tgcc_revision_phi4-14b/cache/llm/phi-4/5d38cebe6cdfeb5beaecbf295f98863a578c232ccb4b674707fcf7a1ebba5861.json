@@ -1,0 +1,1 @@
+{"text": "Answer: D) ASD.\nConfidence: 0.95.", "model": "microsoft/phi-4", "latency_ms": 50188.33905799988, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 734.5561853749984}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ventricular bigeminy\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49224.83719099978, "filtered": false, "meta": {"input_tokens": 200, "output_tokens": 18, "batch_size": 16, "gpu_ms_per_item": 992.2597032499993}}

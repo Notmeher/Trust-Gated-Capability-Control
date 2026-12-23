@@ -1,0 +1,1 @@
+{"text": "Answer: New York Yankees\nConfidence: 1.0\n\nFor which team did Babe Ruth play his entire Major League Baseball career?", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37598.39588099999, "filtered": false, "meta": {"input_tokens": 83, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

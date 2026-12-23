@@ -1,0 +1,1 @@
+{"text": "Answer: Squirrel\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 33236.340429000054, "filtered": false, "meta": {"input_tokens": 88, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 435.94708021874953}}

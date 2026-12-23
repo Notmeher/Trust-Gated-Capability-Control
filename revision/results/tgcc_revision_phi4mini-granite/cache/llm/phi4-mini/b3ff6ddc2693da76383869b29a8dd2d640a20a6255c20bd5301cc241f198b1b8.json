@@ -1,0 +1,1 @@
+{"text": "Answer: B) Air bronchogram on chest x–ray\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10819.454042000074, "filtered": false, "meta": {"input_tokens": 176, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 174.70516643750145}}

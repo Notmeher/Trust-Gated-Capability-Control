@@ -1,0 +1,1 @@
+{"text": "Answer: D) Lanz incision\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18476.960904000065, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 272.38761137499876}}

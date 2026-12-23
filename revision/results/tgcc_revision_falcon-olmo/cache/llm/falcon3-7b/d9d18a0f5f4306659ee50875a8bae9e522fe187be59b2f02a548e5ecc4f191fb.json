@@ -1,0 +1,1 @@
+{"text": "Answer: The 1995 triple jump world record was set at the Olympic Stadium in Athens, Greece.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14546.191933000046, "filtered": false, "meta": {"input_tokens": 151, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Osbert Lancaster is best known for producing animated cartoons.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14678.821545000006, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 227.23633271874988}}

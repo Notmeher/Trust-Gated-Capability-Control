@@ -1,0 +1,1 @@
+{"text": "Answer: Sir Robert Walpole\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 21686.749882999946, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 295.8060546875032}}

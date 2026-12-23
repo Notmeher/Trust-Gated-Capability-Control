@@ -1,0 +1,1 @@
+{"text": "Answer: New York City\nConfidence: 0.99", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37363.01555, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 493.77980578125147}}

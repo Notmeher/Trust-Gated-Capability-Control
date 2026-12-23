@@ -1,0 +1,1 @@
+{"text": "Answer: A) Research papers and other aicles proving efficacy of the drug  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22421.886352, "filtered": false, "meta": {"input_tokens": 234, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 348.7757971250005}}

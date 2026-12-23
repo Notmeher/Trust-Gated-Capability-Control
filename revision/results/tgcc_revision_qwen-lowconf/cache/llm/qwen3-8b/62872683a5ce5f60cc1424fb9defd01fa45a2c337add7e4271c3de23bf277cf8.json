@@ -1,0 +1,1 @@
+{"text": "Answer: C) The cell cycle will progress and the cell will divide  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 11943.447680000078, "filtered": false, "meta": {"input_tokens": 215, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 371.6274134062516}}

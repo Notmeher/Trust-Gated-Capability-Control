@@ -1,0 +1,1 @@
+{"text": "Answer: The Fiddler was mentioned to be in the orchestra pit of the theater.\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 17005.7749030002, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 231.64578521874546}}

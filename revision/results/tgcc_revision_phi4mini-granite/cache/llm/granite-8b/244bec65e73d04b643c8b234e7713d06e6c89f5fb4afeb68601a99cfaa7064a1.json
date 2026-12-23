@@ -1,0 +1,1 @@
+{"text": "Answer: Dr. Crippen did not murder anyone. He was a fictional character from a novel.\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34100.27185700005, "filtered": false, "meta": {"input_tokens": 145, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 362.3427151249956}}

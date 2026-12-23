@@ -1,0 +1,1 @@
+{"text": "Answer: James Stewart\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15084.486666999965, "filtered": false, "meta": {"input_tokens": 113, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Milnacipran\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 21507.66842999997, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 17, "batch_size": 25, "gpu_ms_per_item": 382.3037110400037}}

@@ -1,0 +1,1 @@
+{"text": "Answer: B) Cell cycle will stop at G2 phase\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18476.611174000027, "filtered": false, "meta": {"input_tokens": 209, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 272.38761137499876}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A leaf has a central vein called a midrib.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49959.63758599987, "filtered": false, "meta": {"input_tokens": 129, "output_tokens": 21, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

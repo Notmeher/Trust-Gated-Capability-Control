@@ -1,0 +1,1 @@
+{"text": "Answer: Charles Fleischer  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 12180.834834999929, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 182.66883387499888}}

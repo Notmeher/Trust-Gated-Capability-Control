@@ -1,0 +1,1 @@
+{"text": "Answer: The number 25 is sometimes referred to as Heinz varieties in Bingo.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 42697.79113899995, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 25, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

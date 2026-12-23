@@ -1,0 +1,1 @@
+{"text": "Answer: The Isabella Stewart Gardner Museum is located in the state of New York.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47736.97998000011, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 26, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

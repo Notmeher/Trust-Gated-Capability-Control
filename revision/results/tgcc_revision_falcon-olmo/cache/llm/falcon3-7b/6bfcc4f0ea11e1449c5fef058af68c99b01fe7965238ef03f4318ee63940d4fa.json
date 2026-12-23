@@ -1,0 +1,1 @@
+{"text": "Answer: C) Pharmacological blockade\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16916.44664699993, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 253.19250237500057}}

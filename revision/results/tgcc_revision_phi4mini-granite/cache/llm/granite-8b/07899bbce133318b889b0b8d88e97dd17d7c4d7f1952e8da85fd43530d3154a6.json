@@ -1,0 +1,1 @@
+{"text": "Answer: A) Facial pain scale\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 30184.09747600003, "filtered": false, "meta": {"input_tokens": 224, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 472.11822625000366}}

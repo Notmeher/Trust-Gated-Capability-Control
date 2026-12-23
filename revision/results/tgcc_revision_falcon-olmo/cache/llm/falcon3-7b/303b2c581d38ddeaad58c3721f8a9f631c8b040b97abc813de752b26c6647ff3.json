@@ -1,0 +1,1 @@
+{"text": "Answer: Arges, Brontes, and Steropes were the Cyclopes, a race of one-eyed giants.\nConfidence: 1.0", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12322.135333999995, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 33, "batch_size": 32, "gpu_ms_per_item": 184.91832265624808}}

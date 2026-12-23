@@ -1,0 +1,1 @@
+{"text": "Answer: D) Any individual having cough of duration 2 weeks or more\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 19207.311640999935, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 25, "batch_size": 32, "gpu_ms_per_item": 280.9656000937508}}

@@ -1,0 +1,1 @@
+{"text": "Answer: New South Wales\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 12614.970637999932, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 173.35144109375022}}

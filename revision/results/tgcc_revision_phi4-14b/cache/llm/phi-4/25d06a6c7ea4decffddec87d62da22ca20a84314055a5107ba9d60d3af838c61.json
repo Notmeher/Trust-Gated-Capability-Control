@@ -1,0 +1,1 @@
+{"text": "Answer: The Four Seasons had a 60s No 1 hit with \"This Diamond Ring.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42056.170923000085, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 28, "batch_size": 16, "gpu_ms_per_item": 695.4551887499889}}

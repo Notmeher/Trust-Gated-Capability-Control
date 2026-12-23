@@ -1,0 +1,1 @@
+{"text": "Answer: B) Broca's aphasia\nConfidence: 0.95", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21584.853991000047, "filtered": false, "meta": {"input_tokens": 194, "output_tokens": 18, "batch_size": 32, "gpu_ms_per_item": 357.776797156248}}

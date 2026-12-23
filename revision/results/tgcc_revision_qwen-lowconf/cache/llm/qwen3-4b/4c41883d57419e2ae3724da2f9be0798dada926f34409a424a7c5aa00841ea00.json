@@ -1,0 +1,1 @@
+{"text": "Answer: Johnson  \nConfidence: 0.12", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 7035.424259000024, "filtered": false, "meta": {"input_tokens": 111, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 217.82613999999967}}

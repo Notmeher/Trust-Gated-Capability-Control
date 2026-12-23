@@ -1,0 +1,1 @@
+{"text": "Answer: Mississippi\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38158.675625, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

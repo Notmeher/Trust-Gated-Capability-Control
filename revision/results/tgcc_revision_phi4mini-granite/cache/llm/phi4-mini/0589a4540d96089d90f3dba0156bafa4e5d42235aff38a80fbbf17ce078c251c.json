@@ -1,0 +1,1 @@
+{"text": "Answer: C) Sarcomere\nConfidence: 0.15\n\nAnswer: A) H band\nConfidence: 0.05\n\nAnswer: B) Sarcoplasm\nConfidence: 0.10\n\nAnswer: D) A line\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22167.597293999963, "filtered": false, "meta": {"input_tokens": 158, "output_tokens": 59, "batch_size": 32, "gpu_ms_per_item": 362.39351165625067}}

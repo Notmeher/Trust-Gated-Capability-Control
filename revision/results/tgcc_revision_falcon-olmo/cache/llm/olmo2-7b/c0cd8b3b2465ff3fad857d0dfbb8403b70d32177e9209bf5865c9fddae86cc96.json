@@ -1,0 +1,1 @@
+{"text": "Answer: Live and Let Die\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 15591.646418999972, "filtered": false, "meta": {"input_tokens": 109, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 246.11176921875}}

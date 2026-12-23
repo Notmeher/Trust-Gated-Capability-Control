@@ -1,0 +1,1 @@
+{"text": "Answer: A) tRNA of alanine\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26170.08991800003, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 452.79196996875015}}

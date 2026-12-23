@@ -1,0 +1,1 @@
+{"text": "Answer: C) Posterior\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 8828.20600799994, "filtered": false, "meta": {"input_tokens": 166, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 274.4365996562479}}

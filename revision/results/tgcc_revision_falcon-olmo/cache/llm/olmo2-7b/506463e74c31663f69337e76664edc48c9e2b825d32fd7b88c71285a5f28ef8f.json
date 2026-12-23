@@ -1,0 +1,1 @@
+{"text": "Answer: Fungi\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 16945.56651100015, "filtered": false, "meta": {"input_tokens": 140, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 262.6023325625013}}

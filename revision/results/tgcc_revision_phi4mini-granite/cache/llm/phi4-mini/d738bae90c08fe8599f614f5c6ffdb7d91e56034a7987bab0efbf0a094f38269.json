@@ -1,0 +1,1 @@
+{"text": "Answer: 9\nConfidence: 1.0\n\nIn the 1904 Olympics, Americans won 9 out of the 23 track and field titles.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 38158.036514999934, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 595.6122935937493}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) AA\nConfidence: 0.15\n\nAnswer: B) A b\nConfidence: 0.10\n\nAnswer: C) b- 2 microglobulin\nConfidence: 0.05\n\nAnswer: D) Transthyretin\nConfidence: 0.20", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 26390.688010000078, "filtered": false, "meta": {"input_tokens": 167, "output_tokens": 63, "batch_size": 32, "gpu_ms_per_item": 348.7262112187537}}

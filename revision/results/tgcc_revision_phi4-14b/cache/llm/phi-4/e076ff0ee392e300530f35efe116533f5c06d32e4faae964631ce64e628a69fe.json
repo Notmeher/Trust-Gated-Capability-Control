@@ -1,0 +1,1 @@
+{"text": "Answer: The areas of space from which there can be no escape are known as black holes, specifically within the event horizon.\nConfidence: 0.15", "model": "microsoft/phi-4", "latency_ms": 42699.41358300002, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 33, "batch_size": 16, "gpu_ms_per_item": 599.1810638749939}}

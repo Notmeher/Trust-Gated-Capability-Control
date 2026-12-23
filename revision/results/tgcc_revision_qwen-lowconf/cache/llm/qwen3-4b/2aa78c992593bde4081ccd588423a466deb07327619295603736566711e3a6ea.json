@@ -1,0 +1,1 @@
+{"text": "Answer: A) Binds avidly with Hb  \nConfidence: 0.15", "model": "Qwen/Qwen3-4B-Instruct-2507", "latency_ms": 14545.794414000056, "filtered": false, "meta": {"input_tokens": 187, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 221.37822653125028}}

@@ -1,0 +1,1 @@
+{"text": "Answer: D) Glutamine\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 42707.907485000076, "filtered": false, "meta": {"input_tokens": 153, "output_tokens": 16, "batch_size": 16, "gpu_ms_per_item": 665.3070334375002}}

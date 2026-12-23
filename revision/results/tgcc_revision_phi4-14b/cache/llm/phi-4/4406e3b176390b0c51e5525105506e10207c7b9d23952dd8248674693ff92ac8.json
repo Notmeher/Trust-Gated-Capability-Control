@@ -1,0 +1,1 @@
+{"text": "Answer: C) Ionization\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 51820.99631200003, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 15, "batch_size": 16, "gpu_ms_per_item": 903.3266496250008}}

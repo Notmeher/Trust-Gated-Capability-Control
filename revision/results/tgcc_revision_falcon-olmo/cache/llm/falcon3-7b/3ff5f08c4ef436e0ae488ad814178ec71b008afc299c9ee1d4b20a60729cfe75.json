@@ -1,0 +1,1 @@
+{"text": "Answer: Babe Ruth hit his last Major League home run for the New York Yankees.\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14547.245244999998, "filtered": false, "meta": {"input_tokens": 149, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 228.89189987500203}}

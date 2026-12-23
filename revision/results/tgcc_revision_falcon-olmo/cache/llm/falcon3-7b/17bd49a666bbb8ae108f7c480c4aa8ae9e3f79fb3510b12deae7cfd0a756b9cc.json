@@ -1,0 +1,1 @@
+{"text": "Answer: A) Aemether plus lumefantrine\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 18475.511624000093, "filtered": false, "meta": {"input_tokens": 206, "output_tokens": 21, "batch_size": 32, "gpu_ms_per_item": 272.38761137499876}}

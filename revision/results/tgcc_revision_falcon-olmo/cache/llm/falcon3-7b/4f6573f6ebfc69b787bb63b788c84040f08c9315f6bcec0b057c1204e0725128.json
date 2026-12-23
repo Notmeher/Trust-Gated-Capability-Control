@@ -1,0 +1,1 @@
+{"text": "Answer: The American venue of the Live Aid concert was Wembley Stadium.\nConfidence: 0.92", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 13731.291839999925, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 197.17355359374977}}

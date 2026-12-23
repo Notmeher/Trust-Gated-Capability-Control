@@ -1,0 +1,1 @@
+{"text": "Answer: The Jackson 5 had a 70s No 1 hit with \"Let's Do It Again.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49125.47128699998, "filtered": false, "meta": {"input_tokens": 136, "output_tokens": 31, "batch_size": 16, "gpu_ms_per_item": 804.0104851875043}}

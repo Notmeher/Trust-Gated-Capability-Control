@@ -1,0 +1,1 @@
+{"text": "Answer: \"God Save The Queen\" is composed of four verses, but only the first and chorus are commonly sung.\nConfidence: 0.98", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42654.945, "filtered": false, "meta": {"input_tokens": 150, "output_tokens": 37, "batch_size": 32, "gpu_ms_per_item": 671.4245397499994}}

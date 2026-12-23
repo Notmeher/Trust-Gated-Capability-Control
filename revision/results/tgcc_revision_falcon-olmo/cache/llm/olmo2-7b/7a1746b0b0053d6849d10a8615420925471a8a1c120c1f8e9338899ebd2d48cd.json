@@ -1,0 +1,1 @@
+{"text": "Answer: D) Factor XIII\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 23697.322640999802, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 367.66839803125606}}

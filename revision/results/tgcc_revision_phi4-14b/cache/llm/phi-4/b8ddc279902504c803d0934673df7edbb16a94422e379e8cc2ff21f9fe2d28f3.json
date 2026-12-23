@@ -1,0 +1,1 @@
+{"text": "Answer: C) b-2 microglobulin\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 42710.49129700009, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 19, "batch_size": 16, "gpu_ms_per_item": 665.3070334375002}}

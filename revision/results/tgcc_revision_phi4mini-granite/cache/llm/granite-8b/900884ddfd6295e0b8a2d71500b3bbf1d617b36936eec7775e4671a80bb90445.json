@@ -1,0 +1,1 @@
+{"text": "Answer: D) Proprioception\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 28398.431934999964, "filtered": false, "meta": {"input_tokens": 172, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 425.13700721874415}}

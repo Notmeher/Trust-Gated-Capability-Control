@@ -1,0 +1,1 @@
+{"text": "Answer: The Jackson 5\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16188.746277000064, "filtered": false, "meta": {"input_tokens": 144, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

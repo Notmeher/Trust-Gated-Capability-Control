@@ -1,0 +1,1 @@
+{"text": "Answer: Men Against the Sea and Pitcairn's Island were sequels to \"Robinson Crusoe.\"\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6818.2438369999545, "filtered": false, "meta": {"input_tokens": 114, "output_tokens": 32, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

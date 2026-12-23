@@ -1,0 +1,1 @@
+{"text": "Answer: C) Prostaglandin\nConfidence: 0.95", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 12312.216838999917, "filtered": false, "meta": {"input_tokens": 146, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 207.5045456562492}}

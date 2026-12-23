@@ -1,0 +1,1 @@
+{"text": "Answer: Chuck Yeager\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 29037.736083000025, "filtered": false, "meta": {"input_tokens": 102, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 428.2965599062507}}

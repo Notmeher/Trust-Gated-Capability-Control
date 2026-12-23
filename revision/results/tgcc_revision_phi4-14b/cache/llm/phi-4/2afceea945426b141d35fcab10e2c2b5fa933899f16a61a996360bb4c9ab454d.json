@@ -1,0 +1,1 @@
+{"text": "Answer: Belgium\nConfidence: 0.9", "model": "microsoft/phi-4", "latency_ms": 41571.88304299996, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 12, "batch_size": 16, "gpu_ms_per_item": 668.2442384374951}}

@@ -1,0 +1,1 @@
+{"text": "Answer: John Ford directed the classic 30s western Stagecoach.\nConfidence: 0.15", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 37671.57579600007, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 26, "batch_size": 32, "gpu_ms_per_item": 681.0714807812487}}

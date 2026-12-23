@@ -1,0 +1,1 @@
+{"text": "Answer: Beavers construct lodges for storing food, rearing young, and sheltering during winter.\nConfidence: 0.01", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 42385.94286700004, "filtered": false, "meta": {"input_tokens": 127, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 636.8965636562507}}

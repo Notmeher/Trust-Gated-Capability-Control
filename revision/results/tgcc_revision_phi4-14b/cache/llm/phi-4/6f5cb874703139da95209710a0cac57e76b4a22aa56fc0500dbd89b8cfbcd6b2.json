@@ -1,0 +1,1 @@
+{"text": "Answer: The song \"Can't Hold Me Down\" by Puff Daddy features Christina Aguilera.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41290.00915300003, "filtered": false, "meta": {"input_tokens": 104, "output_tokens": 29, "batch_size": 16, "gpu_ms_per_item": 605.2481641875005}}

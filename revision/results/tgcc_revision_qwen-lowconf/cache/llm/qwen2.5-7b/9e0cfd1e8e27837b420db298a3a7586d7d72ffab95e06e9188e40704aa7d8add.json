@@ -1,0 +1,1 @@
+{"text": "Answer: Audrey Hepburn\nConfidence: 0.10", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 6808.574268000029, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 211.03087650000418}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Motorized ambulances were first used in France.  \nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 49217.58974399995, "filtered": false, "meta": {"input_tokens": 131, "output_tokens": 22, "batch_size": 16, "gpu_ms_per_item": 687.6416765624924}}

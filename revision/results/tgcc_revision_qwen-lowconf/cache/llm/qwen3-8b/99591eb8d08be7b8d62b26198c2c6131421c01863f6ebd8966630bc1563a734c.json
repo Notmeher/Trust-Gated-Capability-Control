@@ -1,0 +1,1 @@
+{"text": "Answer: The New York Yankees won baseball's first World Series of the 80s.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15082.628812999928, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 29, "batch_size": 32, "gpu_ms_per_item": 221.39409393750142}}

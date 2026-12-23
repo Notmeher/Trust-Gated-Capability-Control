@@ -1,0 +1,1 @@
+{"text": "Answer: D) Increases perfusion to heart  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 25780.599516000053, "filtered": false, "meta": {"input_tokens": 184, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 454.86985075000064}}

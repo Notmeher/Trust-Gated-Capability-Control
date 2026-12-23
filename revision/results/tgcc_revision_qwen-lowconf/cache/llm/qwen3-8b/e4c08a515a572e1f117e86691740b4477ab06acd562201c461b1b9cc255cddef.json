@@ -1,0 +1,1 @@
+{"text": "Answer: D) ac  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 22256.183566000003, "filtered": false, "meta": {"input_tokens": 204, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 347.6215688437527}}

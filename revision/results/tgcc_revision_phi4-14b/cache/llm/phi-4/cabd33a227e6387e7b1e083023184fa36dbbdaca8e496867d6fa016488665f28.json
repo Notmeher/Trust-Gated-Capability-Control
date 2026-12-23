@@ -1,0 +1,1 @@
+{"text": "Answer: The follicle transforms into the corpus luteum, which secretes hormones to support early pregnancy if fertilization occurs.\nConfidence: 0.98", "model": "microsoft/phi-4", "latency_ms": 49959.56784200007, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 804.195790499989}}

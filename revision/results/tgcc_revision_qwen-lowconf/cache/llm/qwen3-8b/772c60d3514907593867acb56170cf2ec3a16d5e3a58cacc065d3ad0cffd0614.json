@@ -1,0 +1,1 @@
+{"text": "Answer: A squirrel  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14786.712802000011, "filtered": false, "meta": {"input_tokens": 117, "output_tokens": 14, "batch_size": 32, "gpu_ms_per_item": 229.45093193749955}}

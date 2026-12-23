@@ -1,0 +1,1 @@
+{"text": "Answer: Cardiac oscillator\nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 14785.363527999947, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 229.45093193749955}}

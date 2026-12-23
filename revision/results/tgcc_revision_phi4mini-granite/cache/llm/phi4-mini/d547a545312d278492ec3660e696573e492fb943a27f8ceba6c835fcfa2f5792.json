@@ -1,0 +1,1 @@
+{"text": "Answer: The ostrich is the fastest animal on two legs.\nConfidence: 0.15\n\nAnswer: The cheetah is the fastest animal on two legs.\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39429.94830000009, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 41, "batch_size": 32, "gpu_ms_per_item": 612.315580156249}}

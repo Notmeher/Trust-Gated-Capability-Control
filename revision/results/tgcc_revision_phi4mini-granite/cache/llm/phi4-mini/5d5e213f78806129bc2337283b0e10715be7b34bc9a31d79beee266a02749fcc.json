@@ -1,0 +1,1 @@
+{"text": "Answer: A) PMF\nConfidence: 0.15\n\nAnswer: C) PCV\nConfidence: 0.05\n\nAnswer: D) Essential thrombocytosis\nConfidence: 0.10\n\nAnswer: B) CML\nConfidence: 0.05", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 22167.929839999942, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 58, "batch_size": 32, "gpu_ms_per_item": 362.39351165625067}}

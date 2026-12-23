@@ -1,0 +1,1 @@
+{"text": "Answer: Guess I'm thinking \"Guess I'm thinking The African Queen.\"\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 11770.220328999927, "filtered": false, "meta": {"input_tokens": 115, "output_tokens": 27, "batch_size": 32, "gpu_ms_per_item": 194.86604053124879}}

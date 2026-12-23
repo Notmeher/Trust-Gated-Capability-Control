@@ -1,0 +1,1 @@
+{"text": "Answer: Mel Gibson's middle name is Michael.\nConfidence: 0.15\n\nAnswer: Mel Gibson's middle name is Michael.\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39530.600599999954, "filtered": false, "meta": {"input_tokens": 90, "output_tokens": 34, "batch_size": 32, "gpu_ms_per_item": 613.5964902812497}}

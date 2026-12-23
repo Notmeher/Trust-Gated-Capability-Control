@@ -1,0 +1,1 @@
+{"text": "Answer: A) 0.5-1 kg\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 19764.636432000087, "filtered": false, "meta": {"input_tokens": 179, "output_tokens": 20, "batch_size": 32, "gpu_ms_per_item": 321.144542281246}}

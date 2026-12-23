@@ -1,0 +1,1 @@
+{"text": "Answer: New Zealand\nConfidence: 1.0\n\nIn New Zealand, the first permanent bungee jumping site was established at Kawarau Bridge in Queenstown in 1988.", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 37594.7608649999, "filtered": false, "meta": {"input_tokens": 82, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 589.2590182187512}}

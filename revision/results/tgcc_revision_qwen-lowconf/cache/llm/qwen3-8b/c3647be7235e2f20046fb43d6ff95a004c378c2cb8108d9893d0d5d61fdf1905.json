@@ -1,0 +1,1 @@
+{"text": "Answer: The longest moon landing was the Apollo 11 mission.  \nConfidence: 0.15", "model": "Qwen/Qwen3-8B", "latency_ms": 15278.110607000031, "filtered": false, "meta": {"input_tokens": 105, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 253.71839075000224}}

@@ -1,0 +1,1 @@
+{"text": "Answer: A) Ischemia caused by dynamic obstruction of a coronary artery.\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 45196.634728999925, "filtered": false, "meta": {"input_tokens": 217, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 759.98096431249}}

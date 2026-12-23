@@ -1,0 +1,1 @@
+{"text": "Answer: A) Mesioangular\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21201.232815000025, "filtered": false, "meta": {"input_tokens": 169, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

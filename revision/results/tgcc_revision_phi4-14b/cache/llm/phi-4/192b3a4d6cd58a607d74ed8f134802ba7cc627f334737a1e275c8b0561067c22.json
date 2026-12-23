@@ -1,0 +1,1 @@
+{"text": "Answer: Hutton\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 41090.87333700006, "filtered": false, "meta": {"input_tokens": 85, "output_tokens": 13, "batch_size": 16, "gpu_ms_per_item": 709.6320991874948}}

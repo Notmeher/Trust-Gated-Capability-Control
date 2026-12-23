@@ -1,0 +1,1 @@
+{"text": "Answer: Edith Piaf was often called \"La Môme Piaf\" which translates to \"The Kid Singing Bird\" in English. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.887364999888, "filtered": false, "meta": {"input_tokens": 110, "output_tokens": 38, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

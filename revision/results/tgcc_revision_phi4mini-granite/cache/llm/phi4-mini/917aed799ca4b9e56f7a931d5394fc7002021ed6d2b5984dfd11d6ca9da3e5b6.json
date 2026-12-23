@@ -1,0 +1,1 @@
+{"text": "Answer: C) Skin of the lower lip\nConfidence: 1.0", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 10170.735907999984, "filtered": false, "meta": {"input_tokens": 161, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 160.8360201250001}}

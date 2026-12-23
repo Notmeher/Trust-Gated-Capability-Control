@@ -1,0 +1,1 @@
+{"text": "Answer: 'The Simpsons'\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10452.835703999994, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 16, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

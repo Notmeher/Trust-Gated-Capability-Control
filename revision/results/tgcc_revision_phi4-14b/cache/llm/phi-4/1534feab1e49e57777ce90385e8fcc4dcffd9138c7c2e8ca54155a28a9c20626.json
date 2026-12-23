@@ -1,0 +1,1 @@
+{"text": "Answer: President Kennedy was assassinated by a gunshot while riding in a motorcade in Dallas, Texas, on November 22, 1963.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 51710.816654999915, "filtered": false, "meta": {"input_tokens": 84, "output_tokens": 38, "batch_size": 16, "gpu_ms_per_item": 639.3839629375009}}

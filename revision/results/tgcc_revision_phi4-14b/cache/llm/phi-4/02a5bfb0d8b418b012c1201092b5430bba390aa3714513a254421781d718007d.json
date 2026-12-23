@@ -1,0 +1,1 @@
+{"text": "Answer: Jennifer Aniston appeared on the big screen in \"The Object of My Affection.\"\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 47736.46405299996, "filtered": false, "meta": {"input_tokens": 134, "output_tokens": 27, "batch_size": 16, "gpu_ms_per_item": 631.4938111249973}}

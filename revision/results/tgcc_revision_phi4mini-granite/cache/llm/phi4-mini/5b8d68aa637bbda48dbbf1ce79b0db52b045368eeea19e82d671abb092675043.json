@@ -1,0 +1,1 @@
+{"text": "Answer: Harry S. Truman\nConfidence: 0.15\n\nAnswer: Harry S. Truman\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 36779.11498799994, "filtered": false, "meta": {"input_tokens": 94, "output_tokens": 28, "batch_size": 25, "gpu_ms_per_item": 687.9804466799987}}

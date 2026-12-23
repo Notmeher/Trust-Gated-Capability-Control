@@ -1,0 +1,1 @@
+{"text": "Answer: B) Attic perforation\nConfidence: 0.95", "model": "microsoft/phi-4", "latency_ms": 23144.81200499995, "filtered": false, "meta": {"input_tokens": 163, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 774.3820284375005}}

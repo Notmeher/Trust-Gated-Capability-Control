@@ -1,0 +1,1 @@
+{"text": "Answer: Woody Herman was 25 years old when he founded his own orchestra. Confidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 11875.846032000027, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 23, "batch_size": 32, "gpu_ms_per_item": 198.1565860000032}}

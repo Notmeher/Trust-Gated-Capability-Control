@@ -1,0 +1,1 @@
+{"text": "Answer: A type of scar that forms due to an overgrowth of granulation tissue at the site of a healed skin injury.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 11725.905245000034, "filtered": false, "meta": {"input_tokens": 91, "output_tokens": 34, "batch_size": 16, "gpu_ms_per_item": 729.686282562497}}

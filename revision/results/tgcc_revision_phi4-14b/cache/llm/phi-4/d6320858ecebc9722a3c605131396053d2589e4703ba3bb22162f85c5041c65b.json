@@ -1,0 +1,1 @@
+{"text": "Answer: In Lewis Carroll's poem \"The Hunting of the Snark,\" the elusive, troublesome snark turns into a \"Boojum\" to fool the hunters.\nConfidence: 1.0", "model": "microsoft/phi-4", "latency_ms": 36243.05871899992, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 42, "batch_size": 16, "gpu_ms_per_item": 625.3418301875015}}

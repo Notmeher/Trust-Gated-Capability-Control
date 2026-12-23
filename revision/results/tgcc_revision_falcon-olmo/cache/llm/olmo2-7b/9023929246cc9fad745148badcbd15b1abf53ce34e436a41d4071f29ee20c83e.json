@@ -1,0 +1,1 @@
+{"text": "Answer: D) Ghon's complex\nConfidence: 0.92", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 21827.012210000023, "filtered": false, "meta": {"input_tokens": 211, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 349.31584056249676}}

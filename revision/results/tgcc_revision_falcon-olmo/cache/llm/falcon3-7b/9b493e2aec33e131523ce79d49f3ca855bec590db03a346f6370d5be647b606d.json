@@ -1,0 +1,1 @@
+{"text": "Answer: Fat and energy reserves\nConfidence: 0.95", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 10453.640370000016, "filtered": false, "meta": {"input_tokens": 101, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 150.42389287500058}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Flash Gordon\nConfidence: 0.15\n\nAnswer: Flash Gordon\nConfidence: 0.15", "model": "microsoft/Phi-4-mini-instruct", "latency_ms": 39281.46738399994, "filtered": false, "meta": {"input_tokens": 96, "output_tokens": 24, "batch_size": 32, "gpu_ms_per_item": 616.3284786250003}}

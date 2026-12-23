@@ -1,0 +1,1 @@
+{"text": "Answer: The target of the failed \"Bomb Plot\" of 1944 was John D. Rockefeller Jr.\nConfidence: 1.0", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 20322.181082999807, "filtered": false, "meta": {"input_tokens": 108, "output_tokens": 36, "batch_size": 32, "gpu_ms_per_item": 317.8874888750016}}

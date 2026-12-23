@@ -1,0 +1,1 @@
+{"text": "Answer: Judy Garland\nConfidence: 0.15", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 14993.149924999898, "filtered": false, "meta": {"input_tokens": 118, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 228.8012052500008}}

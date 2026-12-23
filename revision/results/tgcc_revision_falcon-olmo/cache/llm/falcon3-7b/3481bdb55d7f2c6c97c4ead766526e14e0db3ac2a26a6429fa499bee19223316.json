@@ -1,0 +1,1 @@
+{"text": "Answer: B) Eisenmenger syndrome\nConfidence: 0.85", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 21200.434804999986, "filtered": false, "meta": {"input_tokens": 183, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 319.23546778125103}}

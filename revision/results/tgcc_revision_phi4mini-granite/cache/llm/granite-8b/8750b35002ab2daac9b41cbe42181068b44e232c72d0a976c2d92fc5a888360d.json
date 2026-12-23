@@ -1,0 +1,1 @@
+{"text": "Answer: C) IL-8\nConfidence: 0.95", "model": "ibm-granite/granite-3.3-8b-instruct", "latency_ms": 34347.69576600002, "filtered": false, "meta": {"input_tokens": 213, "output_tokens": 15, "batch_size": 32, "gpu_ms_per_item": 575.944386687496}}

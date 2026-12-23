@@ -1,0 +1,1 @@
+{"text": "Answer: Switzerland\nConfidence: 0.07", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 13742.800724000062, "filtered": false, "meta": {"input_tokens": 112, "output_tokens": 12, "batch_size": 32, "gpu_ms_per_item": 236.16770043749824}}

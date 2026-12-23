@@ -1,0 +1,1 @@
+{"text": "Answer: D) Child less than 2 years\nConfidence: 0.99", "model": "allenai/OLMo-2-1124-7B-Instruct", "latency_ms": 17264.712847999817, "filtered": false, "meta": {"input_tokens": 180, "output_tokens": 19, "batch_size": 32, "gpu_ms_per_item": 270.5654819687524}}

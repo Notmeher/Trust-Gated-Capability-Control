@@ -1,0 +1,1 @@
+{"text": "Answer: The Beatles had a big 60s No. 1 hit with \"Roses Are Red.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 41340.87694100003, "filtered": false, "meta": {"input_tokens": 106, "output_tokens": 30, "batch_size": 16, "gpu_ms_per_item": 581.018772312504}}

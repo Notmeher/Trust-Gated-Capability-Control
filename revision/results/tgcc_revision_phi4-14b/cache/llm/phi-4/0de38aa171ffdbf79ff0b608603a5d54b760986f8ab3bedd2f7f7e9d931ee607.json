@@ -1,0 +1,1 @@
+{"text": "Answer: B) Alkat Bramley\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 47633.36480900034, "filtered": false, "meta": {"input_tokens": 174, "output_tokens": 17, "batch_size": 16, "gpu_ms_per_item": 675.7613373749791}}

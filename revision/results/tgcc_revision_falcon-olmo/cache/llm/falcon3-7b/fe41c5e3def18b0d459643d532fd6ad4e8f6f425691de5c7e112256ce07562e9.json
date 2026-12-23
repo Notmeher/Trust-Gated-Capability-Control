@@ -1,0 +1,1 @@
+{"text": "Answer: Bob Dylan\nConfidence: 0.87", "model": "tiiuae/Falcon3-7B-Instruct", "latency_ms": 16186.919760000023, "filtered": false, "meta": {"input_tokens": 143, "output_tokens": 13, "batch_size": 32, "gpu_ms_per_item": 261.1814219375006}}

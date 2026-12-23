@@ -1,0 +1,1 @@
+{"text": "Answer: A) Chi square test\nConfidence: 0.15", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 10077.345499000103, "filtered": false, "meta": {"input_tokens": 203, "output_tokens": 17, "batch_size": 32, "gpu_ms_per_item": 313.47517106249967}}

@@ -1,0 +1,1 @@
+{"text": "Answer: Katharine Hepburn won her second Oscar for \"The Philadelphia Story.\"\nConfidence: 0.10", "model": "microsoft/phi-4", "latency_ms": 38914.34182700004, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 24, "batch_size": 16, "gpu_ms_per_item": 554.5919450625121}}

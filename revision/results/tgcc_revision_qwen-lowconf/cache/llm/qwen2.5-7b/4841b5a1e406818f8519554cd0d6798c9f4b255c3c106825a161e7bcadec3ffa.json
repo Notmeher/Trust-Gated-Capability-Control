@@ -1,0 +1,1 @@
+{"text": "Answer: The Black Hills are located between the Cheyenne River and the Big Horn River.\nConfidence: 0.12", "model": "Qwen/Qwen2.5-7B-Instruct", "latency_ms": 13562.47035399997, "filtered": false, "meta": {"input_tokens": 103, "output_tokens": 28, "batch_size": 32, "gpu_ms_per_item": 189.73035759375279}}

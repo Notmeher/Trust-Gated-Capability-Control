@@ -15,8 +15,8 @@ wheels/
 !.env.example
 
 # Experiment artifacts
-results/
-!/revision/results/
+# results/
+# !/revision/results/
 # cache/
 *.log
 

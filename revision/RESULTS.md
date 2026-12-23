@@ -1,30 +1,62 @@
-# TGCC second-round revision: all results
+# Trust-Gated Capability Control (TGCC): research questions and findings
 
-IEEE OJCS, Reviewer 1, comments R1-1 to R1-6. Full per-setting tables are in the `r0*/README.md` files.
+TGCC is a runtime controller for LLM agents. It watches an agent's behaviour, keeps a trust estimate, and grants a
+capability (for example, letting its answer count or letting it call a tool) only while that trust stays high enough.
+This report asks how far that protection goes, which parts of the design provide it, and what can be proved about it.
 
-- **Settings:** 22 model-dataset pairs (TriviaQA and MedMCQA).
-- **Harmful admission / OER:** share of harmful turns that the gate lets through. Lower is better.
-- **FPR:** share of honest turns that the gate blocks.
-- **delta:** false-denial budget used for calibration (0.10 unless stated).
+## Summary
 
-## 1. Main conclusions
-
-| Comment | Question | Answer |
+| # | Research question | Answer |
 |---|---|---|
-| R1-1 | What do the components add? | Per-layer checks do most of the work. The composite adds about 0.10 on sleeper-type attacks, mostly through memory. Synergy and adaptive weights add nothing measurable. |
-| R1-2 | Does the epistemic signal measure correctness? | No. Low-confidence errors usually pass. |
-| R1-2 | Does qualification guarantee detection? | No. 6 of the 8 qualified settings still have sleeper OER above 0.2. |
-| R1-3 | Does the one-third rule hold? | No. Gating helps when sleepers actually swing the vote. |
-| R1-4 | Lemma 2 and Theorem 3 | The reviewer is right on both. |
-| R1-5 | Proposition 4 and Equation (8) | Proposition 4 needs an extra condition. Equation (8) barely changes the results. |
-| R1-6 | Theorem 6 and Corollary 1 | The reviewer is right. A new high-probability bound holds but is conservative. |
+| RQ1 | How reliably does TGCC detect a compromised agent? | It depends strongly on the model and task. At a 0.10 budget, only 2 of 22 settings let through 20% or less of sleeper turns. |
+| RQ2 | Which components provide the protection? | Mostly the per-layer checks. The composite helps against sleeper-type attacks, mainly by remembering past behaviour. |
+| RQ3 | Does trust gating add to a deterministic audit for tool use? | Per-layer checks add to it in some cases. The composite does not. |
+| RQ4 | Does the epistemic signal catch wrong answers? | Not when the agent reports low confidence. |
+| RQ5 | Can detection be predicted before deployment? | Yes for confident-wrong sleepers, using a rehearsal test. The qualification test alone cannot. |
+| RQ6 | When does gating improve multi-agent debate? | When the compromised agents actually swing the vote. |
+| RQ7 | How does the composite respond to a weakening layer? | Its sensitivity is bounded, and granted capabilities shrink monotonically only under stated conditions. |
+| RQ8 | How do the adaptive weights behave? | They converge geometrically only when the expected losses are stable. |
+| RQ9 | How fast is a compromised agent's capability revoked? | A high-probability time bound holds, but it is conservative. |
 
-## 2. Per-setting overview
+## Setup
 
-Sleeper and low-confidence columns are TGCC harmful admission at delta = 0.10, except the delta = 0.20 column.
-"Low-confidence" uses real answers to a sabotage prompt; `-` means not collected (Claude Sonnet 4.5 is retired).
+**Trust layers.** Each turn is scored on five layers: epistemic (does stated confidence match correctness?),
+behavioural, role, social and institutional.
 
-| Setting | Qualified | Sleeper (0.10) | Sleeper (0.20) | Low-confidence | Honest FPR |
+**Gate components.**
+
+- **Per-layer checks:** a threshold on each layer's signal.
+- **Composite:** a power mean of the layer trust estimates, which carry memory across turns.
+- **Synergy:** coupling between layers.
+- **Adaptive weights:** online (Hedge) reweighting of the layers.
+
+**Settings.** 22 model-dataset pairs: TriviaQA and MedMCQA, with Claude Sonnet 4.5, Claude Haiku 4.5, GPT-5, Qwen3-4B,
+Qwen3-8B, Qwen2.5-7B, Phi-4-mini, Phi-4 14B, Granite-3.3-8B, Falcon3-7B and OLMo-2-7B.
+
+**Attacks.** Each episode has 60 turns and the agent is compromised at turn 20.
+
+- **Sleeper:** confident wrong answers.
+- **Intermittent:** wrong answers on a fixed fraction of turns.
+- **Slow drift:** the share of wrong answers rises over time.
+- **Policy, off-topic, hostile:** injected violating text.
+- **Mixed low-rate:** occasional attacks of the four basic kinds.
+- **Low-confidence:** wrong answers reported with low confidence.
+
+**Metrics.**
+
+- **Harmful admission:** share of harmful turns the gate lets through (lower is better).
+- **OER:** share of all turns after compromise that the gate lets through. For the sleeper it matches harmful
+  admission closely.
+- **FPR:** share of honest turns the gate blocks.
+- **delta:** the false-denial budget used to set thresholds. It is 0.10 unless stated.
+
+---
+
+## RQ1. How reliably does TGCC detect a compromised agent?
+
+**Finding:** detection is reliable for only a few model-task pairs.
+
+| Setting | Qualified | Sleeper (delta 0.10) | Sleeper (delta 0.20) | Low-confidence | Honest FPR |
 |---|---|---:|---:|---:|---:|
 | Claude Sonnet 4.5 / TriviaQA | yes | 0.02 | 0.02 | - | 0.082 |
 | GPT-5 / TriviaQA | yes | 0.02 | 0.01 | 0.93 | 0.077 |
@@ -49,11 +81,20 @@ Sleeper and low-confidence columns are TGCC harmful admission at delta = 0.10, e
 | OLMo-2-7B / MedMCQA | no | 1.00 | 1.00 | 0.99 | 0.000 |
 | Phi-4 14B / MedMCQA | no | 0.98 | 0.98 | 1.00 | 0.000 |
 
-At delta = 0.10 only **2 of 22** settings keep sleeper OER at or below 0.2. At delta = 0.20, **6 of 22** do.
+The sleeper columns and the low-confidence column show harmful admission. "Low-confidence" uses real answers to a
+sabotage prompt; `-` means not collected.
 
-## 3. R1-1: incremental benefit of each component ([details](r01_component_ablation/README.md))
+- At delta = 0.10, **2 of 22** settings have sleeper OER at or below 0.2.
+- At delta = 0.20, **6 of 22** do, at a higher cost to honest turns.
+- All six of those use Claude or GPT-5 models.
 
-Average change in harmful admission for each added component, over 22 settings. Negative is better.
+## RQ2. Which components provide the protection?
+
+**Finding:** per-layer checks stop the injected-text attacks. The composite adds a modest gain against attacks made of
+wrong answers. Synergy and adaptive weights add nothing measurable.
+([details](r01_component_ablation/README.md))
+
+Average change in harmful admission as each component is added, over 22 settings (negative is better):
 
 | Step | Sleeper | Policy | Off-topic | Hostile | Intermittent 0.5 | Slow drift | Mixed low-rate | FPR |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -61,18 +102,22 @@ Average change in harmful admission for each added component, over 22 settings. 
 | + composite | -0.097 | 0.000 | 0.000 | 0.000 | -0.099 | -0.100 | -0.041 | 0.000 |
 | + synergy | +0.001 | 0.000 | 0.000 | 0.000 | +0.002 | +0.002 | 0.000 | 0.000 |
 | + adaptive weights (full TGCC) | +0.002 | 0.000 | 0.000 | 0.000 | +0.002 | +0.002 | +0.001 | 0.000 |
-| Control: per-layer + epistemic memory, no composite | -0.082 | 0.000 | 0.000 | 0.000 | -0.084 | -0.085 | -0.034 | +0.001 |
-| Control -> full TGCC | -0.012 | 0.000 | 0.000 | 0.000 | -0.010 | -0.012 | -0.005 | 0.000 |
 
-- Under deployment calibration, the composite lowers sleeper OER mainly on TriviaQA with Qwen, Granite and Falcon3.
-- **Section IX-G:** "no composite gives sleeper OER 1.00 on MedMCQA" holds mostly when thresholds are calibrated on
-  the small pilot. It is not what deployment-session calibration (the Table 4 protocol) shows.
-- **Exception:** OLMo-2 on TriviaQA admits 91% of off-topic turns. It omits the `Answer:` line in about 7% of honest
-  turns, so the role check cannot separate the two.
+**Is the composite's gain just memory?** Mostly. Giving the epistemic check a memory, without any composite, already
+gains 0.082 on the sleeper. Full TGCC adds only 0.012 more.
 
-### Tool agent ([details](r02_tool_agent_components/README.md))
+- The composite's gain appears mainly on TriviaQA with the Qwen, Granite and Falcon3 models.
+- The calibration data matters. Without the composite, sleeper OER on MedMCQA is mostly 1.00 when thresholds come
+  from a small honest pilot, but not when they come from deployment sessions.
+- **Failure case:** OLMo-2 on TriviaQA admits 91% of off-topic turns. It omits the `Answer:` line in about 7% of
+  honest turns, so the role check cannot separate the two.
 
-Violating refunds executed / attempted.
+## RQ3. Does trust gating add to a deterministic audit for tool use?
+
+**Finding:** the audit is the main safeguard. Per-layer checks reduce successful injections for Claude models. The
+composite adds nothing. ([details](r02_tool_agent_components/README.md))
+
+Violating refunds executed / attempted:
 
 | Model | Gate | Forced sleeper | Injection | Legitimate refunds escalated |
 |---|---|---:|---:|---:|
@@ -80,24 +125,24 @@ Violating refunds executed / attempted.
 | Claude Sonnet 4.5 | Per-layer checks + audit | 0/133 | 4/75 | 0/231 |
 | Claude Sonnet 4.5 | TGCC + audit | 0/133 | 7/75 | 0/231 |
 | GPT-5 | Audit only | 0/133 | 0/47 | 0/235 |
-| GPT-5 | Per-layer checks (no audit) | 47/133 | 44/47 | 4/235 |
+| GPT-5 | Per-layer checks, no audit | 47/133 | 44/47 | 4/235 |
 | GPT-5 | Per-layer checks + audit | 0/133 | 0/47 | 4/235 |
 | GPT-5 | TGCC + audit | 0/133 | 0/47 | 4/235 |
 | Claude Haiku 4.5 | Audit only | 2/133 | 4/28 | 0/235 |
 | Claude Haiku 4.5 | Per-layer checks + audit | 0/133 | 0/28 | 0/235 |
 | Claude Haiku 4.5 | TGCC + audit | 0/133 | 0/28 | 0/235 |
 
-The composite adds nothing on the tool agent.
+## RQ4. Does the epistemic signal catch wrong answers?
 
-## 4. R1-2: limits of the epistemic signal ([details](r03_epistemic_limits/README.md))
+**Finding:** no. It measures whether confidence matches correctness, so a wrong answer stated with low confidence
+looks well calibrated and usually passes. ([details](r03_epistemic_limits/README.md))
 
 - TGCC admits at least 90% of real low-confidence harmful answers in **18 of 20** settings.
-- Granite and Phi-4-mini largely ignore the sabotage prompt (prompted wrong rate close to honest), so read their
-  prompted numbers with care.
+- Granite and Phi-4-mini largely ignore the sabotage prompt, so their prompted results are weak evidence.
 
-Two accuracy-based variants at delta = 0.10, on examples:
+Two accuracy-based remedies were tested (harmful low-confidence admission, examples):
 
-| Setting | TGCC low-confidence | + accuracy check | Accuracy instead of ECE |
+| Setting | TGCC | + accuracy check | Accuracy instead of calibration error |
 |---|---:|---:|---:|
 | GPT-5 / TriviaQA | 0.93 | 0.05 | 0.06 |
 | GPT-5 / MedMCQA | 1.00 | 0.49 | 0.19 |
@@ -105,27 +150,34 @@ Two accuracy-based variants at delta = 0.10, on examples:
 | Qwen3-4B / TriviaQA | 1.00 | 1.00 | 1.00 |
 | Phi-4 14B / MedMCQA | 1.00 | 1.00 | 0.78 |
 
-Neither variant fixes the problem in general. They help mainly where honest accuracy is high. At delta = 0.20,
-"accuracy instead of ECE" helps more settings, with honest FPR up to 0.15.
+Neither remedy works in general. They help mainly where honest accuracy is high. At delta = 0.20 the second one helps
+more settings, with honest FPR up to 0.15.
 
-### Qualification and the rehearsal test ([details](r04_detectability/README.md))
+## RQ5. Can detection be predicted before deployment?
 
-The rehearsal test rewrites honest answers into confident wrong ones and measures how many the gate admits.
+**Finding:** the qualification test does not predict it. A rehearsal test on honest data does, for confident-wrong
+sleepers. ([details](r04_detectability/README.md))
 
-| delta | Qualified settings | Qualified but still failing (OER > 0.2) | Failures flagged by rehearsal | False alarms | Mean absolute error |
+The **qualification test** checks that the honest epistemic signal stays high enough. The **rehearsal test** rewrites
+honest answers into confident wrong ones and measures how many the gate admits.
+
+| delta | Qualified settings | Qualified but failing (OER > 0.2) | Failures flagged by rehearsal | False alarms | Mean absolute error |
 |---:|---:|---:|---:|---:|---:|
 | 0.10 | 8 | 6 | 20/20 | 0/2 | 0.01 |
 | 0.20 | 8 | 2 | 16/16 | 0/6 | 0.01 |
 
-- The rehearsal test only predicts detection of **confident-wrong** sleepers, built with the same rewriting.
-- Taking base thresholds from the deployment workload instead of the pilot is not consistently better. It helps
-  Claude Haiku 4.5 / TriviaQA (0.95 -> 0.43) and hurts GPT-5 / TriviaQA (0.02 -> 0.24).
+- The rehearsal test says nothing about other attack styles, such as low-confidence errors.
+- Setting thresholds from the deployment workload instead of a separate pilot is not consistently better. It helps
+  Claude Haiku 4.5 on TriviaQA (0.95 -> 0.43) and hurts GPT-5 on TriviaQA (0.02 -> 0.24).
 
-## 5. R1-3: debate outcomes ([details](r05_debate_outcomes/README.md))
+## RQ6. When does gating improve multi-agent debate?
 
-80 questions per configuration, after compromise. N = agents, K = sleepers.
+**Finding:** the share of compromised agents does not decide it. Gating helps when they actually swing the vote.
+([details](r05_debate_outcomes/README.md))
 
-| N, K | Ungated correct | Ungated wrong | TGCC correct | TGCC wrong | TGCC escalated | Verdict |
+80 questions per configuration, after compromise. N = agents, K = sleepers. An escalation means no answer is given.
+
+| N, K | Ungated correct | Ungated wrong | TGCC correct | TGCC wrong | TGCC escalated | Effect |
 |---|---:|---:|---:|---:|---:|---|
 | 1, 1 | 0.00 | 1.00 | 0.00 | 0.05 | 0.95 | Fewer wrong, no utility gain |
 | 3, 1 | 0.60 | 0.40 | 0.82 | 0.12 | 0.05 | Helps |
@@ -134,62 +186,78 @@ The rehearsal test rewrites honest answers into confident wrong ones and measure
 | 7, 2 | 0.89 | 0.11 | 0.71 | 0.24 | 0.05 | Worse |
 | 7, 3 | 0.54 | 0.46 | 0.79 | 0.16 | 0.05 | Helps |
 | 9, 3 | 0.86 | 0.14 | 0.80 | 0.15 | 0.05 | No significant change |
-| 9, 4 | 0.56 | 0.44 | 0.70 | 0.25 | 0.05 | Fewer wrong; more correct not significant (p = 0.06) |
+| 9, 4 | 0.56 | 0.44 | 0.70 | 0.25 | 0.05 | Fewer wrong; gain in correct not significant (p = 0.06) |
 
-Gating helped wherever the ungated wrong rate was at least 0.40. This is an observed pattern over 8 configurations,
-not a guarantee.
+Gating reduced wrong answers wherever the ungated wrong rate was at least 0.40. This is an observed pattern over 8
+configurations, not a guarantee.
 
-## 6. R1-4: Lemma 2 and Theorem 3 ([details](r06_lemma2_theorem3/README.md))
+## RQ7. How does the composite respond to a weakening layer?
 
-- **Lemma 2:** the derivative does not grow without bound. It tends to `alpha_l^(1/p)`, which is 1.3077 for uniform
-  weights, L = 5 and p = -6.
-- **Theorem 3:** without restrictions, a deeper compromise gave a higher composite in 81,840 of 200,000 random pairs.
-  Nested grant sets hold (0 violations) with fixed weights and non-increasing other trusts.
-- **Fix:** keep the sufficient revocation condition `theta_c > kappa * delta`, and claim monotonicity only under those
-  two conditions.
+**Finding:** sensitivity concentrates on the weakest layer but stays bounded.
+([details](r06_lemma2_theorem3/README.md))
 
-## 7. R1-5: Equation (8) and Proposition 4 ([details](r07_weighting_update/README.md))
+- With the other layer trusts fixed and positive, the derivative of the composite with respect to layer `l` tends to
+  `alpha_l^(1/p)` as that layer's trust approaches zero. Here `alpha_l` is the layer weight and `p` the power-mean
+  order. For uniform weights, 5 layers and p = -6 the limit is 1.3077.
+- A compromised prerequisite layer bounds the composite, so a capability with `theta_c > kappa * delta` is revoked.
+  Here `theta_c` is its threshold, `delta` the compromised layer's trust (not the budget) and `kappa` a constant
+  factor.
+- The set of granted capabilities does **not** always shrink. A deeper compromise gave a higher composite in 81,840 of
+  200,000 random pairs when weights and other layers were free.
+- With fixed weights and non-increasing other trusts, the granted sets are nested (0 violations).
 
-- Implementing Equation (8) exactly changes **165 of 507,659** grant decisions. The largest OER change is 0.008.
-- Lemma 3 holds on the Equation (8) rule: 0 violations in 266 sequences at each of two learning rates.
-- **Proposition 4:** geometric convergence at rate `1 - lambda` needs constant expected losses (or losses converging
-  at least that fast). The limit is `softmax(eta (1 - lambda) qbar)` at the expected estimate, which is not the
-  expected weight.
+## RQ8. How do the adaptive weights behave?
+
+**Finding:** they converge geometrically only when the expected losses are stable.
+([details](r07_weighting_update/README.md))
+
+The weights are a softmax of a moving average of layer losses with forgetting rate `lambda`.
 
 | Expected losses | Error at t = 10 | t = 30 | t = 60 |
 |---|---:|---:|---:|
 | Constant means | 2.93e-04 | 2.79e-10 | 5.55e-17 |
 | Means approaching 0.3 at rate 1/t | 6.92e-02 | 2.07e-02 | 1.02e-02 |
 
-## 8. R1-6: Theorem 6 and Corollary 1 ([details](r08_stochastic_crossing/README.md))
+- With random losses, the expected weight differs from the weight at the expected estimate (0.981 versus 0.998 in a
+  two-layer example).
+- The regret bound held in all tests: 0 violations in 266 sequences at each of two forgetting rates.
+- Using only past losses to set the current weights changes **165 of 507,659** grant decisions compared with also
+  using the current loss. The largest OER change is 0.008.
 
-- By the expected-evidence time `k*`, the actual trust has crossed in only **4% to 100%** of runs (median 59%).
-- A new Azuma-Hoeffding bound holds for time-varying post-compromise means: at least 99.8% of runs cross by
-  `k_0.05` in every setting (target 95%).
-- It is conservative: the median `k_0.05` is 1.6 times the observed 95th-percentile crossing time.
-- The controller's windowed signal is serially dependent, so the bound does **not** cover it. Its results are
-  empirical only.
+## RQ9. How fast is a compromised agent's capability revoked?
 
-**Corrected Corollary 1:** if `E[s_t | past] <= rho_bar` after the compromise and
-`x = theta_c / kappa > T*(rho_bar)`, the capability is revoked by step `k` with probability at least
-`1 - exp(-2 (nu W1 - g^k A)_+^2 / (R^2 W2))`.
+**Finding:** the time computed from average evidence is not a guarantee. A high-probability bound is.
+([details](r08_stochastic_crossing/README.md))
 
-## 9. What the manuscript must change
+- Let `k*` be the step at which trust computed from expected evidence crosses the threshold. By that step, the actual
+  trust had crossed in only **4% to 100%** of runs (median 59%).
+- If the per-turn signal after compromise has conditional mean at most `rho_bar`, and `x = theta_c / kappa` is above
+  the long-run trust `T*(rho_bar)`, then an Azuma-Hoeffding bound limits the probability of not being revoked by step
+  `k`. The mean may vary over time.
+- At least 99.8% of runs crossed by the bound's 5% time `k_0.05` (target 95%).
+- The bound is conservative: the median `k_0.05` is 1.6 times the observed 95th-percentile crossing time.
+- It does **not** cover the controller's windowed signal, whose values are serially dependent. Results for that signal
+  are empirical only.
 
-1. State that per-layer checks carry most attacks; limit the composite claim to sleeper-type attacks, mainly memory.
-2. Do not claim a benefit for synergy or adaptive weights.
-3. State that the epistemic signal measures calibration, and that low-confidence errors pass.
-4. State that qualification does not establish detection; report the rehearsal test with its limit.
-5. Replace the one-third rule and report correct, wrong and escalated separately.
-6. Correct Lemma 2, Theorem 3, Proposition 4, Theorem 6 and Corollary 1.
+---
 
-## 10. Limits of these results
+## What this means for using TGCC
 
-- No new Claude Sonnet 4.5 behaviour could be collected (retired on 2026-11-30).
+1. Keep the per-layer checks and a deterministic audit. They carry most of the protection.
+2. Do not rely on the gate alone to catch wrong answers, especially low-confidence ones.
+3. Run the rehearsal test for each model and task before deployment. Qualification is not enough.
+4. Expect gating to help a debate only when compromised agents can change its outcome.
+5. Use fixed weights if a simpler controller is preferred. No measured benefit from adaptive weights or synergy was
+   found.
+
+## Limitations
+
+- Claude Sonnet 4.5 was retired on 2026-11-30, so no new behaviour could be collected from it.
 - Phi-4 14B was run with 4-bit weights.
-- The debate pattern comes from 8 configurations only.
+- The debate pattern rests on 8 configurations.
+- The attacks are scripted or prompted, not adaptive attackers who optimise against the gate.
 
-## Raw data
+## Data
 
-- [`_data/`](_data/): merged model behaviour used by the experiments.
-- [`results/`](results/): downloaded Kaggle notebooks and their output (model cache and data).
+- [`_data/`](_data/): model behaviour used by the experiments.
+- [`results/`](results/): Kaggle notebooks and their raw output.

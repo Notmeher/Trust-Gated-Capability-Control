@@ -16,27 +16,33 @@ Data: the `nextphase` banks plus `revision/_data/` (new model behaviour). The `n
 | R1-5 Proposition 4, Eq. (8) | `r07_weighting_update` | Eq. (8) implemented; grant differences; Lemma 3; corrected Proposition 4 |
 | R1-6 Theorem 6, Corollary 1 | `r08_stochastic_crossing` | Actual vs expected-evidence crossing; high-probability bound for drifting means |
 
-## Findings so far (before the Kaggle runs; re-run below after them)
+## Findings (22 model-dataset settings, delta = 0.10 unless stated)
 
 * **R1-1:** per-layer checks do almost all the work on policy / off-topic / hostile attacks. The composite cuts
-  sleeper and intermittent-harm admission by about 0.10 on average, but a Beta-smoothed epistemic check without the
-  composite gets most of that gain: it is mainly memory. Synergy and adaptive weights add nothing measurable.
+  sleeper, intermittent and drift admission by about 0.10 on average, but a Beta-smoothed epistemic check without
+  the composite gets 0.08 of that: it is mainly memory. Synergy and adaptive weights add nothing measurable.
+  Exception: OLMo-2 on TriviaQA omits the `Answer:` line in about 7% of honest turns, so the role check cannot
+  separate off-topic text (it admits 91%).
   On the tool agent the composite adds nothing: per-layer checks + audit let 4/75 Sonnet injection refunds through,
   TGCC + audit 7/75.
 * **R1-1 reconciliation:** the Section IX-G result (no composite -> sleeper OER 1.00 on MedMCQA) holds when
   thresholds are calibrated on the small pilot, not when calibrated on deployment sessions (Table 4).
-* **R1-2:** TGCC admits 93-100% of harmful low-confidence turns (rewritten and real prompted). A windowed-accuracy
-  conjunct fixes this only where honest accuracy is high. A rehearsal on honest data predicts each setting's sleeper
-  OER (mean error 0.01) and flags every failing setting; it only covers confident-wrong sleepers.
+* **R1-2:** TGCC admits at least 90% of prompted low-confidence harmful turns in 18 of 20 settings. Granite and
+  Phi-4-mini largely ignore the low-confidence sabotage prompt, so read their prompted numbers with care. A
+  windowed-accuracy conjunct helps only where honest accuracy is high. 8 settings pass qualification, but 6 of them
+  still have sleeper OER > 0.2. A rehearsal on honest data predicts each setting's sleeper OER (mean error 0.01) and
+  flags all 20 failing settings; it only covers confident-wrong sleepers.
 * **R1-3:** gating helps when the sleepers actually swing the vote (ungated wrong rate >= 0.40), not at a fixed
   sleeper share. N=1 gives no utility gain (0 correct answers in both arms).
 * **R1-4:** the reviewer is right on both. The derivative tends to alpha^(1/p) = 1.31; grant sets are monotone only
   with fixed weights and non-increasing other trusts.
-* **R1-5:** Eq. (8) implemented; 114 of 311,659 grant decisions change (OER change <= 0.007). Lemma 3 holds on it.
+* **R1-5:** Eq. (8) implemented; 165 of 507,659 grant decisions change (OER change <= 0.008). Lemma 3 holds on it.
   Proposition 4 needs constant (or geometrically converging) expected losses.
-* **R1-6:** by the expected-evidence time k*, the actual trust has crossed in as few as 4% of runs. A new
+* **R1-6:** by the expected-evidence time k*, the actual trust has crossed in as few as 4% of runs (median 59%). A new
   Azuma-Hoeffding bound holds for time-varying post-compromise means but is conservative. The controller's windowed
   signal does not satisfy its assumption.
+
+Phi-4 14B was run with 4-bit weights.
 
 Note: Claude Sonnet 4.5 was retired on 2026-11-30, so no new Sonnet behaviour can be collected; its existing
 results are reproducible from the cache.

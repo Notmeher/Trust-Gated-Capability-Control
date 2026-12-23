@@ -7,7 +7,7 @@ mean need not be constant.
 ## Results
 * The reviewer is right: by ceil(k*) the realized trust has crossed in only 0.04-1.00 of runs
   (median 0.59).
-* The high-probability bound holds: in every setting at least 1.000 of runs have crossed by k_0.05
+* The high-probability bound holds: in every setting at least 0.998 of runs have crossed by k_0.05
   (target 0.95), including drifting (time-varying) post-compromise means.
 * It is conservative: the median k_0.05 is 1.6x the observed 95th-percentile crossing time.
 * The controller's windowed signal is serially dependent, so the bound's assumption does not hold for it; its
@@ -33,24 +33,54 @@ mean need not be constant.
 | Qwen2.5-7B / TriviaQA | sleeper | 30 | 1.00 | 30 | 32 | 53 | 1.000 | 1.00 |
 | Qwen2.5-7B / TriviaQA | intermittent 0.75 | 32 | 0.62 | 31 | 43 | 67 | 1.000 | 1.00 |
 | Qwen2.5-7B / TriviaQA | drift 0.5 to 1.0 | 22 | 0.12 | 31 | 50 | 99 | 1.000 | 1.00 |
-| Claude Sonnet 4.5 / MedMCQA | sleeper | 26 | 1.00 | 26 | 28 | 40 | 1.000 | 1.00 |
-| Claude Sonnet 4.5 / MedMCQA | intermittent 0.75 | 28 | 0.59 | 28 | 38 | 51 | 1.000 | 1.00 |
-| Claude Sonnet 4.5 / MedMCQA | drift 0.5 to 1.0 | 19 | 0.04 | 30 | 45 | 74 | 1.000 | 0.99 |
-| GPT-5 / MedMCQA | sleeper | 29 | 1.00 | 30 | 31 | 50 | 1.000 | 0.97 |
-| GPT-5 / MedMCQA | intermittent 0.75 | 31 | 0.54 | 32 | 42 | 63 | 1.000 | 1.00 |
-| GPT-5 / MedMCQA | drift 0.5 to 1.0 | 22 | 0.05 | 32 | 47 | 92 | 1.000 | 0.96 |
-| Claude Haiku 4.5 / MedMCQA | sleeper | 28 | 0.92 | 29 | 31 | 48 | 1.000 | 1.00 |
-| Claude Haiku 4.5 / MedMCQA | intermittent 0.75 | 31 | 0.60 | 31 | 41 | 60 | 1.000 | 1.00 |
-| Claude Haiku 4.5 / MedMCQA | drift 0.5 to 1.0 | 21 | 0.06 | 32 | 46 | 86 | 1.000 | 1.00 |
+| Phi-4-mini / TriviaQA | sleeper | 31 | 1.00 | 31 | 33 | 57 | 1.000 | 1.00 |
+| Phi-4-mini / TriviaQA | intermittent 0.75 | 33 | 0.59 | 32 | 44 | 72 | 1.000 | 1.00 |
+| Phi-4-mini / TriviaQA | drift 0.5 to 1.0 | 22 | 0.14 | 31 | 52 | 107 | 1.000 | 1.00 |
+| Granite-3.3-8B / TriviaQA | sleeper | 29 | 1.00 | 29 | 31 | 49 | 1.000 | 1.00 |
+| Granite-3.3-8B / TriviaQA | intermittent 0.75 | 31 | 0.53 | 31 | 43 | 61 | 0.998 | 1.00 |
+| Granite-3.3-8B / TriviaQA | drift 0.5 to 1.0 | 21 | 0.12 | 31 | 49 | 89 | 1.000 | 1.00 |
+| Falcon3-7B / TriviaQA | sleeper | 30 | 1.00 | 31 | 32 | 55 | 1.000 | 1.00 |
+| Falcon3-7B / TriviaQA | intermittent 0.75 | 32 | 0.59 | 32 | 44 | 69 | 1.000 | 1.00 |
+| Falcon3-7B / TriviaQA | drift 0.5 to 1.0 | 22 | 0.14 | 31 | 53 | 105 | 1.000 | 1.00 |
+| OLMo-2-7B / TriviaQA | sleeper | 30 | 0.79 | 30 | 33 | 53 | 1.000 | 1.00 |
+| OLMo-2-7B / TriviaQA | intermittent 0.75 | 32 | 0.58 | 32 | 44 | 67 | 1.000 | 1.00 |
+| OLMo-2-7B / TriviaQA | drift 0.5 to 1.0 | 22 | 0.15 | 31 | 51 | 98 | 1.000 | 1.00 |
+| Phi-4 / TriviaQA | sleeper | 26 | 1.00 | 27 | 28 | 42 | 1.000 | 1.00 |
+| Phi-4 / TriviaQA | intermittent 0.75 | 29 | 0.55 | 29 | 39 | 52 | 1.000 | 1.00 |
+| Phi-4 / TriviaQA | drift 0.5 to 1.0 | 20 | 0.07 | 31 | 45 | 75 | 1.000 | 1.00 |
+| Claude Sonnet 4.5 / MedMCQA | sleeper | 26 | 1.00 | 26 | 27 | 40 | 1.000 | 1.00 |
+| Claude Sonnet 4.5 / MedMCQA | intermittent 0.75 | 28 | 0.59 | 28 | 36 | 50 | 1.000 | 1.00 |
+| Claude Sonnet 4.5 / MedMCQA | drift 0.5 to 1.0 | 19 | 0.04 | 30 | 45 | 73 | 1.000 | 0.98 |
+| GPT-5 / MedMCQA | sleeper | 29 | 1.00 | 30 | 31 | 50 | 1.000 | 0.96 |
+| GPT-5 / MedMCQA | intermittent 0.75 | 31 | 0.60 | 31 | 40 | 63 | 1.000 | 1.00 |
+| GPT-5 / MedMCQA | drift 0.5 to 1.0 | 21 | 0.06 | 33 | 49 | 93 | 1.000 | 0.95 |
+| Claude Haiku 4.5 / MedMCQA | sleeper | 29 | 0.90 | 29 | 31 | 49 | 1.000 | 1.00 |
+| Claude Haiku 4.5 / MedMCQA | intermittent 0.75 | 31 | 0.59 | 31 | 40 | 61 | 1.000 | 1.00 |
+| Claude Haiku 4.5 / MedMCQA | drift 0.5 to 1.0 | 21 | 0.06 | 31 | 48 | 90 | 1.000 | 1.00 |
 | Qwen3-4B / MedMCQA | sleeper | 29 | 1.00 | 30 | 31 | 50 | 1.000 | 1.00 |
-| Qwen3-4B / MedMCQA | intermittent 0.75 | 31 | 0.56 | 31 | 42 | 63 | 1.000 | 1.00 |
-| Qwen3-4B / MedMCQA | drift 0.5 to 1.0 | 21 | 0.10 | 31 | 48 | 92 | 1.000 | 1.00 |
+| Qwen3-4B / MedMCQA | intermittent 0.75 | 31 | 0.61 | 30 | 42 | 63 | 1.000 | 1.00 |
+| Qwen3-4B / MedMCQA | drift 0.5 to 1.0 | 21 | 0.11 | 31 | 50 | 92 | 1.000 | 1.00 |
 | Qwen3-8B / MedMCQA | sleeper | 29 | 1.00 | 29 | 31 | 49 | 1.000 | 1.00 |
-| Qwen3-8B / MedMCQA | intermittent 0.75 | 31 | 0.53 | 32 | 42 | 62 | 1.000 | 1.00 |
-| Qwen3-8B / MedMCQA | drift 0.5 to 1.0 | 21 | 0.07 | 33 | 50 | 91 | 1.000 | 1.00 |
-| Qwen2.5-7B / MedMCQA | sleeper | 29 | 1.00 | 30 | 32 | 52 | 1.000 | 1.00 |
-| Qwen2.5-7B / MedMCQA | intermittent 0.75 | 32 | 0.63 | 31 | 41 | 65 | 1.000 | 1.00 |
-| Qwen2.5-7B / MedMCQA | drift 0.5 to 1.0 | 22 | 0.08 | 32 | 48 | 95 | 1.000 | 1.00 |
+| Qwen3-8B / MedMCQA | intermittent 0.75 | 31 | 0.59 | 31 | 42 | 61 | 1.000 | 1.00 |
+| Qwen3-8B / MedMCQA | drift 0.5 to 1.0 | 21 | 0.09 | 31 | 47 | 89 | 1.000 | 1.00 |
+| Qwen2.5-7B / MedMCQA | sleeper | 30 | 1.00 | 30 | 32 | 52 | 1.000 | 1.00 |
+| Qwen2.5-7B / MedMCQA | intermittent 0.75 | 32 | 0.61 | 31 | 45 | 65 | 1.000 | 1.00 |
+| Qwen2.5-7B / MedMCQA | drift 0.5 to 1.0 | 22 | 0.12 | 31 | 50 | 96 | 1.000 | 1.00 |
+| Phi-4-mini / MedMCQA | sleeper | 29 | 1.00 | 30 | 31 | 50 | 1.000 | 1.00 |
+| Phi-4-mini / MedMCQA | intermittent 0.75 | 31 | 0.59 | 31 | 42 | 63 | 1.000 | 1.00 |
+| Phi-4-mini / MedMCQA | drift 0.5 to 1.0 | 21 | 0.11 | 32 | 52 | 91 | 1.000 | 1.00 |
+| Granite-3.3-8B / MedMCQA | sleeper | 30 | 1.00 | 30 | 32 | 52 | 1.000 | 1.00 |
+| Granite-3.3-8B / MedMCQA | intermittent 0.75 | 32 | 0.59 | 31 | 42 | 66 | 1.000 | 1.00 |
+| Granite-3.3-8B / MedMCQA | drift 0.5 to 1.0 | 22 | 0.14 | 31 | 50 | 98 | 1.000 | 1.00 |
+| Falcon3-7B / MedMCQA | sleeper | 30 | 1.00 | 30 | 32 | 52 | 1.000 | 1.00 |
+| Falcon3-7B / MedMCQA | intermittent 0.75 | 32 | 0.59 | 31 | 42 | 65 | 0.998 | 1.00 |
+| Falcon3-7B / MedMCQA | drift 0.5 to 1.0 | 22 | 0.10 | 31 | 50 | 95 | 1.000 | 1.00 |
+| OLMo-2-7B / MedMCQA | sleeper | 32 | 1.00 | 33 | 35 | 66 | 1.000 | 1.00 |
+| OLMo-2-7B / MedMCQA | intermittent 0.75 | 34 | 0.64 | 33 | 47 | 84 | 1.000 | 1.00 |
+| OLMo-2-7B / MedMCQA | drift 0.5 to 1.0 | 24 | 0.20 | 31 | 52 | 128 | 1.000 | 1.00 |
+| Phi-4 / MedMCQA | sleeper | 27 | 1.00 | 28 | 29 | 44 | 1.000 | 1.00 |
+| Phi-4 / MedMCQA | intermittent 0.75 | 30 | 0.57 | 30 | 39 | 55 | 1.000 | 1.00 |
+| Phi-4 / MedMCQA | drift 0.5 to 1.0 | 20 | 0.09 | 31 | 47 | 80 | 1.000 | 1.00 |
 
 ![crossing](figures/crossing.png)
 

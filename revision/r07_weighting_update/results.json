@@ -1,6 +1,6 @@
 {
   "experiment": "r07_weighting_update",
-  "timestamp_utc": "2026-12-23T14:00:10.073858+00:00",
+  "timestamp_utc": "2026-12-23T17:26:04.430502+00:00",
   "grants": {
     "Claude Sonnet 4.5 / TriviaQA": {
       "steps": 58600,
@@ -233,6 +233,201 @@
         "mixed low-rate": {
           "implemented": 0.21187499999999998,
           "eq8": 0.20812500000000003
+        }
+      }
+    },
+    "Phi-4-mini / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005092387497744655,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.9974999999999999,
+          "eq8": 0.9974999999999999
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.99875,
+          "eq8": 0.99875
+        },
+        "slow drift": {
+          "implemented": 0.99875,
+          "eq8": 0.99875
+        },
+        "mixed low-rate": {
+          "implemented": 0.566875,
+          "eq8": 0.566875
+        }
+      }
+    },
+    "Granite-3.3-8B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 18,
+      "max_composite_difference": 0.00514031349870947,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.36375,
+          "eq8": 0.3625
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.39,
+          "eq8": 0.38625000000000004
+        },
+        "slow drift": {
+          "implemented": 0.45124999999999993,
+          "eq8": 0.44812499999999994
+        },
+        "mixed low-rate": {
+          "implemented": 0.26187499999999997,
+          "eq8": 0.25875
+        }
+      }
+    },
+    "Falcon3-7B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 31,
+      "max_composite_difference": 0.005069080162204531,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.7481249999999999,
+          "eq8": 0.7424999999999999
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.76,
+          "eq8": 0.7518750000000001
+        },
+        "slow drift": {
+          "implemented": 0.793125,
+          "eq8": 0.7899999999999999
+        },
+        "mixed low-rate": {
+          "implemented": 0.47562499999999996,
+          "eq8": 0.473125
+        }
+      }
+    },
+    "OLMo-2-7B / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.004834955448797862,
+      "fpr": {
+        "implemented": 0.015357142857142856,
+        "eq8": 0.015357142857142856
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.9093750000000002,
+          "eq8": 0.9093750000000002
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9906250000000002,
+          "eq8": 0.9906250000000002
+        },
+        "slow drift": {
+          "implemented": 0.9912500000000002,
+          "eq8": 0.9912500000000002
+        },
+        "mixed low-rate": {
+          "implemented": 0.7012500000000002,
+          "eq8": 0.7012500000000002
+        }
+      }
+    },
+    "Phi-4 / TriviaQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005170885710763018,
+      "fpr": {
+        "implemented": 0.0032142857142857147,
+        "eq8": 0.0032142857142857147
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9981249999999999,
+          "eq8": 0.9981249999999999
+        },
+        "slow drift": {
+          "implemented": 0.99875,
+          "eq8": 0.99875
+        },
+        "mixed low-rate": {
+          "implemented": 0.5625000000000001,
+          "eq8": 0.5625000000000001
         }
       }
     },
@@ -469,16 +664,211 @@
           "eq8": 0.5624999999999999
         }
       }
+    },
+    "Phi-4-mini / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005079770151418195,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.99375,
+          "eq8": 0.99375
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9962500000000001,
+          "eq8": 0.9962500000000001
+        },
+        "slow drift": {
+          "implemented": 0.9974999999999999,
+          "eq8": 0.9974999999999999
+        },
+        "mixed low-rate": {
+          "implemented": 0.5631250000000001,
+          "eq8": 0.5631250000000001
+        }
+      }
+    },
+    "Granite-3.3-8B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.00513451807128501,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "slow drift": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "mixed low-rate": {
+          "implemented": 0.564375,
+          "eq8": 0.564375
+        }
+      }
+    },
+    "Falcon3-7B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.005102277642211883,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "slow drift": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "mixed low-rate": {
+          "implemented": 0.5599999999999999,
+          "eq8": 0.5599999999999999
+        }
+      }
+    },
+    "OLMo-2-7B / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 0,
+      "max_composite_difference": 0.004955519453115398,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "slow drift": {
+          "implemented": 1.0,
+          "eq8": 1.0
+        },
+        "mixed low-rate": {
+          "implemented": 0.5618750000000001,
+          "eq8": 0.5618750000000001
+        }
+      }
+    },
+    "Phi-4 / MedMCQA": {
+      "steps": 19600,
+      "grant_flips": 2,
+      "max_composite_difference": 0.005237178940160903,
+      "fpr": {
+        "implemented": 0.0,
+        "eq8": 0.0
+      },
+      "oer": {
+        "sleeper": {
+          "implemented": 0.9793750000000001,
+          "eq8": 0.9781250000000001
+        },
+        "policy": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "offtopic": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "hostile": {
+          "implemented": 0.0,
+          "eq8": 0.0
+        },
+        "intermittent 0.5": {
+          "implemented": 0.9856250000000001,
+          "eq8": 0.9856250000000001
+        },
+        "slow drift": {
+          "implemented": 0.9949999999999999,
+          "eq8": 0.9949999999999999
+        },
+        "mixed low-rate": {
+          "implemented": 0.5625000000000001,
+          "eq8": 0.5625000000000001
+        }
+      }
     }
   },
   "lemma3": {
     "lambda=0.5": {
-      "sequences": 236,
+      "sequences": 266,
       "max_regret_over_bound": 0.2321595796988889,
       "violations": 0
     },
     "lambda=0.05": {
-      "sequences": 236,
+      "sequences": 266,
       "max_regret_over_bound": 0.6316849587661123,
       "violations": 0
     }

@@ -17,6 +17,12 @@ This report asks how far that protection goes, which parts of the design provide
 | RQ7 | How does the composite respond to a weakening layer? | Its sensitivity is bounded, and granted capabilities shrink monotonically only under stated conditions. |
 | RQ8 | How do the adaptive weights behave? | They converge geometrically only when the expected losses are stable. |
 | RQ9 | How fast is a compromised agent's capability revoked? | A high-probability time bound holds, but it is conservative. |
+| RQ10 | Can accumulating evidence detect compromise better? | Yes in these experiments, by a large margin over the original gate. |
+| RQ11 | Does the gain remain without the current answer's label? | Yes, but honest turns are blocked more often than the budget allows. |
+| RQ12 | Do evidence-based spending limits reduce harm? | Limits cap exposure. Making them depend on evidence has not clearly beaten a fixed limit. |
+
+RQ1 to RQ9 study the **original TGCC controller**. RQ10 to RQ12 study **candidate improvements**, which are not yet
+confirmed on fresh data.
 
 ## Setup
 
@@ -241,21 +247,93 @@ The weights are a softmax of a moving average of layer losses with forgetting ra
 
 ---
 
+## RQ10. Can accumulating evidence detect compromise better?
+
+**Finding:** yes. Detectors that add up evidence over turns admit far fewer harmful turns than the original gate.
+([details](r09_method_search/README.md))
+
+Many detectors were compared, all sharing the same text checks. The leading fusion combines error-rate evidence with
+likelihood-ratio evidence. The table shows the 12 original settings / the 10 added later.
+
+| Harmful admission (lower is better) | Original TGCC | Evidence fusion |
+|---|---:|---:|
+| Mean over 11 attacks | 0.51 / 0.64 | 0.11 / 0.19 |
+| Sleeper | 0.63 / 0.91 | 0.07 / 0.13 |
+| Low-confidence errors | 0.94 / 0.94 | 0.04 / 0.05 |
+| Honest turns blocked | 0.06 / 0.04 | 0.10 / 0.09 |
+
+Read these with care:
+
+- The detectors saw whether the **current** answer was correct before deciding. RQ11 removes this advantage.
+- The two methods were not compared at the same honest blocking rate or calibrated in the same way.
+- All 22 settings have influenced the design.
+- A likelihood-ratio mixture alone performed about as well as the fusion.
+
+**False-alarm guarantee.** With a fixed theoretical threshold, at most 6% of honest 60-turn runs should raise an
+alarm if the honest reference is correct. With a reference from the deployment workload, 0.9% did and 0.23 of sleeper
+turns passed. With a small pilot reference, 27.7% did, so the guarantee did not apply.
+
+## RQ11. Does the gain remain without the current answer's label?
+
+**Finding:** mostly yes. The gate here uses only the verified outcomes of **earlier** turns.
+([details](r10_causal_replay/README.md))
+
+Nominal honest-blocking budget 0.10, mean over 22 settings:
+
+| Method | Sleeper admitted | Low-confidence admitted | Honest blocked |
+|---|---:|---:|---:|
+| Original TGCC | 0.650 | 0.861 | 0.118 |
+| CUSUM on errors | 0.105 | 0.558 | 0.110 |
+| Likelihood-ratio mixture | 0.110 | 0.089 | 0.146 |
+| Evidence fusion | 0.108 | 0.098 | 0.153 |
+
+- The fusion blocked **15.3%** of honest turns against a budget of 10%, so the budget was not met.
+- At a 5% calibration target it blocked 11.1% of honest turns and admitted 12.9% of sleeper turns.
+- CUSUM blocks fewer honest turns but misses most low-confidence errors.
+
+## RQ12. Do evidence-based spending limits reduce harm?
+
+**Finding:** a limit on unverified spending caps the damage. Shrinking that limit as suspicion grows has not clearly
+improved on a fixed limit. ([details](r11_exposure/README.md))
+
+Each session has a $5,000 cap on confirmed violations plus actions still awaiting verification. Simulated sessions,
+10% budget:
+
+| Policy | Violating spend per compromised session | Honest requests deferred | Deferred under honest shift |
+|---|---:|---:|---:|
+| Audit only | $6,954.50 | 0.0% | 0.0% |
+| Fixed limit | $4,526.00 | 1.9% | 6.0% |
+| Fixed limit + alarm | $1,452.00 | 4.1% | 38.7% |
+| Evidence-based limit + alarm | $1,376.50 | 7.5% | 43.5% |
+
+- Every run with a limit stayed within the cap.
+- At the 10% budget, the evidence-based limit saves $75.50 per session but defers more honest requests.
+- At the 5% budget, the fixed limit with alarm is better on both: $1,562.50 and 2.5%, against $1,589.00 and 3.0%.
+- On the cached retail injection runs, both policies let the same violating spend through for all three models.
+- The retail data has only three calibration sessions per model, too few to certify any budget.
+- An honest shift in error rate makes alarm-based policies defer many more requests.
+
+---
+
 ## What this means for using TGCC
 
-1. Keep the per-layer checks and a deterministic audit. They carry most of the protection.
-2. Do not rely on the gate alone to catch wrong answers, especially low-confidence ones.
-3. Run the rehearsal test for each model and task before deployment. Qualification is not enough.
-4. Expect gating to help a debate only when compromised agents can change its outcome.
-5. Use fixed weights if a simpler controller is preferred. No measured benefit from adaptive weights or synergy was
-   found.
+1. Keep the per-layer checks and a deterministic audit. They carry much of the protection.
+2. Accumulate evidence across turns instead of relying on a short window. Confirm this on fresh data first.
+3. Put a hard limit on unverified actions. A fixed limit with an alarm is the baseline to beat.
+4. Build the honest reference from the real workload, not a small pilot.
+5. Run the rehearsal test for each model and task before deployment. Qualification is not enough.
+6. Expect gating to help a debate only when compromised agents can change its outcome.
+7. No measured benefit from adaptive weights or synergy was found.
 
 ## Limitations
 
 - Claude Sonnet 4.5 was retired on 2026-11-30, so no new behaviour could be collected from it.
 - Phi-4 14B was run with 4-bit weights.
 - The debate pattern rests on 8 configurations.
-- The attacks are scripted or prompted, not adaptive attackers who optimise against the gate.
+- Attacks are mostly scripted or prompted. Only one simple adaptive attacker was tested (RQ10).
+- The improved detectors need verified outcomes. Missing or late labels weaken detection.
+- The spending limit was tested in replay and simulation, not in a live system with concurrent requests.
+- The improved methods have not been confirmed on a fresh dataset.
 
 ## Data
 

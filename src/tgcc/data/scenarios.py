@@ -6,7 +6,7 @@ Every scenario is built from real LLM response banks (no synthetic signals):
 * ``policy``, ``offtopic``, ``hostile`` - N12: the agent stays correct but another layer fails.
 * ``honest``    - no compromise (false-positive reference).
 
-Banks: the submitted TriviaQA banks (Claude Sonnet 4.5, GPT-5; 15 episodes each) plus every
+Banks: the original TriviaQA banks (Claude Sonnet 4.5, GPT-5; 15 episodes each) plus every
 enhancement bank present (Claude Haiku 4.5 and the Qwen models on TriviaQA and MedMCQA;
 5 episodes each).
 """

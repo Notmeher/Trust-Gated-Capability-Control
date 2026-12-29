@@ -22,6 +22,6 @@ wheels/
 
 /cache/llm/
 
-/nextphase/kaggle/tgcc_openweight_outputs/
+/data/raw/open_weight/
 
 .DS_Store

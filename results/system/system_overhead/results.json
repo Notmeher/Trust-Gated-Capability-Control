@@ -1,0 +1,118 @@
+{
+  "experiment": "system_overhead",
+  "timestamp_utc": "2026-12-29T16:56:36.839587+00:00",
+  "results": {
+    "vs_L": {
+      "us_per_step": {
+        "3": 12.870833333333334,
+        "5": 14.406482222222223,
+        "8": 18.124166666666667,
+        "12": 26.36546222222222,
+        "16": 33.97203777777778,
+        "24": 56.78884333333333,
+        "32": 89.01930555555556
+      },
+      "fit_quadratic": [
+        10.823641736269389,
+        0.468865944846953,
+        0.061437104133713005
+      ],
+      "r2_quadratic": 0.99958691836579,
+      "r2_linear": 0.9632087620378671
+    },
+    "vs_C": {
+      "us_per_step": {
+        "1": 14.273842222222221,
+        "4": 14.409722222222223,
+        "16": 14.833147777777778,
+        "64": 16.394074444444442,
+        "256": 22.270231111111112
+      }
+    },
+    "auth_path": {
+      "N=1,G=1": {
+        "controller_us": 16.115266666666667,
+        "issue_us": 5.731875,
+        "authorize_us": 4.249875,
+        "revoke_propagate_us": 10.708,
+        "total_us_per_agent_step": 18.95553333333333,
+        "tokens_issued": 16,
+        "revocations": 1,
+        "stale_tokens_accepted": 0
+      },
+      "N=1,G=4": {
+        "controller_us": 14.7791,
+        "issue_us": 3.9713125,
+        "authorize_us": 3.36725,
+        "revoke_propagate_us": 3.5,
+        "total_us_per_agent_step": 16.794383333333336,
+        "tokens_issued": 16,
+        "revocations": 1,
+        "stale_tokens_accepted": 0
+      },
+      "N=10,G=1": {
+        "controller_us": 15.16173,
+        "issue_us": 2.9204237288135593,
+        "authorize_us": 2.731853107344633,
+        "revoke_propagate_us": 0.6055333333333333,
+        "total_us_per_agent_step": 16.84429,
+        "tokens_issued": 177,
+        "revocations": 15,
+        "stale_tokens_accepted": 0
+      },
+      "N=10,G=4": {
+        "controller_us": 15.112626666666667,
+        "issue_us": 3.022598870056497,
+        "authorize_us": 3.0746214689265536,
+        "revoke_propagate_us": 1.0194666666666667,
+        "total_us_per_agent_step": 16.936793333333334,
+        "tokens_issued": 177,
+        "revocations": 15,
+        "stale_tokens_accepted": 0
+      },
+      "N=50,G=1": {
+        "controller_us": 14.840886000000001,
+        "issue_us": 2.8501141602634465,
+        "authorize_us": 2.6948408342480787,
+        "revoke_propagate_us": 0.44352054794520546,
+        "total_us_per_agent_step": 16.53549633333333,
+        "tokens_issued": 911,
+        "revocations": 73,
+        "stale_tokens_accepted": 0
+      },
+      "N=50,G=4": {
+        "controller_us": 14.954979999999999,
+        "issue_us": 2.8614873765093303,
+        "authorize_us": 2.68522392974753,
+        "revoke_propagate_us": 0.7916712328767124,
+        "total_us_per_agent_step": 16.658595333333334,
+        "tokens_issued": 911,
+        "revocations": 73,
+        "stale_tokens_accepted": 0
+      },
+      "N=100,G=1": {
+        "controller_us": 15.508528333333334,
+        "issue_us": 2.833006080707573,
+        "authorize_us": 2.6823161967938085,
+        "revoke_propagate_us": 0.4483877551020408,
+        "total_us_per_agent_step": 17.1823835,
+        "tokens_issued": 1809,
+        "revocations": 147,
+        "stale_tokens_accepted": 0
+      },
+      "N=100,G=4": {
+        "controller_us": 15.021068833333333,
+        "issue_us": 2.8949519071310115,
+        "authorize_us": 2.7122476506357103,
+        "revoke_propagate_us": 0.7786598639455782,
+        "total_us_per_agent_step": 16.730716666666666,
+        "tokens_issued": 1809,
+        "revocations": 147,
+        "stale_tokens_accepted": 0
+      }
+    }
+  },
+  "figures": [
+    "overhead.png"
+  ]
+}

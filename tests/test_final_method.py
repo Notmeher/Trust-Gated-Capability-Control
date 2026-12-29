@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from tgcc.final import method as M
+from tgcc import method as M
 
 
 class FinalMethodTests(unittest.TestCase):

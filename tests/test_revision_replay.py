@@ -2,10 +2,9 @@ import unittest
 
 import numpy as np
 
-from tgcc.revision import common as C
-from tgcc.revision import r09_method_search as R
-from tgcc.revision import r10_causal_replay as causal
-from tgcc.revision import r11_exposure as exposure
+from tgcc.experiments.detection import detector_search as R, causal_replay as causal
+from tgcc.experiments.applications import exposure_limits as exposure
+from tgcc.evaluation import replay as C
 
 
 class ReplayTests(unittest.TestCase):

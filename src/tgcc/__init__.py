@@ -1,15 +1,16 @@
 """Trust-Gated Capability Control (TGCC).
 
-Core controller and the experiments (``tgcc.nextphase``) for the paper
-"Trust-Gated Capability Control: An Operational Framework for Breaking the
-Trust-Vulnerability Paradox in Multi-Agent LLM Systems".
+``method``       the final TGCC controller.
+``gate``         the composite trust gate studied first, and the per-layer probes.
+``experiments``  all experiments, grouped by research topic.
+``llm``, ``data``, ``evaluation``  model access, datasets and streams, metrics and replay protocol.
 """
 
-from tgcc.controller import TGCCController, LayerState
-from tgcc.beta_belief import BetaBelief
-from tgcc.synergy import synergy_operator, DEFAULT_COUPLING
-from tgcc.composite import power_mean_composite
-from tgcc.hedge import HedgeWeights
+from tgcc.gate.controller import TGCCController, LayerState
+from tgcc.gate.beta_belief import BetaBelief
+from tgcc.gate.synergy import synergy_operator, DEFAULT_COUPLING
+from tgcc.gate.composite import power_mean_composite
+from tgcc.gate.hedge import HedgeWeights
 
 __all__ = [
     "TGCCController",

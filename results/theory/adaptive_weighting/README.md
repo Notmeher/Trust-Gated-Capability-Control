@@ -1,5 +1,8 @@
 # Adaptive layer weighting
 
+## Question
+What regret guarantee holds for the EWMA + softmax update, and does adaptive weighting matter against fixed weights?
+
 ## The update and the corrected lemma
 The weighting is exponential weights on *discounted* cumulative layer losses q_t = 1 - T_t in [0,1]^L,
 with discount beta = 1 - lam and effective rate eta' = eta * lam. The loss of a weighting, <alpha, q_t>,

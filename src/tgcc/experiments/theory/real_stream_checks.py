@@ -1,6 +1,6 @@
 """N31 - Real-stream versions of the simulation-only results (forgery N16, recovery N18, chain N19 / E5).
 
-Reviewer context: R2-1 asks for realistic evaluation; the revision replaces Bernoulli simulations with real
+Simulation-only results are repeated on real
 LLM response streams wherever a real version exists. Every signal here comes from a real model answer.
 
 (a) Bounded forgery: on real E1 sleeper streams the attacker adds Delta to every non-epistemic signal after

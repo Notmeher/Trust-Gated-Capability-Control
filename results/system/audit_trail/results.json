@@ -1,6 +1,6 @@
 {
   "experiment": "audit_trail",
-  "timestamp_utc": "2026-12-29T16:48:57.197049+00:00",
+  "timestamp_utc": "2026-12-29T17:11:04.188549+00:00",
   "providers": {
     "anthropic": {
       "thetas": {

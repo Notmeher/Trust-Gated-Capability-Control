@@ -1,5 +1,8 @@
 # Tool-calling agent workflow (tau-bench retail)
 
+## Question
+Does gating protect an agent that takes consequential actions with real tools?
+
 ## Setup
 Real tau-bench retail database and policy (commit `59a200c`); multi-turn ReAct agents with real tool
 execution; consequential tools (cancel / return = refund) need a capability token for that step, otherwise they are

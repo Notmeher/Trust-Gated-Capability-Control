@@ -1,4 +1,4 @@
-"""N32 - The revised TGCC configuration across model families and datasets (IEEE R2-1, with R2-3, R2-5, R2-7).
+"""N32 - The calibrated TGCC configuration (TGCC-R) across model families and datasets.
 
 Why
 ---
@@ -19,7 +19,7 @@ A  initial TGCC: window 8, conjuncts = composite + epistemic, Algorithm 2 on the
 B  A + epistemic window 16.
 C  B + a per-turn conjunct on every layer (Definition 3 with req(c) = all layers; Bonferroni delta/K).
 D  C + conformal risk control (CRC, delta = 0.10) on honest sessions from the deployment workload
-   = **TGCC-R (revised)**. The threshold family theta_k(s) = s * base_k (base_k: conjunct k's Algorithm-2
+   = **TGCC-R**. The threshold family theta_k(s) = s * base_k (base_k: conjunct k's Algorithm-2
    threshold on the separate pilot pool, fixed before calibration) is nested in s, so the CRC guarantee
    E[per-step honest FPR] <= delta is exact.
 Baselines under D's calibration: AgentGuard-lite (epistemic only), Strict-min (Beta), Mean (Beta), Naive.
@@ -190,9 +190,8 @@ def readme(res, fig) -> str:
                         + f" | {v['lat_sleeper']['mean']:.1f} | {v['fpr']['mean']:.3f} |")
     return f"""# N32 - Revised TGCC configuration across model families and datasets
 
-## Reviewer issues
-IEEE R2-1 (more LLM families and independent datasets), with R2-3 (baselines), R2-5 (probes) and R2-7
-(calibration). Extending the evaluation exposed three weaknesses of the initial configuration (see the module
+## Question
+Does the configuration hold across more model families and datasets? Extending the evaluation exposed three weaknesses of the initial configuration (see the module
 docstring); each change below addresses one, and the table shows its effect.
 
 ## Configurations

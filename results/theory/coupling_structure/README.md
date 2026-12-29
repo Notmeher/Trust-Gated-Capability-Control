@@ -1,5 +1,8 @@
 # Coupling structure under TGCC-R
 
+## Question
+The coupling matrix is hand-specified. Does its structure, not only its overall strength, matter?
+
 ## Method
 TGCC-R (pilot-selected window, all-layer conjuncts, CRC delta = 0.10) on every real bank, with 26 matrices from `parameter_sensitivity`,
 the matrix learned in simulation (`learned_coupling`), a matrix **learned from real traces of the other dataset** (no leakage),

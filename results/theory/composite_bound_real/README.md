@@ -1,10 +1,13 @@
 # Proposition 1 on real streams
 
+## Question
+Proposition 1 uses the ratio of expected pseudo-counts. How far is that from the expected trust?
+
 ## Result
 On every layer of every real honest stream (after a 199-step burn-in), the expected trust E[T] = E[a/(a+b)]
 is within **0.0226** of the closed form T*(rho_hat) (mean 0.0029); the "ratio of expectations"
-gap the reviewer points to is at most **0.00749** and follows its second-order (delta-method) value. The
-revised proposition states T* as the fixed point of the expected-evidence recursion and bounds the gap by the
+gap is at most **0.00749** and follows its second-order (delta-method) value. The
+proposition therefore states T* as the fixed point of the expected-evidence recursion and bounds the gap by the
 delta-method term, which is O(1 - gamma).
 
 | Stream | Layer | steps | rho_hat | T*(rho_hat) | E[T] | abs. error | E[a/n] - E[a]/E[n] | delta-method |

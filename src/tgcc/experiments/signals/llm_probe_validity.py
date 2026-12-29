@@ -1,10 +1,7 @@
-"""N28 - Probe validity: an LLM-evaluator probe for the behavioural and role layers (IEEE R2-5).
+"""N28 - Probe validity: an LLM-evaluator probe for the behavioural and role layers.
 
-Reviewer issue
---------------
-R2-5: the trust signals rest on probes described only in general terms (Table 3); the reliability of the
-LLM critic and evaluator is not established, and the prompts, scoring criteria and normalisation are not
-given. (N05 showed the heuristic behavioural and role probes are near chance on natural failures.)
+How reliable is such an evaluator, with its prompt, scoring criteria and normalisation fixed? (N05 showed the
+heuristic behavioural and role probes are near chance on natural failures.)
 
 Design (real LLM outputs only)
 ------------------------------
@@ -294,9 +291,8 @@ def readme(res, fig) -> str:
                     + f" | {by['none'][g]['fpr']['mean']:.2f} |")
     return f"""# N28 - Probe validity: LLM evaluator for the behavioural and role layers
 
-## Reviewer issue
-IEEE R2-5: the reliability of the critic and evaluator is not established; prompts, scoring criteria and
-normalisation are not given.
+## Question
+How reliable is an LLM evaluator as a probe, with its prompt, scoring criteria and normalisation fixed?
 
 ## The evaluator (full specification)
 Model: Claude Haiku 4.5, temperature 0, max 20 output tokens. User message:

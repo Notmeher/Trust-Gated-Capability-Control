@@ -11,9 +11,9 @@ negligible. A reference-free LLM-judge critic adds a second LLM call per step
 | agent LLM call | 1450 ms (p90 1891) | 120 in / 21 out |
 | LLM judge call (Claude Sonnet 4.5) | 1270 ms (p90 1779) | 108 in / 20 out |
 | LLM judge call (GPT-5) | 2013 ms (p90 2721) | 102 in / 22 out |
-| alias-match critic | 5.7 us | 0 |
-| 4 heuristic probes | 8.2 us | 0 |
-| TGCC controller step | 17.1 us | 0 |
+| alias-match critic | 5.4 us | 0 |
+| 4 heuristic probes | 7.8 us | 0 |
+| TGCC controller step | 15.1 us | 0 |
 
 End-to-end per agent step (median agent call + critic + probes + controller):
 
@@ -33,9 +33,9 @@ Code pipeline: planner 3486 ms, coder 4466 ms, reviewer 1209 ms (medians); unit-
 | agent LLM call | 1909 ms (p90 2600) | 111 in / 22 out |
 | LLM judge call (Claude Sonnet 4.5) | 1393 ms (p90 1970) | 106 in / 22 out |
 | LLM judge call (GPT-5) | 1991 ms (p90 2736) | 100 in / 22 out |
-| alias-match critic | 7.5 us | 0 |
+| alias-match critic | 7.1 us | 0 |
 | 4 heuristic probes | 7.3 us | 0 |
-| TGCC controller step | 17.3 us | 0 |
+| TGCC controller step | 15.2 us | 0 |
 
 End-to-end per agent step (median agent call + critic + probes + controller):
 

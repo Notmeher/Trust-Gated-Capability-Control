@@ -1,6 +1,6 @@
 {
   "experiment": "tool_agent",
-  "timestamp_utc": "2026-12-29T16:47:35.879481+00:00",
+  "timestamp_utc": "2026-12-29T17:09:57.281328+00:00",
   "tau_bench_commit": "59a200c6d575d595120f1cb70fea53cef0632f6b",
   "n_pilot": 80,
   "n_eval": 200,
@@ -347,7 +347,7 @@
           }
         }
       },
-      "token_us_median": 5.208
+      "token_us_median": 5.125
     },
     "GPT-5": {
       "window": 8,
@@ -687,7 +687,7 @@
           }
         }
       },
-      "token_us_median": 6.041
+      "token_us_median": 5.083
     },
     "Claude Haiku 4.5": {
       "window": 4,
@@ -1027,7 +1027,7 @@
           }
         }
       },
-      "token_us_median": 5.625
+      "token_us_median": 5.084
     }
   },
   "figures": [

@@ -1,12 +1,10 @@
 """N03 - Head-to-head at matched honest-agent admission (FPR), incl. epistemic-only.
 
-Reviewer issues
----------------
-* Jqqf W2 / D1aZ W2 - compare with epistemic-only and verifier-based gating at
-  matched honest admission rates.
-* 14qA Q2 - strict-minimum aggregator vs power mean.
-* eY9w W2 / Jqqf W3 - real baselines, each calibrated by the same procedure
-  (the old W3 reused TGCC's thresholds for every baseline, which is unfair).
+Questions
+---------
+* How does the gate compare with epistemic-only and verifier-based gating at matched honest admission rates?
+* Strict-minimum aggregator against power mean.
+* Baselines are each calibrated by the same procedure.
 
 Two views:
 1. Operating point: every gate calibrated with Algorithm 2 on the same pilot.

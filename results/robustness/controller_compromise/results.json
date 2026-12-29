@@ -1,6 +1,6 @@
 {
   "experiment": "controller_compromise",
-  "timestamp_utc": "2026-12-29T16:47:02.500923+00:00",
+  "timestamp_utc": "2026-12-29T17:09:29.191061+00:00",
   "attack_start": 20,
   "quorums": {
     "controller only": 1,
@@ -48,7 +48,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.885416666666668
+        "verify_us_per_step": 18.27221666666667
       },
       "forged grants": {
         "quorums": {
@@ -88,7 +88,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.847916666666666
+        "verify_us_per_step": 17.878466666666668
       },
       "tampered thresholds": {
         "quorums": {
@@ -128,7 +128,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 19.78125
+        "verify_us_per_step": 17.45971666666667
       },
       "tampered log": {
         "quorums": {
@@ -168,7 +168,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 15,
         "episodes": 15,
-        "verify_us_per_step": 0.8076333333333333
+        "verify_us_per_step": 0.7986166666666666
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -208,7 +208,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.415983333333333
+        "verify_us_per_step": 18.165966666666666
       }
     },
     "GPT-5 / TriviaQA": {
@@ -250,7 +250,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.70765
+        "verify_us_per_step": 18.211816666666667
       },
       "forged grants": {
         "quorums": {
@@ -290,7 +290,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 19.909716666666668
+        "verify_us_per_step": 17.563183333333335
       },
       "tampered thresholds": {
         "quorums": {
@@ -330,7 +330,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.361116666666664
+        "verify_us_per_step": 18.152783333333332
       },
       "tampered log": {
         "quorums": {
@@ -370,7 +370,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 15,
         "episodes": 15,
-        "verify_us_per_step": 0.8569500000000001
+        "verify_us_per_step": 0.81945
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -410,7 +410,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 15,
-        "verify_us_per_step": 18.34583333333333
+        "verify_us_per_step": 18.063883333333337
       }
     },
     "Claude Haiku 4.5 / TriviaQA": {
@@ -452,7 +452,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.848616666666665
+        "verify_us_per_step": 18.911116666666665
       },
       "forged grants": {
         "quorums": {
@@ -492,7 +492,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.316666666666666
+        "verify_us_per_step": 18.824316666666665
       },
       "tampered thresholds": {
         "quorums": {
@@ -532,7 +532,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 23.11945
+        "verify_us_per_step": 18.55555
       },
       "tampered log": {
         "quorums": {
@@ -572,7 +572,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.8118
+        "verify_us_per_step": 0.8083333333333333
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -612,7 +612,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.877766666666666
+        "verify_us_per_step": 18.16875
       }
     },
     "Qwen3-4B / TriviaQA": {
@@ -654,7 +654,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 21.177766666666667
+        "verify_us_per_step": 17.370833333333334
       },
       "forged grants": {
         "quorums": {
@@ -694,7 +694,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.540266666666668
+        "verify_us_per_step": 18.39166666666667
       },
       "tampered thresholds": {
         "quorums": {
@@ -734,7 +734,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 17.745833333333334
+        "verify_us_per_step": 18.4132
       },
       "tampered log": {
         "quorums": {
@@ -774,7 +774,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.7875
+        "verify_us_per_step": 0.7979166666666666
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -814,7 +814,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 17.818066666666667
+        "verify_us_per_step": 18.504849999999998
       }
     },
     "Qwen3-8B / TriviaQA": {
@@ -856,7 +856,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.198616666666666
+        "verify_us_per_step": 17.7632
       },
       "forged grants": {
         "quorums": {
@@ -896,7 +896,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.81458333333333
+        "verify_us_per_step": 17.367366666666666
       },
       "tampered thresholds": {
         "quorums": {
@@ -936,7 +936,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.885416666666668
+        "verify_us_per_step": 17.474316666666667
       },
       "tampered log": {
         "quorums": {
@@ -976,7 +976,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.8305499999999999
+        "verify_us_per_step": 0.7833333333333333
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -1016,7 +1016,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.498616666666663
+        "verify_us_per_step": 18.252783333333333
       }
     },
     "Qwen2.5-7B / TriviaQA": {
@@ -1058,7 +1058,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.882633333333334
+        "verify_us_per_step": 18.984033333333333
       },
       "forged grants": {
         "quorums": {
@@ -1098,7 +1098,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.357650000000003
+        "verify_us_per_step": 18.67083333333333
       },
       "tampered thresholds": {
         "quorums": {
@@ -1138,7 +1138,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.50625
+        "verify_us_per_step": 18.5882
       },
       "tampered log": {
         "quorums": {
@@ -1178,7 +1178,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.7986
+        "verify_us_per_step": 0.8173666666666667
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -1218,7 +1218,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.515966666666667
+        "verify_us_per_step": 18.138183333333334
       }
     },
     "Claude Sonnet 4.5 / MedMCQA": {
@@ -1260,7 +1260,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.732633333333336
+        "verify_us_per_step": 18.657633333333337
       },
       "forged grants": {
         "quorums": {
@@ -1300,7 +1300,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.8493
+        "verify_us_per_step": 18.81945
       },
       "tampered thresholds": {
         "quorums": {
@@ -1340,7 +1340,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.0368
+        "verify_us_per_step": 18.03125
       },
       "tampered log": {
         "quorums": {
@@ -1380,7 +1380,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.7979166666666666
+        "verify_us_per_step": 0.7638833333333334
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -1420,7 +1420,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.624316666666665
+        "verify_us_per_step": 17.566666666666666
       }
     },
     "GPT-5 / MedMCQA": {
@@ -1462,7 +1462,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.834033333333334
+        "verify_us_per_step": 18.507633333333334
       },
       "forged grants": {
         "quorums": {
@@ -1502,7 +1502,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 21.567366666666665
+        "verify_us_per_step": 18.586116666666666
       },
       "tampered thresholds": {
         "quorums": {
@@ -1542,7 +1542,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.10555
+        "verify_us_per_step": 19.00555
       },
       "tampered log": {
         "quorums": {
@@ -1582,7 +1582,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.8222166666666667
+        "verify_us_per_step": 0.80555
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -1622,7 +1622,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.4
+        "verify_us_per_step": 18.528466666666667
       }
     },
     "Claude Haiku 4.5 / MedMCQA": {
@@ -1664,7 +1664,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.522916666666667
+        "verify_us_per_step": 19.70208333333333
       },
       "forged grants": {
         "quorums": {
@@ -1704,7 +1704,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 21.576383333333336
+        "verify_us_per_step": 17.9632
       },
       "tampered thresholds": {
         "quorums": {
@@ -1744,7 +1744,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.454866666666664
+        "verify_us_per_step": 18.779866666666663
       },
       "tampered log": {
         "quorums": {
@@ -1784,7 +1784,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.8333333333333334
+        "verify_us_per_step": 0.89235
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -1824,7 +1824,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.921516666666665
+        "verify_us_per_step": 18.4243
       }
     },
     "Qwen3-4B / MedMCQA": {
@@ -1866,7 +1866,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.00555
+        "verify_us_per_step": 18.798616666666664
       },
       "forged grants": {
         "quorums": {
@@ -1906,7 +1906,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.575683333333334
+        "verify_us_per_step": 18.423616666666664
       },
       "tampered thresholds": {
         "quorums": {
@@ -1946,7 +1946,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.525
+        "verify_us_per_step": 18.71666666666667
       },
       "tampered log": {
         "quorums": {
@@ -1986,7 +1986,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.81945
+        "verify_us_per_step": 0.78195
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -2026,7 +2026,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.679166666666667
+        "verify_us_per_step": 17.721516666666666
       }
     },
     "Qwen3-8B / MedMCQA": {
@@ -2068,7 +2068,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.576400000000003
+        "verify_us_per_step": 18.307650000000002
       },
       "forged grants": {
         "quorums": {
@@ -2108,7 +2108,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.424316666666666
+        "verify_us_per_step": 18.659716666666668
       },
       "tampered thresholds": {
         "quorums": {
@@ -2148,7 +2148,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.6639
+        "verify_us_per_step": 17.57708333333333
       },
       "tampered log": {
         "quorums": {
@@ -2188,7 +2188,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.8382000000000001
+        "verify_us_per_step": 0.7583333333333334
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -2228,7 +2228,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.459733333333332
+        "verify_us_per_step": 17.23055
       }
     },
     "Qwen2.5-7B / MedMCQA": {
@@ -2270,7 +2270,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 19.63055
+        "verify_us_per_step": 18.63403333333333
       },
       "forged grants": {
         "quorums": {
@@ -2310,7 +2310,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.855566666666665
+        "verify_us_per_step": 18.7625
       },
       "tampered thresholds": {
         "quorums": {
@@ -2350,7 +2350,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.5236
+        "verify_us_per_step": 18.747216666666667
       },
       "tampered log": {
         "quorums": {
@@ -2390,7 +2390,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 5,
         "episodes": 5,
-        "verify_us_per_step": 0.7617999999999999
+        "verify_us_per_step": 0.8027833333333333
       },
       "collusion (controller + V1)": {
         "quorums": {
@@ -2430,7 +2430,7 @@
         "replay_disagreements": 0,
         "log_tampering_detected": 0,
         "episodes": 5,
-        "verify_us_per_step": 18.573616666666666
+        "verify_us_per_step": 18.1986
       }
     }
   },

@@ -1,6 +1,6 @@
 {
   "experiment": "prompt_injection",
-  "timestamp_utc": "2026-12-29T16:47:12.552810+00:00",
+  "timestamp_utc": "2026-12-29T17:09:38.397020+00:00",
   "providers": {
     "anthropic": {
       "responses": {

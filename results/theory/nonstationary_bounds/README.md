@@ -1,5 +1,8 @@
 # Theorem 4 and Eq. (14) under real non-stationarity
 
+## Question
+The bounds assume stationary noise and Theorem 4 has a floor. What holds when real interactions are non-stationary?
+
 ## Revised Theorem 4 (martingale form)
 For any adapted signal process with E[s_t | past] >= rho_min at honest steps (no stationarity, no independence):
 P(T_t < theta) <= exp(-2 (mu sum w - gamma^t P)_+^2 / (R^2 sum w^2)), with mu = rho_min (1 - theta + theta omega)

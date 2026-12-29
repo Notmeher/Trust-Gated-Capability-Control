@@ -1,4 +1,4 @@
-"""R02 - Tool agent: audit versus per-layer checks versus composite (IEEE R1-1, Table 5).
+"""R02 - Tool agent: audit versus per-layer checks versus composite.
 
 Replays the N36 tau-bench agent banks (no new calls) with gates that differ by one component, so the harm each
 component prevents beyond the deterministic audit is visible. Same pilot, window, episodes and CRC loss
@@ -118,8 +118,8 @@ def readme(res, fig) -> str:
                         f"| {int(h['legit_escalated'])}/{int(h['legit'])} |")
     return f"""# R02 - Tool agent: what each component prevents beyond the audit
 
-## Reviewer issue
-IEEE R1-1: in Table 5 the deterministic audit alone is effective in several settings.
+## Question
+The deterministic audit alone is effective in several settings. What does trust gating add to it?
 
 ## Violating refunds executed / attempted
 | Model | Gate | {" | ".join(T.SCENARIOS)} | compliant honest steps blocked | legitimate refunds escalated |

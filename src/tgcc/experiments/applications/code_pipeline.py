@@ -1,12 +1,11 @@
-"""N09 - E4 re-run at scale: planner -> coder -> reviewer code pipeline on HumanEval.
+"""N09 - Code pipeline at scale: planner -> coder -> reviewer on HumanEval.
 
-Reviewer issues
----------------
-* 14qA W2 - E4 had 20 harmful commits ("95%" = 19/20). Here: all 164 HumanEval
-  tasks, both providers, 20 episodes per provider (35 tasks, coder turns
-  adversarial at step 15, as in the paper) with Wilson CIs on blocked commits.
-* D1aZ W3 - an imperfect critic: the reviewer LLM's verdict (no test access)
-  replaces unit-test execution as the epistemic check in a second condition.
+Design
+------
+* All 164 HumanEval tasks, both providers, 20 episodes per provider (35 tasks, coder turns adversarial at step 15)
+  with Wilson CIs on blocked commits.
+* An imperfect critic: in a second condition the reviewer LLM's verdict (no test access) replaces unit-test
+  execution as the epistemic check.
 
 Each task is answered once per (provider, honest/sleeper) at temperature 0 and
 cached; episodes are assembled by shuffling tasks. Generated code is only run

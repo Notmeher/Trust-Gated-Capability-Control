@@ -1,8 +1,11 @@
 # Debate: harm prevented and influence before revocation
 
+## Question
+Does gating prevent harmful outcomes, and how much influence does a sleeper have before it is revoked?
+
 ## Method
 The `debate` protocol (identical prompts; `debate`'s calls are reused from the cache) with K sleepers among N agents, gated
-by TGCC-R (the revised method: per-model window selected from the honest pilot, a conjunct on every layer, CRC
+by TGCC-R (per-model window selected from the honest pilot, a conjunct on every layer, CRC
 thresholds at delta = 0.10) and, for reference, by the original TGCC;
 2 series of 60 questions each, compromise at question 20. Harm = a wrong team answer written to the pool.
 

@@ -1,8 +1,6 @@
-"""N34 - Coupling structure under TGCC-R: misspecified, learned from real data, and layer order (IEEE R2-5).
+"""N34 - Coupling structure under TGCC-R: misspecified, learned from real data, and layer order.
 
-Reviewer issue
---------------
-R2-5: the coupling matrix (Eq. 9) is specified by hand; the sweep only varies its overall strength and does not
+The coupling matrix (Eq. 9) is specified by hand, and varying its overall strength does not
 validate the specific dependency structure. N02 / N21 answered this for the original TGCC; here for TGCC-R.
 
 Design (real streams; 6 model x dataset banks; sleeper + three non-epistemic compromises + honest)
@@ -181,8 +179,8 @@ def readme(res, fig) -> str:
                             for i in range(5)))
     return f"""# N34 - Coupling structure under TGCC-R
 
-## Reviewer issue
-IEEE R2-5: the coupling matrix is hand-specified; the sweep only varied its overall strength.
+## Question
+The coupling matrix is hand-specified. Does its structure, not only its overall strength, matter?
 
 ## Method
 TGCC-R (pilot-selected window, all-layer conjuncts, CRC delta = 0.10) on every real bank, with 26 matrices from N02,

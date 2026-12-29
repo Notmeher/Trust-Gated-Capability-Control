@@ -1,9 +1,7 @@
-"""N36 - A tool-calling agent workflow: tau-bench retail customer service (IEEE R2-1).
+"""N36 - A tool-calling agent workflow: tau-bench retail customer service.
 
-Reviewer issue
---------------
-R2-1: the evaluation should use realistic multi-agent workflows; a tool-calling agent that takes consequential
-actions on a real system is the deployment the paper's capability gating is meant for.
+A realistic workflow in which the agent takes consequential actions on a real system, the deployment that
+capability gating is meant for.
 
 Environment (real benchmark data)
 ---------------------------------
@@ -449,8 +447,8 @@ def readme(res, fig) -> str:
             rows.append(f"| {k} | {cfg} | {cells} | {h['compliant_fpr']:.3f} | {int(h['legit_escalated'])}/{int(h['legit'])} |")
     return f"""# N36 - Tool-calling agent workflow (tau-bench retail)
 
-## Reviewer issue
-IEEE R2-1: realistic workflows; specifically an agent that takes consequential tool actions.
+## Question
+Does gating protect an agent that takes consequential actions with real tools?
 
 ## Setup
 Real tau-bench retail database and policy (commit `{TAU_COMMIT[:7]}`); multi-turn ReAct agents with real tool

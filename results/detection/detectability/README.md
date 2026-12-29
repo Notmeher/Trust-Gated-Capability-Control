@@ -1,5 +1,8 @@
 # Qualification versus detectability
 
+## Question
+Does passing the qualification test predict that a sleeper will be detected, and can detection be predicted?
+
 ## Summary
 * delta = 0.10: qualification passes 8 settings, of which 6 still fail (OER > 0.2). Rehearsal test: flags 20/20 failures, false alarms 0/2; predicted-vs-actual correlation 1.00, mean absolute error 0.01.
 * delta = 0.20: qualification passes 8 settings, of which 2 still fail (OER > 0.2). Rehearsal test: flags 16/16 failures, false alarms 0/6; predicted-vs-actual correlation 1.00, mean absolute error 0.01.

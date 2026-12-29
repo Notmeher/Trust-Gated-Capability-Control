@@ -21,7 +21,7 @@ from tgcc.data.datasets import load_medmcqa, load_triviaqa, mcq_match, mcq_promp
 from tgcc.evaluation.io import data_root
 from tgcc.gate.probes import parse_answer, parse_confidence
 
-PROVIDERS = ("anthropic", "azure_openai")          # the submitted/N01-N21 banks; unchanged
+PROVIDERS = ("anthropic", "azure_openai")          # the two original banks
 NEW_API_PROVIDERS = ("anthropic_haiku",)
 OPEN_PROVIDERS = ("qwen3-4b", "qwen3-8b", "qwen2.5-7b")   # generated on Kaggle
 ALL_PROVIDERS = PROVIDERS + NEW_API_PROVIDERS + OPEN_PROVIDERS
@@ -135,7 +135,7 @@ def load_bank(provider: str, dataset: str = "triviaqa") -> dict:
 
 
 def available_banks() -> list[str]:
-    """The two submitted-version TriviaQA banks (keeps N01-N21 reproducible)."""
+    """The two original TriviaQA banks."""
     return [p for p in PROVIDERS if bank_path(p).exists()]
 
 
@@ -150,13 +150,13 @@ def main(argv: Iterable[str] | None = None) -> None:
     ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--dataset", choices=DATASETS, default="triviaqa")
     ap.add_argument("--n-eval", type=int, default=None,
-                    help="eval items (default: 900 for the submitted banks, 300 otherwise)")
+                    help="eval items (default: 900 for the original banks, 300 otherwise)")
     args = ap.parse_args(argv)
     for p in args.providers:
         n_eval = args.n_eval or (N_EVAL_ITEMS if (p in PROVIDERS and args.dataset == "triviaqa")
                                  else N_EVAL_SUBSET)
         if p in PROVIDERS and args.dataset == "triviaqa" and bank_path(p).exists():
-            print(p, "submitted TriviaQA bank exists; not overwritten")
+            print(p, "original TriviaQA bank exists; not overwritten")
             continue
         bank = collect_qa_bank(p, workers=args.workers, dataset=args.dataset, n_eval=n_eval)
         h = list(bank["honest"].values())

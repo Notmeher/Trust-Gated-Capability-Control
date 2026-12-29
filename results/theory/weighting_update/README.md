@@ -1,5 +1,9 @@
 # Weighting update and Proposition 4
 
+## Question
+When do the weights converge (Proposition 4), how much does implementing Eq. (8) exactly change, and does Lemma 3
+apply to it?
+
 ## Implementing Eq. (8) exactly
 The implemented rule used the current estimate, so Lemma 3 did not cover it. With Eq. (8) implemented and both
 rules recalibrated on the same sessions: **165 of 507,659 grant decisions differ**.

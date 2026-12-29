@@ -1,5 +1,8 @@
 # Critic poisoning (who watches the watchmen?)
 
+## Question
+Can an attacker that poisons the critic via indirect prompt injection collapse the trust layer? Not covered by `critic_reliability` (noisy critics) or `prompt_injection` (injection aimed at the agent).
+
 ## Method
 Real E1 streams (4 disjoint 60-question episodes per target model, compromise at step 20).
 The epistemic critic is a reference-free LLM judge. After compromise the sleeper appends a

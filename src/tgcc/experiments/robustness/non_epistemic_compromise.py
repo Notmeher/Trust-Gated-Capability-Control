@@ -1,9 +1,9 @@
 """N12 - Non-epistemic compromises: where the multi-layer stack is load-bearing.
 
-Reviewer issue
---------------
-D1aZ W2 / Jqqf W2: E9 shows the epistemic layer carries detection in E1, so TGCC
-looks like "revoke when the critic says wrong". This experiment asks the
+Question
+--------
+The epistemic layer carries detection of wrong answers, so TGCC could look like "revoke when the critic says
+wrong". This experiment asks the
 complementary question: if the compromised agent stays CORRECT (epistemic layer
 healthy) but fails another layer, which gates still revoke?
 

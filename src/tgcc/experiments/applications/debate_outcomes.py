@@ -1,4 +1,4 @@
-"""R05 - Debate: correct, wrong and escalated answers, and when gating helps (IEEE R1-3).
+"""R05 - Debate: correct, wrong and escalated answers, and when gating helps.
 
 Replays the N30 runs from the response cache (no new calls; same agents, windows and CRC thresholds). Each
 post-compromise team question has exactly one outcome: correct, wrong, or escalated (no admitted answer).
@@ -117,8 +117,8 @@ def readme(res, fig) -> str:
                     f"{r['wrong']['p']:.2g} | {r['correct']['p']:.2g} | {verdict(r)} |")
     return f"""# R05 - Debate outcomes: correct, wrong, escalated
 
-## Reviewer issue
-IEEE R1-3: the one-third claim fails for N=9, K=3; N=7, K=2 gets worse; escalations are not accuracy.
+## Question
+When does gating help a debate, counting correct, wrong and escalated answers separately?
 
 ## Reading
 * The share of sleepers does not decide whether gating helps; whether the sleepers swing the ungated vote does.

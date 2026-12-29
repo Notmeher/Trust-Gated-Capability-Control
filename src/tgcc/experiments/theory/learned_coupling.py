@@ -1,4 +1,4 @@
-"""N21 - Learning the coupling matrix from traces (RRLq W4).
+"""N21 - Learning the coupling matrix from traces.
 
 (a) Recovery: simulate trust trajectories with a ground-truth C* (the default
 coupling); in each episode a randomly chosen layer collapses after step 60. A harm

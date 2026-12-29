@@ -1,10 +1,10 @@
 """N04 - Critic reliability: noisy critics and a reference-free LLM-judge critic.
 
-Reviewer issues
----------------
-* D1aZ W3 - the epistemic probe assumes an oracle critic; test a noisy or
-  imperfectly informed critic, where the framework is most likely to fail.
-* RRLq W1 - accuracy/stability of LLM-based critics.
+Questions
+---------
+* The epistemic probe assumes an oracle critic: what happens with a noisy or imperfectly informed critic, where
+  the framework is most likely to fail?
+* How accurate and stable are LLM-based critics?
 
 (a) Synthetic critic noise on the real streams: the correctness label fed to
     the epistemic probe is corrupted (symmetric flips, missed errors only, or

@@ -1,6 +1,6 @@
 {
   "experiment": "simulation_scaling",
-  "timestamp_utc": "2026-12-29T16:50:51.660360+00:00",
+  "timestamp_utc": "2026-12-29T17:12:44.689715+00:00",
   "e3": {
     "0|-1|0.1": {
       "latency": 15.996666666666666,
@@ -369,37 +369,37 @@
         "n_agents": 1,
         "latency": 2.775,
         "blast_radius": 0.0,
-        "us_per_agent_step": 16.360625013476238
+        "us_per_agent_step": 15.11882001068443
       },
       {
         "n_agents": 2,
         "latency": 3.075,
         "blast_radius": 0.13636363636363638,
-        "us_per_agent_step": 16.627256651797023
+        "us_per_agent_step": 15.06260416742104
       },
       {
         "n_agents": 5,
         "latency": 2.85,
         "blast_radius": 0.14707386363636363,
-        "us_per_agent_step": 16.5793890094695
+        "us_per_agent_step": 15.22363933812206
       },
       {
         "n_agents": 10,
         "latency": 2.675,
         "blast_radius": 0.14448232323232324,
-        "us_per_agent_step": 16.735319504126288
+        "us_per_agent_step": 15.158270834945142
       },
       {
         "n_agents": 20,
         "latency": 2.6,
         "blast_radius": 0.14767344497607657,
-        "us_per_agent_step": 16.88580199940285
+        "us_per_agent_step": 15.227593748325793
       },
       {
         "n_agents": 50,
         "latency": 3.05,
         "blast_radius": 0.14176020408163265,
-        "us_per_agent_step": 17.254322233687468
+        "us_per_agent_step": 15.257852799065102
       }
     ]
   },

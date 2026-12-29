@@ -1,10 +1,8 @@
-"""N22 - Theorem 4 and Eq. (14) under real non-stationarity (IEEE R1-1, R2-6).
+"""N22 - Theorem 4 and Eq. (14) under real non-stationarity.
 
-Reviewer issue
---------------
-R1-1: Theorem 4 (false positives) and Theorem 6 / Eq. (14) (detection latency) rely on Hoeffding and
+Theorem 4 (false positives) and Theorem 6 / Eq. (14) (detection latency) rely on Hoeffding and
 geometric convergence, i.e. stationary, bounded noise; real LLM interactions are non-stationary, so the bounds
-may be loose or optimistic. R2-6: Theorem 4's effective sample count converges, so the bound has a floor.
+may be loose or optimistic. Theorem 4's effective sample count also converges, so the bound has a floor.
 
 Revised Theorem 4 (martingale form; no stationarity or independence)
 ---------------------------------------------------------------------
@@ -311,8 +309,8 @@ def readme(res, fig) -> str:
                            f"| {z['predicted_state']:.1f} | {z['observed']:.0f} ({z['horizon']}) |")
     return f"""# N22 - Theorem 4 and Eq. (14) under real non-stationarity
 
-## Reviewer issue
-IEEE R1-1 (bounds assume stationary noise; real interactions are non-stationary) and R2-6 (Theorem 4 has a floor).
+## Question
+The bounds assume stationary noise and Theorem 4 has a floor. What holds when real interactions are non-stationary?
 
 ## Revised Theorem 4 (martingale form)
 For any adapted signal process with E[s_t | past] >= rho_min at honest steps (no stationarity, no independence):

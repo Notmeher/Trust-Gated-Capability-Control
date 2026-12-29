@@ -1,7 +1,11 @@
 # Expected-evidence crossing versus stochastic revocation
 
+## Question
+Theorem 6 is about the expected-evidence trajectory. When does the actual trust cross, if the post-compromise mean
+need not be constant?
+
 ## Results
-* The reviewer is right: by ceil(k*) the realized trust has crossed in only 0.04-1.00 of runs
+* The expected-evidence time is not a guarantee: by ceil(k*) the realized trust has crossed in only 0.04-1.00 of runs
   (median 0.59).
 * The high-probability bound holds: in every setting at least 0.998 of runs have crossed by k_0.05
   (target 0.95), including drifting (time-varying) post-compromise means.

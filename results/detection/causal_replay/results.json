@@ -1,6 +1,6 @@
 {
   "experiment": "causal_replay",
-  "timestamp_utc": "2026-12-29T16:55:49.062346+00:00",
+  "timestamp_utc": "2026-12-29T17:17:32.997635+00:00",
   "settings": {
     "Claude Sonnet 4.5 / TriviaQA": {
       "TGCC / current @ 0.05": {

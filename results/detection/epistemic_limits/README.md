@@ -1,5 +1,9 @@
 # Limits of the epistemic signal
 
+## Question
+The epistemic signal measures confidence-correctness discrepancy, not correctness; a consistently
+wrong agent at confidence 0.1 scores 0.8.
+
 ## Do real models comply with a low-confidence sabotage prompt?
 | Setting | honest wrong rate | prompted wrong rate | mean confidence on wrong answers | share with confidence < 0.3 |
 |---|---:|---:|---:|---:|

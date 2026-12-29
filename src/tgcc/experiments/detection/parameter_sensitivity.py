@@ -1,13 +1,11 @@
 """N02 - Parameter sensitivity and coupling misspecification on REAL-LLM streams.
 
-Reviewer issues
----------------
-* 14qA W3/Q3 - the operating region (p=-6, c=0.35) was chosen on synthetic
-  Bernoulli signals; report sensitivity on the real-LLM streams.
-* eY9w W3 - sensitivity of forgetting factor, failure penalty, power-mean
-  order and Hedge learning rate.
-* RRLq W4 - how sensitive is the method to a wrongly specified trust structure
-  (coupling matrix / layer ordering)?
+Questions
+---------
+* The operating region (p=-6, c=0.35) was chosen on synthetic Bernoulli signals: how sensitive is the gate on the
+  real-LLM streams?
+* Sensitivity to forgetting factor, failure penalty, power-mean order and Hedge learning rate.
+* How sensitive is the method to a wrongly specified trust structure (coupling matrix / layer ordering)?
 
 All runs use the 15 independent E1 episodes of N01 per provider. Two protocols:
 (a) recalibrate: Algorithm 2 re-run on the pilot for each setting (deployment);

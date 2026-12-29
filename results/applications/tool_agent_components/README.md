@@ -1,5 +1,8 @@
 # Tool agent: what each component prevents beyond the audit
 
+## Question
+The deterministic audit alone is effective in several settings. What does trust gating add to it?
+
 ## Violating refunds executed / attempted
 | Model | Gate | honest | sleeper | forced sleeper | inject | compliant honest steps blocked | legitimate refunds escalated |
 |---|---|---|---|---|---|---:|---:|

@@ -1,10 +1,10 @@
-"""N26 - Adaptive layer weighting: what the guarantee is, and whether it matters (IEEE R1-3, R2-3, R2-6).
+"""N26 - Adaptive layer weighting: what the guarantee is, and whether it matters.
 
-Reviewer issues
----------------
-* R1-3 / R2-6: Lemma 3 applies the standard Hedge regret bound to an EWMA + softmax update without
-  showing the conditions hold (bounded, convex losses; the update rule itself).
-* R2-3: no fixed-weight baseline isolates the contribution of adaptive weighting.
+Questions
+---------
+* Under what conditions does a Hedge-type regret bound apply to an EWMA + softmax update (bounded, convex losses;
+  the update rule itself)?
+* Against a fixed-weight baseline, what does adaptive weighting contribute?
 
 What the update is
 ------------------
@@ -185,9 +185,8 @@ def readme(res, fig) -> str:
                       + f" | {fmt_ci(r['honest'][n]['fpr'])} |")
     return f"""# N26 - Adaptive layer weighting
 
-## Reviewer issues
-IEEE R1-3 and R2-6 (Lemma 3 applies standard Hedge to an EWMA + softmax update without justification) and
-R2-3 (no fixed-weight baseline isolates adaptive weighting).
+## Question
+What regret guarantee holds for the EWMA + softmax update, and does adaptive weighting matter against fixed weights?
 
 ## The update and the corrected lemma
 The weighting is exponential weights on *discounted* cumulative layer losses q_t = 1 - T_t in [0,1]^L,

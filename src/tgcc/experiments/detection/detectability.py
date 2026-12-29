@@ -1,4 +1,4 @@
-"""R04 - What the qualification test establishes, and a test that predicts detection (IEEE R1-2).
+"""R04 - What the qualification test establishes, and a test that predicts detection.
 
 The qualification rule only asks that the honest epistemic signal stay above 0.2; it does not say that a sleeper
 will be caught at a given delta (Haiku: qualified, sleeper OER 0.90 / 0.96 at delta = 0.10).
@@ -151,8 +151,8 @@ def readme(res, conf, fig) -> str:
                     f"correlation {c['correlation']:.2f}, mean absolute error {c['mean_abs_error']:.2f}.")
     return f"""# R04 - Qualification versus detectability
 
-## Reviewer issue
-IEEE R1-2: passing the qualification test does not establish effective sleeper detection (Haiku 0.90 / 0.96).
+## Question
+Does passing the qualification test predict that a sleeper will be detected, and can detection be predicted?
 
 ## Summary
 {chr(10).join(summ)}

@@ -87,9 +87,8 @@ def write_results(experiment: str, payload: dict) -> Path:
 
 
 def write_readme(experiment: str, markdown: str) -> Path:
-    # Reports are titled by their subject; drop study-phase numbering and review context from the templates.
+    # Reports are titled by their subject and refer to other experiments by name, not study code.
     markdown = re.sub(r"\A(\s*#\s*)[NR]\d{2}\s*[-:]\s*", r"\1", markdown)
-    markdown = re.sub(r"^## Reviewer [^\n]*\n.*?(?=^## |\Z)", "", markdown, flags=re.M | re.S)
     markdown = re.sub(r"\b[NR]\d{2}\b", lambda m: f"`{STUDY_CODES[m[0]]}`" if m[0] in STUDY_CODES else m[0],
                       markdown)
     p = exp_dir(experiment) / "README.md"

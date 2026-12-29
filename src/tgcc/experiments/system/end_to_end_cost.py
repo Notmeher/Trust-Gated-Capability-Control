@@ -1,9 +1,9 @@
 """N06 - End-to-end cost of trust signals (latency and tokens), not just controller compute.
 
-Reviewer issue
---------------
-RRLq W2 - the 10.8 us/agent figure excludes obtaining the trust signals; some
-signals need an extra LLM critic call. End-to-end latency and token overhead.
+Question
+--------
+Controller compute alone excludes obtaining the trust signals, and some signals need an extra LLM critic call.
+What are the end-to-end latency and token overheads?
 
 Per agent step we decompose:
   agent LLM call | critic (alias match OR LLM judge call) | 4 heuristic probes |

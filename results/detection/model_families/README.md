@@ -1,5 +1,9 @@
 # Revised TGCC configuration across model families and datasets
 
+## Question
+Does the configuration hold across more model families and datasets? Extending the evaluation exposed three weaknesses of the initial configuration (see the module
+docstring); each change below addresses one, and the table shows its effect.
+
 ## Configurations
 * **A** initial TGCC (window 8; composite + epistemic; Algorithm 2 on the separate 120-item pilot).
 * **B** A + epistemic window 16.

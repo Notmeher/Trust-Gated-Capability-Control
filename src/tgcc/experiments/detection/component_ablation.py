@@ -1,4 +1,4 @@
-"""R01 - What does each part of TGCC add? (IEEE R1-1)
+"""R01 - What does each part of TGCC add?
 
 A ladder of gates, each adding one component, under the identical protocol (20 calibration/held-out splits,
 CRC, same window): epistemic probe only -> direct per-layer checks -> + composite (no synergy, uniform weights)
@@ -142,9 +142,9 @@ def readme(res, inc, recon, fig) -> str:
                 for k, v in recon.items()]
     return f"""# R01 - Incremental benefit of each TGCC component
 
-## Reviewer issue
-IEEE R1-1: TGCC ties AgentGuard-lite on the sleeper; fixed weights give identical grants; what do the
-trust-modelling mechanisms add beyond the probes and direct per-layer checks?
+## Question
+TGCC ties a memoryless epistemic gate on the sleeper. What do the trust-modelling mechanisms add beyond the
+probes and direct per-layer checks?
 
 ## Average change in harmful admission per added component (delta = 0.10, mean over {len(res)} settings)
 Negative = fewer harmful turns admitted. Last column: change in honest FPR. The last two rows are a control:

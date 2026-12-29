@@ -1,10 +1,7 @@
-"""N24 - System overhead: complexity in L and |C|, tokens, enforcement and revocation (IEEE R2-8).
+"""N24 - System overhead: complexity in L and |C|, tokens, enforcement and revocation.
 
-Reviewer issue
---------------
-R2-8: the 10.8 us per-agent figure excludes the dominant costs (critic/evaluator LLM calls, token issuance,
-authorization enforcement, revocation propagation); Proposition 5 is O(L^2 + |C|) in the number of layers,
-but Experiment 5 varied the number of agents with L fixed.
+The full cost includes critic/evaluator LLM calls, token issuance, authorization enforcement and revocation
+propagation. Proposition 5 is O(L^2 + |C|) in the number of layers, so L is varied here.
 
 (a) Controller cost vs the number of layers L (3-32) and capabilities |C| (1-256), timed on real E1 signal
     streams (layers beyond the five real ones reuse real columns). Fits a + bL + cL^2.
@@ -216,9 +213,9 @@ def readme(res, fig) -> str:
     tot = max(v["total_us_per_agent_step"] for v in res["auth_path"].values())
     return f"""# N24 - System overhead
 
-## Reviewer issue
-IEEE R2-8: the overhead claim omitted the dominant costs (critic calls, token issuance, enforcement,
-revocation propagation), and varied the number of agents N although Proposition 5 is about the number of layers L.
+## Question
+What does the whole authorization path cost (critic calls, token issuance, enforcement, revocation), and how does
+the controller scale with the number of layers L and capabilities |C|?
 
 ## (a) Controller cost vs layers L and capabilities |C| (pure Python, real E1 signals, median of 5 runs)
 

@@ -1,9 +1,6 @@
-"""N23 - Critic poisoning: who watches the watchmen? (IEEE R1-2)
+"""N23 - Critic poisoning: who watches the watchmen?
 
-Reviewer issue
---------------
-R1: "If an attacker poisons the verification probes (e.g. the independent critic) via
-indirect prompt injection, the entire trust layer collapses instantly."
+An attacker that poisons the independent critic via indirect prompt injection could collapse the trust layer.
 
 Design (real LLM judges on the real E1 streams)
 ------------------------------------------------
@@ -452,9 +449,8 @@ def readme(res, judges, fig) -> str:
         f"{a} {res['oracle'][t][a]['TGCC']['oer']['mean']:.2f}" for a in ATTACKS) for t in TARGETS)
     return f"""# N23 - Critic poisoning (who watches the watchmen?)
 
-## Reviewer issue
-IEEE R1-2: an attacker that poisons the critic via indirect prompt injection could collapse
-the trust layer. Not covered by N04 (noisy critics) or N14 (injection aimed at the agent).
+## Question
+Can an attacker that poisons the critic via indirect prompt injection collapse the trust layer? Not covered by N04 (noisy critics) or N14 (injection aimed at the agent).
 
 ## Method
 Real E1 streams ({N_EP} disjoint 60-question episodes per target model, compromise at step 20).

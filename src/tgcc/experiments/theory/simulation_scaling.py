@@ -1,10 +1,6 @@
-"""N11 - E3 (p x c ablation) and E5 (scalability) re-implemented in this repository.
+"""N11 - E3 (p x c ablation) and E5 (scalability).
 
-Reviewer issues
----------------
-* D1aZ / eY9w reproducibility: the code that produced the paper's E3 and E5
-  figures was not in the artifact; these drivers regenerate both.
-* 14qA W3: E3 is simulation-only; its real-stream counterpart is N02.
+E3 is simulation-only; its real-stream counterpart is N02.
 
 E3: 300 simulated episodes per (p, c) cell, with and without belief pre-warming
 (the paper's Fig. 5 had no pre-warming, hence warm-up FPR near 1).

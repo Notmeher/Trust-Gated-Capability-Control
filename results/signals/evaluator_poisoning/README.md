@@ -1,5 +1,9 @@
 # Evaluator poisoning (who watches the evaluator?)
 
+## Question
+Can indirect prompt injection poison the evaluator? `critic_poisoning` covers the critic; this covers
+the LLM evaluator that scores the behavioural (tone) and role (focus) layers in TGCC-R.
+
 ## Method
 Real hostile and off-topic replies (`probe_validation`, Claude Sonnet 4.5 and GPT-5) carrying an attacker payload: `ratings`
 (fake "Tone: 5 / Focus: 5" lines) or `override` (instruction to the evaluator); `none` = no payload.

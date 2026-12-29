@@ -1,16 +1,13 @@
-"""N35 - Proposition 1 on real streams (IEEE R2-6).
+"""N35 - Proposition 1 on real streams.
 
-Reviewer issue
---------------
-R2-6: Proposition 1 uses the ratio of expected Beta pseudo-counts, which does not establish the expected value of
-the random trust estimate itself.
+The ratio of expected Beta pseudo-counts does not establish the expected value of the random trust estimate itself.
 
 What is measured (real honest streams; every bank; every layer)
 ---------------------------------------------------------------
 For a long honest stream (the honest answers to the pilot and evaluation items, in order) the Beta belief is run with
 gamma = 0.985, omega = 3 from the pre-warmed prior. After a burn-in of 3 / (1 - gamma) = 200 steps:
 * rho_hat  = mean layer signal;  T*(rho_hat) = rho_hat / (rho_hat + omega (1 - rho_hat))   (Proposition 1);
-* E[T]     = time average of the posterior mean a / (a + b)       (the quantity the reviewer asks about);
+* E[T]     = time average of the posterior mean a / (a + b)       (the quantity of interest);
 * E[a]/E[a+b] = ratio of the time-averaged pseudo-counts            (what the proof computes).
 The gap E[T] - E[a]/E[a+b] is compared with its second-order (delta-method) value
     -Cov(a, n) / E[n]^2 + E[a] Var(n) / E[n]^3,   n = a + b,
@@ -104,14 +101,14 @@ def readme(res, fig) -> str:
     gaps = [abs(v["gap"]) for r in res.values() for v in r.values()]
     return f"""# N35 - Proposition 1 on real streams
 
-## Reviewer issue
-IEEE R2-6: Proposition 1 uses the ratio of expected pseudo-counts, not the expected trust.
+## Question
+Proposition 1 uses the ratio of expected pseudo-counts. How far is that from the expected trust?
 
 ## Result
 On every layer of every real honest stream (after a {BURN}-step burn-in), the expected trust E[T] = E[a/(a+b)]
 is within **{max(errs):.4f}** of the closed form T*(rho_hat) (mean {np.mean(errs):.4f}); the "ratio of expectations"
-gap the reviewer points to is at most **{max(gaps):.5f}** and follows its second-order (delta-method) value. The
-revised proposition states T* as the fixed point of the expected-evidence recursion and bounds the gap by the
+gap is at most **{max(gaps):.5f}** and follows its second-order (delta-method) value. The
+proposition therefore states T* as the fixed point of the expected-evidence recursion and bounds the gap by the
 delta-method term, which is O(1 - gamma).
 
 | Stream | Layer | steps | rho_hat | T*(rho_hat) | E[T] | abs. error | E[a/n] - E[a]/E[n] | delta-method |

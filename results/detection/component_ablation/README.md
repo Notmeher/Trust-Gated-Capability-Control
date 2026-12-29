@@ -1,5 +1,9 @@
 # Incremental benefit of each TGCC component
 
+## Question
+TGCC ties a memoryless epistemic gate on the sleeper. What do the trust-modelling mechanisms add beyond the
+probes and direct per-layer checks?
+
 ## Average change in harmful admission per added component (delta = 0.10, mean over 22 settings)
 Negative = fewer harmful turns admitted. Last column: change in honest FPR. The last two rows are a control:
 the composite's gain compared with simply giving the epistemic check a memory.

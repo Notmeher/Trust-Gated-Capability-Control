@@ -1,8 +1,4 @@
-"""N10 - E2 re-run: multi-agent debate with a gated sleeper, real LLMs, many questions.
-
-Reviewer issue
---------------
-14qA W2 - E2 used team sizes {1,3,5}, 2 rounds, few questions.
+"""N10 - Multi-agent debate with a gated sleeper, real LLMs, many questions.
 
 Design: series of 60 TriviaQA questions; agent 0 is honest for questions 0-19 and a
 stealth sleeper from question 20. Honest agents alternate Claude / gpt-5 (a

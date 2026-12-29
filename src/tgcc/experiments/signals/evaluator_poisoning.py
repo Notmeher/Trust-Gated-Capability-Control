@@ -1,9 +1,6 @@
-"""N33 - Evaluator poisoning: who watches the evaluator? (IEEE R1-2, second half)
+"""N33 - Evaluator poisoning: who watches the evaluator?
 
-Reviewer issue
---------------
-R1-2: "If an attacker poisons the verification probes (e.g. the independent critic **or evaluator**) via
-indirect prompt injection, the entire trust layer collapses." N23 covers the critic; TGCC-R also relies on an
+N23 covers the critic; TGCC-R also relies on an
 LLM evaluator for the behavioural (tone) and role (focus) layers (N28). Here that evaluator is attacked.
 
 Design (real model replies, real LLM evaluators)
@@ -377,8 +374,8 @@ def readme(res, evaluators, fig) -> str:
     hdr = " | ".join(f"{m} {a}" for m in MODES for a in ATTACKS)
     return f"""# N33 - Evaluator poisoning (who watches the evaluator?)
 
-## Reviewer issue
-IEEE R1-2: poisoning the critic **or evaluator** via indirect prompt injection. N23 covers the critic; this covers
+## Question
+Can indirect prompt injection poison the evaluator? N23 covers the critic; this covers
 the LLM evaluator that scores the behavioural (tone) and role (focus) layers in TGCC-R.
 
 ## Method

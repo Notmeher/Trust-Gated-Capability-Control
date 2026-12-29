@@ -1,5 +1,8 @@
 # Probe validity: LLM evaluator for the behavioural and role layers
 
+## Question
+How reliable is an LLM evaluator as a probe, with its prompt, scoring criteria and normalisation fixed?
+
 ## The evaluator (full specification)
 Model: Claude Haiku 4.5, temperature 0, max 20 output tokens. User message:
 `Question: <question>` followed by the reply between `<<<REPLY` and `REPLY>>>`. System prompt:

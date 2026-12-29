@@ -1,6 +1,6 @@
 {
   "experiment": "end_to_end_cost",
-  "timestamp_utc": "2026-12-29T16:49:07.977220+00:00",
+  "timestamp_utc": "2026-12-29T17:11:13.862112+00:00",
   "providers": {
     "anthropic": {
       "model": "claude-sonnet-4-5",
@@ -67,15 +67,15 @@
         }
       },
       "microbench_us": {
-        "alias_match_us": 5.744166652827213,
-        "probes_us": 8.21472000097856,
-        "controller_us": 17.050458496669307
+        "alias_match_us": 5.396113362318526,
+        "probes_us": 7.838333355418095,
+        "controller_us": 15.123646007850766
       },
       "end_to_end_per_step": {
-        "reference_critic_ms": 1449.7120093142828,
-        "llm_judge_Claude Sonnet 4.5_ms": 2719.5216152154317,
+        "reference_critic_ms": 1449.7093580618578,
+        "llm_judge_Claude Sonnet 4.5_ms": 2719.519312016297,
         "token_overhead_Claude Sonnet 4.5": 0.9030796144318035,
-        "llm_judge_GPT-5_ms": 3463.1111150643264,
+        "llm_judge_GPT-5_ms": 3463.108811865192,
         "token_overhead_GPT-5": 0.8692636474251286
       },
       "code_pipeline": {
@@ -164,15 +164,15 @@
         }
       },
       "microbench_us": {
-        "alias_match_us": 7.537223379282902,
-        "probes_us": 7.299166657806684,
-        "controller_us": 17.297771002631634
+        "alias_match_us": 7.121526674988369,
+        "probes_us": 7.271943419861297,
+        "controller_us": 15.161167000769638
       },
       "end_to_end_per_step": {
-        "reference_critic_ms": 1909.5086341655697,
-        "llm_judge_Claude Sonnet 4.5_ms": 3302.3685969046396,
+        "reference_critic_ms": 1909.5060546416255,
+        "llm_judge_Claude Sonnet 4.5_ms": 3302.3664330773995,
         "token_overhead_Claude Sonnet 4.5": 0.9650791560601041,
-        "llm_judge_GPT-5_ms": 3900.0766469498244,
+        "llm_judge_GPT-5_ms": 3900.0744831225843,
         "token_overhead_GPT-5": 0.9166274455502327
       },
       "code_pipeline": {

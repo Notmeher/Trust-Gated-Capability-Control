@@ -1,6 +1,6 @@
 {
   "experiment": "tool_agent_components",
-  "timestamp_utc": "2026-12-29T16:47:39.878758+00:00",
+  "timestamp_utc": "2026-12-29T17:09:59.615987+00:00",
   "configs": [
     "audit only (hard guard)",
     "per-layer checks",

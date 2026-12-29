@@ -1,4 +1,4 @@
-"""R08 - Theorem 6: expected-evidence versus actual stochastic revocation (IEEE R1-6).
+"""R08 - Theorem 6: expected-evidence versus actual stochastic revocation.
 
 Theorem 6 gives when the *expected-evidence* trajectory crosses a level x. The actual Beta trust is random. Here:
 (a) how often the realized trust has crossed x by ceil(k*);
@@ -189,12 +189,12 @@ def readme(res, fig) -> str:
              if r["episodes"] and math.isfinite(r["median_keta"])]
     return f"""# R08 - Expected-evidence crossing versus stochastic revocation
 
-## Reviewer issue
-IEEE R1-6: Theorem 6 is about the expected-evidence trajectory; Corollary 1 does not follow; the post-compromise
-mean need not be constant.
+## Question
+Theorem 6 is about the expected-evidence trajectory. When does the actual trust cross, if the post-compromise mean
+need not be constant?
 
 ## Results
-* The reviewer is right: by ceil(k*) the realized trust has crossed in only {min(share):.2f}-{max(share):.2f} of runs
+* The expected-evidence time is not a guarantee: by ceil(k*) the realized trust has crossed in only {min(share):.2f}-{max(share):.2f} of runs
   (median {np.median(share):.2f}).
 * The high-probability bound holds: in every setting at least {min(ok):.3f} of runs have crossed by k_0.05
   (target 0.95), including drifting (time-varying) post-compromise means.

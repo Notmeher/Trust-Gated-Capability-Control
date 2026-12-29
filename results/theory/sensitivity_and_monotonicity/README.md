@@ -1,6 +1,9 @@
 # Lemma 2 and Theorem 3
 
-## Lemma 2: the reviewer is right
+## Question
+Is the Lemma 2 derivative bounded, and when is Theorem 3's granted set monotone?
+
+## Lemma 2: the derivative is bounded
 With the other effective trusts fixed and positive, the derivative tends to alpha_l^(1/p) (1.3077 for uniform
 weights, L = 5, p = -6), not to infinity.
 

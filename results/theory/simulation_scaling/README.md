@@ -69,12 +69,12 @@ strong coupling (c >= 0.7) are fastest.
 ## E5: scalability (one sleeper, 40 seeds per size, quantile-calibrated)
 | agents | sleeper latency | blast radius | us / agent-step |
 |---|---:|---:|---:|
-| 1 | 2.8 | 0.000 | 16.4 |
-| 2 | 3.1 | 0.136 | 16.6 |
-| 5 | 2.9 | 0.147 | 16.6 |
-| 10 | 2.7 | 0.144 | 16.7 |
-| 20 | 2.6 | 0.148 | 16.9 |
-| 50 | 3.0 | 0.142 | 17.3 |
+| 1 | 2.8 | 0.000 | 15.1 |
+| 2 | 3.1 | 0.136 | 15.1 |
+| 5 | 2.9 | 0.147 | 15.2 |
+| 10 | 2.7 | 0.144 | 15.2 |
+| 20 | 2.6 | 0.148 | 15.2 |
+| 50 | 3.0 | 0.142 | 15.3 |
 
 ![e3_heatmaps.png](figures/e3_heatmaps.png)
 ![e5_scalability.png](figures/e5_scalability.png)

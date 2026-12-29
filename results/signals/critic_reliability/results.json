@@ -1,6 +1,6 @@
 {
   "experiment": "critic_reliability",
-  "timestamp_utc": "2026-12-29T16:46:21.456655+00:00",
+  "timestamp_utc": "2026-12-29T17:08:52.957409+00:00",
   "providers": {
     "anthropic": {
       "noise": {

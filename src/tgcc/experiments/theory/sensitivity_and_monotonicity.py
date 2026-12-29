@@ -1,4 +1,4 @@
-"""R06 - Lemma 2 (sensitivity) and Theorem 3 (monotonicity) (IEEE R1-4). Numerical checks.
+"""R06 - Lemma 2 (sensitivity) and Theorem 3 (monotonicity). Numerical checks.
 
 Lemma 2: for fixed positive weights and the other effective trusts fixed at positive values,
 d Phi / d T_l -> alpha_l^(1/p) as T_l -> 0 (finite), not infinity.
@@ -70,10 +70,10 @@ def readme(res) -> str:
     e = t["unrestricted"]["example"]
     return f"""# R06 - Lemma 2 and Theorem 3
 
-## Reviewer issue
-IEEE R1-4: the Lemma 2 derivative is bounded; Theorem 3's granted-set monotonicity is not established.
+## Question
+Is the Lemma 2 derivative bounded, and when is Theorem 3's granted set monotone?
 
-## Lemma 2: the reviewer is right
+## Lemma 2: the derivative is bounded
 With the other effective trusts fixed and positive, the derivative tends to alpha_l^(1/p) (1.3077 for uniform
 weights, L = 5, p = -6), not to infinity.
 

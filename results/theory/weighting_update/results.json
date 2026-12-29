@@ -1,6 +1,6 @@
 {
   "experiment": "weighting_update",
-  "timestamp_utc": "2026-12-29T16:48:56.224775+00:00",
+  "timestamp_utc": "2026-12-29T17:11:03.333103+00:00",
   "grants": {
     "Claude Sonnet 4.5 / TriviaQA": {
       "steps": 58600,

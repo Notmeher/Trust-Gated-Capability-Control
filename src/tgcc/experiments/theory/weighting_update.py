@@ -1,6 +1,6 @@
-"""R07 - Weighting update: Eq. (8) exactly, Lemma 3 on it, and Proposition 4 (IEEE R1-5).
+"""R07 - Weighting update: Eq. (8) exactly, Lemma 3 on it, and Proposition 4.
 
-The submitted code formed weights from the *current* estimate, alpha_t = softmax(eta r_t); Eq. (8) uses the
+The controller forms weights from the *current* estimate, alpha_t = softmax(eta r_t); Eq. (8) uses the
 previous one with a (1 - lambda) factor, alpha_t = softmax(eta (1 - lambda) r_{t-1}). Lemma 3 is proved for
 Eq. (8) (p_t = softmax(eta' beta G_{t-1}) with eta' = eta lambda, r = lambda G). Here Eq. (8) is implemented,
 every gate decision is recomputed with it, Lemma 3's regret bound is checked on it, and Proposition 4's
@@ -161,9 +161,9 @@ def readme(res) -> str:
     tot_s = sum(v["steps"] for v in res["grants"].values())
     return f"""# R07 - Weighting update and Proposition 4
 
-## Reviewer issue
-IEEE R1-5: Proposition 4's convergence claims are wrong; Eq. (8) differs from the implementation; does Lemma 3
-apply to the implemented rule?
+## Question
+When do the weights converge (Proposition 4), how much does implementing Eq. (8) exactly change, and does Lemma 3
+apply to it?
 
 ## Implementing Eq. (8) exactly
 The implemented rule used the current estimate, so Lemma 3 did not cover it. With Eq. (8) implemented and both

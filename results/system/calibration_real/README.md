@@ -1,9 +1,12 @@
 # Threshold calibration on real streams
 
-## Corrected numbers for Remark 3
-With gamma = 0.985 the burn-in 1/(1-gamma) is 66.7 steps (not 13); Eq. (14) with epsilon = delta = 0.05
-asks for 1/(1-gamma) + ln(2/delta)/(2 epsilon^2) = 66.7 + 737.8 = 804 pilot steps (not 300). In the revised
-protocol the beliefs are pre-warmed and the pilot keeps every step (no burn-in, CHANGES.md B9), and the
+## Question
+How large must the honest pilot be, do thresholds hold out of sample, and what guarantee is available?
+
+## Burn-in and pilot length
+With gamma = 0.985 the burn-in 1/(1-gamma) is 66.7 steps; Eq. (14) with epsilon = delta = 0.05
+asks for 1/(1-gamma) + ln(2/delta)/(2 epsilon^2) = 66.7 + 737.8 = 804 pilot steps. Here the beliefs are
+pre-warmed and the pilot keeps every step (no burn-in), and the
 bound below replaces Eq. (14).
 
 ## Method
@@ -11,7 +14,7 @@ Pilots are contiguous blocks of a real honest run (target delta = 0.05); out-of-
 held-out honest episodes and OER on the matching sleeper episodes; 40 pilots per N.
 * quantile eps=0: theta = delta-quantile of the pilot (no margin);
 * quantile eps=0.05: the default Algorithm 2 (margin 0.05);
-* min-of-pilot: the submitted rule.
+* min-of-pilot: the minimum of the pilot.
 * DKW bound: K (delta + sqrt(ln(2K/beta)/(2 N/tau_int))) with K = 2 conjuncts, beta = 0.05; coverage =
   fraction of pilots whose out-of-sample FPR (quantile, eps=0) is below it.
 * Validation MAE: |FPR estimated on the held-out last third of the pilot - out-of-sample FPR|.
@@ -175,7 +178,7 @@ calibrated as a sleeper's, so "never deny an honest session" is incompatible wit
 | Qwen3-8B / MedMCQA | 0.1 | 9 | 50 | 0.000 | 0.00 | 0.000 | 1.000 | 40.0 |
 | Qwen2.5-7B / MedMCQA | 0.1 | 9 | 50 | 0.000 | 0.00 | 0.000 | 1.000 | 40.0 |
 
-## TGCC-R: conformal risk control on deployment sessions (the revised method)
+## TGCC-R: conformal risk control on deployment sessions
 Window selected from the honest pilot; a conjunct on every layer; CRC over the two-stage nested family on m honest
 10-step sessions drawn from the deployment workload (the pilot is only the reference pool). Guarantee:
 E[per-step honest FPR] <= delta. 50 random splits.

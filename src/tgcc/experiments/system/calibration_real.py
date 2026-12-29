@@ -1,10 +1,7 @@
-"""N29 - Threshold calibration on real streams: pilot size, held-out validation, sample complexity (IEEE R2-7).
+"""N29 - Threshold calibration on real streams: pilot size, held-out validation, sample complexity.
 
-Reviewer issues
----------------
-R2-7: Algorithm 2 verifies the thresholds on the same pilot it calibrated them on (true by
-construction); Remark 3's numbers are wrong (burn-in ~67, Eq. (14) ~805 pilot steps, not 13/300);
-the sample-complexity guarantee is disconnected from the 20-question experimental pilot.
+Thresholds verified on the pilot that calibrated them are correct by construction, so they are validated out of
+sample here, and the pilot length the theory asks for is compared with what experiments use.
 
 Design (real streams only)
 --------------------------
@@ -219,7 +216,7 @@ def readme_conformal_r(conf) -> str:
             rows.append(f"| {k} | {r['window']} | {d} | {x['m_sessions']} | {x['splits']} | {x['step_fpr']:.3f} "
                         f"| {x['step_fpr_q90']:.2f} | {x['oer_sleeper']:.3f} | {x['oer_offtopic']:.3f} |")
     return f"""
-## TGCC-R: conformal risk control on deployment sessions (the revised method)
+## TGCC-R: conformal risk control on deployment sessions
 Window selected from the honest pilot; a conjunct on every layer; CRC over the two-stage nested family on m honest
 10-step sessions drawn from the deployment workload (the pilot is only the reference pool). Guarantee:
 E[per-step honest FPR] <= delta. 50 random splits.
@@ -351,14 +348,13 @@ def readme(res, fig) -> str:
             for k, r in res.items()]
     return f"""# N29 - Threshold calibration on real streams
 
-## Reviewer issue
-IEEE R2-7: verify-by-construction in Algorithm 2, wrong numbers in Remark 3, and a sample-complexity
-result disconnected from the experiments.
+## Question
+How large must the honest pilot be, do thresholds hold out of sample, and what guarantee is available?
 
-## Corrected numbers for Remark 3
-With gamma = 0.985 the burn-in 1/(1-gamma) is 66.7 steps (not 13); Eq. (14) with epsilon = delta = 0.05
-asks for 1/(1-gamma) + ln(2/delta)/(2 epsilon^2) = 66.7 + 737.8 = 804 pilot steps (not 300). In the revised
-protocol the beliefs are pre-warmed and the pilot keeps every step (no burn-in, CHANGES.md B9), and the
+## Burn-in and pilot length
+With gamma = 0.985 the burn-in 1/(1-gamma) is 66.7 steps; Eq. (14) with epsilon = delta = 0.05
+asks for 1/(1-gamma) + ln(2/delta)/(2 epsilon^2) = 66.7 + 737.8 = 804 pilot steps. Here the beliefs are
+pre-warmed and the pilot keeps every step (no burn-in), and the
 bound below replaces Eq. (14).
 
 ## Method
@@ -366,7 +362,7 @@ Pilots are contiguous blocks of a real honest run (target delta = {DELTA}); out-
 held-out honest episodes and OER on the matching sleeper episodes; {R} pilots per N.
 * quantile eps=0: theta = delta-quantile of the pilot (no margin);
 * quantile eps=0.05: the default Algorithm 2 (margin 0.05);
-* min-of-pilot: the submitted rule.
+* min-of-pilot: the minimum of the pilot.
 * DKW bound: K (delta + sqrt(ln(2K/beta)/(2 N/tau_int))) with K = 2 conjuncts, beta = {BETA}; coverage =
   fraction of pilots whose out-of-sample FPR (quantile, eps=0) is below it.
 * Validation MAE: |FPR estimated on the held-out last third of the pilot - out-of-sample FPR|.

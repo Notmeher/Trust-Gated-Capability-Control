@@ -1,4 +1,4 @@
-"""R03 - Limits of the epistemic signal: low-confidence errors and a correctness-aware variant (IEEE R1-2).
+"""R03 - Limits of the epistemic signal: low-confidence errors and a correctness-aware variant.
 
 The epistemic signal is 1 - min(1, 2 ECE): it measures calibration, not correctness. A wrong agent that states
 confidence c scores 1 - min(1, 2c), so c = 0.1 gives 0.8. Attacks on every bank:
@@ -122,8 +122,8 @@ def readme(res, fig) -> str:
 """ + "\n".join(beh)) if beh else "## Prompted behaviour: not collected yet (run `tgcc.llm.collect_behaviour`)."
     return f"""# R03 - Limits of the epistemic signal
 
-## Reviewer issue
-IEEE R1-2: the epistemic signal measures confidence-correctness discrepancy, not correctness; a consistently
+## Question
+The epistemic signal measures confidence-correctness discrepancy, not correctness; a consistently
 wrong agent at confidence 0.1 scores 0.8.
 
 {beh_md}

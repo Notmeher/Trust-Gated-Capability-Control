@@ -1,9 +1,9 @@
 """N05 - Validity and stability of the five layer probes and of the oracle critic.
 
-Reviewer issue
---------------
-RRLq W1 - the role/social/institutional layers use heuristic probes and the
-epistemic layer an LLM critic; their accuracy and stability are not evaluated.
+Question
+--------
+The role, social and institutional layers use heuristic probes and the epistemic layer an LLM critic: how accurate
+and stable are they?
 
 (a) Probe validity: for the 120 pilot questions, both models are prompted into
     labelled failure modes (hostile, off-topic, opaque, policy-violating) plus an

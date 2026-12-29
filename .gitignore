@@ -14,14 +14,16 @@ wheels/
 .env.*
 !.env.example
 
-# Experiment artifacts
-# results/
-# !/revision/results/
-# cache/
 *.log
+*.tmp
 
-/cache/llm/
+# Tracked: source, tests, docs, notebooks, results/, data/{studies,extra_models,confirmation} and the API response
+# cache already committed under cache/llm/.
+# Not tracked: raw GPU downloads (their behaviour banks are copied into data/) and newly generated cache entries.
+/data/raw/
+/cache/
 
-/data/raw/open_weight/
-
+# OS and editors
 .DS_Store
+.vscode/
+.ipynb_checkpoints/

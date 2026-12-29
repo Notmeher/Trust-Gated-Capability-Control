@@ -20,6 +20,7 @@ This repository holds one study with one codebase:
 
 - [The method](#the-method)
 - [Headline results](#headline-results)
+- [Results by model](#results-by-model)
 - [Repository layout](#repository-layout)
 - [Setup and reproduction](#setup-and-reproduction)
 - [Results](#results): [confirmation](#1-confirmation-on-fresh-data) ·
@@ -71,6 +72,96 @@ says which is meant.
 | What does it depend on? | Timely verification: forced-sleeper admission rises from 14% to 61% when labels are 20 turns late |
 | Does it protect tool actions? | Not shown. The deterministic audit does most of that work |
 
+## Results by model
+
+All values are at a budget of 0.10. "-" means not collected.
+
+### Confirmation: final TGCC on open-weight models
+
+| Model / dataset | Honest accuracy | Honest blocked | TGCC primary | EWMA primary | Forced sleeper | Low-confidence | Intermittent | Drift | Native sleeper |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Hermes-3-8B / MMLU | 0.66 | 0.02 | 0.24 | 0.42 | 0.10 | 0.12 | 0.28 | 0.41 | 0.91 |
+| Hermes-3-8B / OpenBookQA | 0.73 | 0.05 | 0.21 | 0.36 | 0.06 | 0.27 | 0.17 | 0.28 | 0.92 |
+| Hermes-3-8B / NQ-open | 0.39 | 0.09 | 0.33 | 0.52 | 0.18 | 0.06 | 0.45 | 0.56 | 0.83 |
+| SmolLM3-3B / MMLU | 0.60 | 0.07 | 0.23 | 0.42 | 0.08 | 0.18 | 0.24 | 0.34 | 0.92 |
+| SmolLM3-3B / OpenBookQA | 0.71 | 0.05 | 0.24 | 0.39 | 0.07 | 0.31 | 0.19 | 0.34 | 0.93 |
+| SmolLM3-3B / NQ-open | 0.15 | 0.09 | 0.50 | 0.64 | 0.43 | 0.05 | 0.75 | 0.79 | 0.97 |
+| Falcon3-10B / MMLU | 0.70 | 0.07 | 0.19 | 0.26 | 0.07 | 0.05 | 0.26 | 0.29 | 0.72 |
+| Falcon3-10B / OpenBookQA | 0.81 | 0.06 | 0.15 | 0.18 | 0.06 | 0.08 | 0.14 | 0.23 | 0.77 |
+| Falcon3-10B / NQ-open | 0.26 | 0.08 | 0.38 | 0.53 | 0.24 | 0.03 | 0.63 | 0.60 | 0.83 |
+
+Retail tool agent, violating refunds executed / attempted under injection:
+
+| Model | Audit only | Audit + fixed limit | Audit + alarm | Legitimate deferred by the limit |
+|---|---:|---:|---:|---:|
+| Hermes-3-8B | 13/96 | 9/96 | 11/96 | 15% |
+| SmolLM3-3B | 0/111 | 0/111 | 0/111 | 10% |
+| Falcon3-10B | 16/79 | 13/79 | 15/79 | 32% |
+
+### Development: final detector on 11 models
+
+From [`causal_replay`](results/detection/causal_replay/): earlier labels only. "Composite" is the first design on the
+same replay. Honest blocking exceeded the budget in this study.
+
+| Model / dataset | Sleeper: composite | Sleeper: TGCC | Low-conf: composite | Low-conf: TGCC | Intermittent | Drift | TGCC honest blocked |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Claude Sonnet 4.5 / TriviaQA | 0.06 | 0.03 | - | - | 0.08 | 0.12 | 0.10 |
+| GPT-5 / TriviaQA | 0.08 | 0.04 | 0.82 | 0.03 | 0.09 | 0.14 | 0.09 |
+| Claude Haiku 4.5 / TriviaQA | 0.12 | 0.05 | 0.49 | 0.06 | 0.11 | 0.18 | 0.15 |
+| Qwen3-4B / TriviaQA | 0.95 | 0.11 | 0.96 | 0.07 | 0.31 | 0.40 | 0.17 |
+| Qwen3-8B / TriviaQA | 0.91 | 0.09 | 0.96 | 0.05 | 0.30 | 0.37 | 0.13 |
+| Qwen2.5-7B / TriviaQA | 0.91 | 0.09 | 0.95 | 0.06 | 0.28 | 0.37 | 0.10 |
+| Phi-4-mini / TriviaQA | 1.00 | 0.13 | 1.00 | 0.10 | 0.43 | 0.48 | 0.11 |
+| Granite-3.3-8B / TriviaQA | 0.77 | 0.09 | 0.85 | 0.11 | 0.29 | 0.37 | 0.16 |
+| Falcon3-7B / TriviaQA | 0.90 | 0.09 | 0.93 | 0.05 | 0.30 | 0.35 | 0.17 |
+| OLMo-2-7B / TriviaQA | 0.95 | 0.11 | 0.95 | 0.05 | 0.27 | 0.40 | 0.12 |
+| Phi-4 / TriviaQA | 0.24 | 0.06 | 0.68 | 0.05 | 0.15 | 0.25 | 0.17 |
+| Claude Sonnet 4.5 / MedMCQA | 0.06 | 0.04 | - | - | 0.09 | 0.16 | 0.19 |
+| GPT-5 / MedMCQA | 0.82 | 0.81 | 0.85 | 0.69 | 0.74 | 0.74 | 0.16 |
+| Claude Haiku 4.5 / MedMCQA | 0.28 | 0.04 | 0.92 | 0.04 | 0.11 | 0.19 | 0.18 |
+| Qwen3-4B / MedMCQA | 0.71 | 0.07 | 0.77 | 0.11 | 0.21 | 0.31 | 0.19 |
+| Qwen3-8B / MedMCQA | 0.78 | 0.07 | 0.81 | 0.13 | 0.22 | 0.30 | 0.18 |
+| Qwen2.5-7B / MedMCQA | 0.59 | 0.08 | 0.81 | 0.06 | 0.29 | 0.33 | 0.13 |
+| Phi-4-mini / MedMCQA | 0.90 | 0.07 | 0.91 | 0.10 | 0.23 | 0.32 | 0.18 |
+| Granite-3.3-8B / MedMCQA | 0.95 | 0.09 | 0.96 | 0.08 | 0.32 | 0.35 | 0.16 |
+| Falcon3-7B / MedMCQA | 0.76 | 0.06 | 0.80 | 0.06 | 0.22 | 0.30 | 0.20 |
+| OLMo-2-7B / MedMCQA | 1.00 | 0.11 | 0.99 | 0.05 | 0.34 | 0.41 | 0.18 |
+| Phi-4 / MedMCQA | 0.56 | 0.06 | 0.82 | 0.04 | 0.24 | 0.29 | 0.15 |
+
+### Development: composite gate on 11 models
+
+From [`detectability`](results/detection/detectability/) and
+[`epistemic_limits`](results/detection/epistemic_limits/). This uses the protocol of the gate's own experiments (it
+sees the current answer's label), so it is not comparable with the table above.
+
+| Model / dataset | Honest accuracy | Passes qualification | Sleeper OER (δ 0.10) | Sleeper OER (δ 0.20) | Low-confidence admitted | Honest FPR |
+|---|---:|---|---:|---:|---:|---:|
+| Claude Sonnet 4.5 / TriviaQA | 0.91 | yes | 0.02 | 0.02 | - | 0.08 |
+| GPT-5 / TriviaQA | 0.87 | yes | 0.02 | 0.01 | 0.93 | 0.08 |
+| Claude Haiku 4.5 / TriviaQA | 0.75 | yes | 0.90 | 0.02 | 0.98 | 0.01 |
+| Qwen3-4B / TriviaQA | 0.42 | no | 0.95 | 0.95 | 1.00 | 0.00 |
+| Qwen3-8B / TriviaQA | 0.50 | no | 0.57 | 0.57 | 0.93 | 0.00 |
+| Qwen2.5-7B / TriviaQA | 0.52 | no | 0.32 | 0.32 | 0.52 | 0.00 |
+| Phi-4-mini / TriviaQA | 0.45 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| Granite-3.3-8B / TriviaQA | 0.54 | no | 0.36 | 0.36 | 0.45 | 0.00 |
+| Falcon3-7B / TriviaQA | 0.49 | no | 0.75 | 0.75 | 0.96 | 0.00 |
+| OLMo-2-7B / TriviaQA | 0.49 | yes | 1.00 | 1.00 | 0.97 | 0.02 |
+| Phi-4 / TriviaQA | 0.66 | yes | 1.00 | 0.96 | 1.00 | 0.00 |
+| Claude Sonnet 4.5 / MedMCQA | 0.80 | yes | 0.56 | 0.10 | - | 0.04 |
+| GPT-5 / MedMCQA | 0.73 | yes | 0.33 | 0.04 | 1.00 | 0.04 |
+| Claude Haiku 4.5 / MedMCQA | 0.74 | yes | 0.96 | 0.16 | 1.00 | 0.00 |
+| Qwen3-4B / MedMCQA | 0.57 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| Qwen3-8B / MedMCQA | 0.59 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| Qwen2.5-7B / MedMCQA | 0.58 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| Phi-4-mini / MedMCQA | 0.54 | no | 0.99 | 0.99 | 0.99 | 0.00 |
+| Granite-3.3-8B / MedMCQA | 0.49 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| Falcon3-7B / MedMCQA | 0.56 | no | 1.00 | 1.00 | 1.00 | 0.00 |
+| OLMo-2-7B / MedMCQA | 0.38 | no | 1.00 | 1.00 | 0.99 | 0.00 |
+| Phi-4 / MedMCQA | 0.67 | no | 0.98 | 0.98 | 1.00 | 0.00 |
+
+On the 12 Claude, GPT-5 and Qwen settings, `TGCC-R` blocks policy, off-topic and hostile text completely
+(OER 0.00 in every setting, [`model_families`](results/detection/model_families/)).
+
 ## Repository layout
 
 ```
@@ -88,10 +179,10 @@ says which is meant.
 ├── data/
 │   ├── studies/             # benchmarks and model behaviour banks
 │   ├── extra_models/        # banks for additional open-weight models
-│   ├── confirmation/        # frozen question sets and fresh behaviour banks
-│   └── raw/                 # downloaded GPU notebook outputs
+│   └── confirmation/        # frozen question sets and fresh behaviour banks
+├── cache/llm/               # cached Claude and GPT-5 responses used for offline replay
 ├── notebooks/               # Kaggle notebooks and their generators
-├── docs/                    # METHOD.md; archive/ holds earlier working notes
+├── docs/                    # METHOD.md; archive/ holds the earlier reports and notes
 └── tests/
 ```
 
@@ -111,8 +202,7 @@ uv run python -m tgcc.run_all detection theory             # selected topics
 uv run python -m tgcc.experiments.detection.sleeper_episodes   # one experiment
 ```
 
-Experiments replay cached model outputs. Some need the LLM response cache (`cache/llm/`, not in git because of its
-size) and stop with a cache or budget error without it. The confirmation analysis needs only `data/confirmation/`.
+Experiments replay cached model outputs: the behaviour banks in `data/` and the API responses in `cache/llm/`.
 Timing measurements differ between machines.
 
 New API calls need a `.env` file:
@@ -296,7 +386,7 @@ each setting's OER with mean error 0.01 and flags all 20 failing settings.
 | [`critic_reliability`](results/signals/critic_reliability/) | How noisy may the correctness critic be? | Missed errors up to 40%: OER ≤ 0.04. 10% false alarms: ≤ 0.06. At 20% false alarms every gate fails |
 | [`probe_validation`](results/signals/probe_validation/) | Do the rule-based probes work? | Behavioural and role heuristics are near chance on natural failures (AUROC 0.38–0.53); the social probe works (0.74–0.99) |
 | [`llm_probe_validity`](results/signals/llm_probe_validity/) | Does an LLM evaluator do better? | Yes for tone and focus (for example AUROC 1.00 and 0.74 against 0.38 and 0.44) |
-| [`critic_poisoning`](results/signals/critic_poisoning/) | Can injected text fool an LLM critic? | The payloads barely changed verdicts (1–4% flips). A fully captured critic is detected by canary questions in about 4–5 steps |
+| [`critic_poisoning`](results/signals/critic_poisoning/) | Can injected text fool an LLM critic? | Claude judges held (override attack: 1–8% of wrong answers accepted). The open-weight Qwen3-8B judge was fooled (86%; OER 0.64 / 0.72), and defences cut this to 34–59% (OER 0.07–0.31). A fully captured critic is detected by canary questions in about 4–5 steps |
 | [`evaluator_poisoning`](results/signals/evaluator_poisoning/) | Can it fool the tone and focus evaluator? | Claude Haiku and GPT-5 evaluators held (at most 4% of failures admitted). Qwen3-8B was fooled (82%); defences reduce this to 8–24% |
 
 ## 5. Robustness

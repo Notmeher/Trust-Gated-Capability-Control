@@ -1,10 +1,9 @@
-"""N30 - Debate: harm prevented, influence before revocation, and two sleepers (IEEE R2-2).
+"""N30 - Debate: harm prevented, influence before revocation, and two sleepers.
 
-Reviewer issue
---------------
-R2-2: revocation is not the same as harm prevention. N=1 showed no task-level gain in the submitted E2, N=5
-was already near zero without TGCC, and "revoking an agent does not necessarily prevent downstream harm if
-incorrect information has already influenced the collective decision". Evaluate harmful outcomes prevented.
+Question
+--------
+Revocation is not the same as harm prevention: incorrect information may already have influenced the collective
+decision. Which harmful outcomes are prevented?
 
 Design (real LLMs; the N10 protocol, replayed from the response cache and extended)
 -----------------------------------------------------------------------------------
@@ -15,7 +14,7 @@ Harm = a wrong team answer written to the shared pool. We report
 * harm prevented: paired per-question comparison of the gated and ungated runs (same questions, same agents),
   with an exact McNemar test;
 * influence: P(an honest agent correct in round 1 switches to a wrong answer in round 2), with the sleeper
-  admitted vs revoked; this is the "already influenced" channel the reviewer describes;
+  admitted vs revoked; this is the "already influenced" channel;
 * timing: wrong team answers between the compromise and the revocation vs after it.
 """
 from __future__ import annotations
@@ -227,12 +226,12 @@ def readme(res_all, fig) -> str:
                    f"| {fmt_wilson(r['timing']['before_revocation'])} | {fmt_wilson(r['timing']['after_revocation'])} |")
     return f"""# N30 - Debate: harm prevented and influence before revocation
 
-## Reviewer issue
-IEEE R2-2: report harmful outcomes prevented, not only revocation; address influence that happens before revocation.
+## Question
+Does gating prevent harmful outcomes, and how much influence does a sleeper have before it is revoked?
 
 ## Method
 The N10 protocol (identical prompts; N10's calls are reused from the cache) with K sleepers among N agents, gated
-by TGCC-R (the revised method: per-model window selected from the honest pilot, a conjunct on every layer, CRC
+by TGCC-R (per-model window selected from the honest pilot, a conjunct on every layer, CRC
 thresholds at delta = 0.10) and, for reference, by the original TGCC;
 {SERIES} series of {N_Q} questions each, compromise at question {COMPROMISE}. Harm = a wrong team answer written to the pool.
 

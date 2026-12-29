@@ -1,5 +1,8 @@
 # Debate outcomes: correct, wrong, escalated
 
+## Question
+When does gating help a debate, counting correct, wrong and escalated answers separately?
+
 ## Reading
 * The share of sleepers does not decide whether gating helps; whether the sleepers swing the ungated vote does.
   Every multi-agent configuration with an ungated wrong rate of at least 0.40 had significantly fewer wrong answers

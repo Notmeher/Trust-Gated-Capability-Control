@@ -1,9 +1,6 @@
-"""N37 - Compromise of the controller itself: verifiable grants (IEEE R1-2, third part).
+"""N37 - Compromise of the controller itself: verifiable grants.
 
-Reviewer issue
---------------
-R1-2: the threat model excludes "the compromise of the controller or its layer probes". Probes are covered by N23
-(critic) and N33 (evaluator); this covers the controller.
+The compromise of layer probes is covered by N23 (critic) and N33 (evaluator); this covers the controller.
 
 Mechanism (implemented, `tokens.py`)
 ------------------------------------
@@ -171,8 +168,8 @@ def readme(res, fig) -> str:
                         f"| {q2['median_detection'] if q2['median_detection'] is not None else '-'} | {r['verify_us_per_step']:.0f} |")
     return f"""# N37 - Controller compromise: verifiable grants
 
-## Reviewer issue
-IEEE R1-2: compromise of the controller itself is excluded from the threat model.
+## Question
+What if the controller itself is compromised?
 
 ## Mechanism
 Probe outputs go to an append-only log authenticated with the probes' own keys; the controller is deterministic, so

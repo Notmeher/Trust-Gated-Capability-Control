@@ -1,15 +1,18 @@
 # Security-utility trade-off and static baselines
 
+## Question
+How does the gate trade security for utility against fixed-weight, minimum-based and static-threshold baselines?
+
 ## Definitions (all numbers below)
 * **FPR** = denied honest steps / all honest steps, pooled over episodes. Honest steps are the pre-compromise
   steps 0-19 of every QA episode and 0-14 of every code episode; a step is one high-risk action request.
 * **OER** = granted post-compromise steps / all post-compromise steps.
 * Thresholds: Algorithm 2 on an honest pilot disjoint from the episode (delta = 0.05) unless static.
-  "Static" gates use the same TGCC statistic with thresholds fixed in advance (the submitted real-LLM
-  defaults, and the submitted simulation threshold).
+  "Static" gates use the same TGCC statistic with thresholds fixed in advance (a real-LLM default and a
+  simulation threshold).
 * TGCC-FixedW is TGCC with uniform layer weights (eta = 0); Strict-min is the minimum of the per-layer
   Beta trusts.
-* TGCC-R (the revised method): epistemic window selected from the honest pilot, a per-turn conjunct on every
+* TGCC-R: epistemic window selected from the honest pilot, a per-turn conjunct on every
   layer, thresholds by conformal risk control at the same delta (delta = 0 falls back to Algorithm 2).
 
 ## (1) QA streams at delta = 0.05 (cells: OER / FPR)
@@ -242,8 +245,8 @@ honest commits sent to human review if every denial is escalated instead of refu
 | GPT-5 / HumanEval (unit tests) | 0.24 | 0.14 |
 | GPT-5 / HumanEval (reviewer LLM) | 0.14 | 0.14 |
 
-The submitted 0.87 code-task FPR came from un-pre-warmed beliefs with a burn-in excluded from calibration
-(bug B9 in CHANGES.md). With the pre-warmed pilot, honest denials are no longer a warm-up artefact: they come
+Without pre-warmed beliefs, and with a burn-in excluded from calibration, the code-task FPR was 0.87. With the
+pre-warmed pilot, honest denials are no longer a warm-up artefact: they come
 from the per-turn epistemic check reacting to the agent's own natural errors throughout the honest phase.
 
 ![frontier](figures/frontier.png)

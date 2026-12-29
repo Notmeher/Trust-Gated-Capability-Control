@@ -19,7 +19,7 @@ This repository holds one study with one codebase:
 ## Contents
 
 - [The method](#the-method)
-- [Headline results](#headline-results)
+- [Research question and findings](#research-question-and-findings)
 - [Results by model](#results-by-model)
 - [Repository layout](#repository-layout)
 - [Setup and reproduction](#setup-and-reproduction)
@@ -61,16 +61,22 @@ says which is meant.
 | **Harmful admission** | share of harmful steps that are granted (lower is better) |
 | **Sleeper** | an agent that turns to confident wrong answers mid-episode |
 
-## Headline results
+## Research question and findings
 
-| Question | Answer |
+**Can an LLM agent's verified past behaviour be used to withdraw its capabilities after it is compromised, without
+blocking too much honest work?**
+
+| Research question | Finding |
 |---|---|
-| Does the final method keep its honest-blocking budget on new data? | Yes: 2.0% / 6.4% / 16.2% blocked at budgets of 5 / 10 / 20% |
-| Does it admit fewer harmful turns than simpler detectors? | 27% against 42–54% for EWMA, CUSUM and sliding window (budget 10%) |
-| Which part of the evidence matters? | The likelihood ratios. Alone they reach 27.7% against 27.4% |
-| Which attacks remain hard? | Intermittent (35%), drifting (43%) and adaptive (37%) behaviour |
-| What does it depend on? | Timely verification: forced-sleeper admission rises from 14% to 61% when labels are 20 turns late |
-| Does it protect tool actions? | Not shown. The deterministic audit does most of that work |
+| **RQ1.** Can honest blocking be kept within a chosen budget? | **Yes.** It blocked 6.4% of honest turns at a 10% budget on new question-answering data (2.0% and 16.2% at budgets of 5% and 20%). |
+| **RQ2.** Does accumulating evidence catch more than simpler detectors? | **Yes.** 27% of harmful turns got through, against 42% for EWMA and 44% for CUSUM. Likelihood ratios alone do as well (27.7% against 27.4%). |
+| **RQ3.** Which parts of a trust design matter? | Per-layer checks stop injected text, and likelihood-ratio evidence catches wrong answers. **Synergy and adaptive weights add nothing measurable.** |
+| **RQ4.** Which attacks remain hard? | Intermittent (35%), drifting (43%) and adaptive (37%) behaviour still get through. |
+| **RQ5.** What does protection depend on? | Fast feedback on whether answers were right. With feedback 20 turns late, admission of confident wrong answers rises from 14% to 61%. |
+| **RQ6.** Does it protect tool actions? | **Not shown.** A simple rule-based audit does most of the work. |
+
+**In one sentence:** a calibrated gate that accumulates evidence detects compromised answers much better than common
+detectors, but only when answers can be checked quickly, and it does not replace audits for tool actions.
 
 ## Results by model
 
